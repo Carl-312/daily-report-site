@@ -1,0 +1,1965 @@
+{
+  "date": "2026-12-02",
+  "articles": [
+    {
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "description": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […] [www.forbes.com] Unreleased versions of the company’s Claude AI models produced these findings, and Anthropic first shared them with independent cryptography experts and the U.S. government. A key discovery involved a new mathematical method that could eventually offer future quantum computers another way to attack some of the digital security systems designed specifically to guard against them. Anthropic, however, noted that the findings did not have any “practical, real-world consequences for today’s security systems,” as the newly discovered method is dramatically slower than previously known attack methods [www.npr.org] The existence of the paper follows days of speculation that AI companies may be sitting on a massive new finding that could render modern cryptography useless. The new results are not even close to being a threat, the researchers told NPR. They only affect lattice-based encryption, not more popular methods such as RSA encryption, which is used across the Internet. Moreover, a relatively simple change to lattice-based methods could protect against the attack, should it ever come to pass. \"There's been a lot of speculation that's created unnecessary alarm,\" said one of the researchers contacted [www.wsj.com] The U.S. spent years developing encryption systems strong enough to withstand the number-crunching power of tomorrow’s quantum computers. Now, fresh research from Anthropic ANT 15.86%increase; up pointing triangle suggests that some of those next-generation protections are less robust than previously believed, people briefed on the findings say. News of Anthropic’s research began leaking out over the holiday weekend, sparking worries that a breakthrough might threaten the present-day cryptography software used in things like banking and encrypted messaging. Copyright ©2026 Dow Jones & Company,",
+      "publish_time": "2026-11-30T18:06:28-05:00",
+      "content": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […] [www.forbes.com] Unreleased versions of the company’s Claude AI models produced these findings, and Anthropic first shared them with independent cryptography experts and the U.S. government. A key discovery involved a new mathematical method that could eventually offer future quantum computers another way to attack some of the digital security systems designed specifically to guard against them. Anthropic, however, noted that the findings did not have any “practical, real-world consequences for today’s security systems,” as the newly discovered method is dramatically slower than previously known attack methods [www.npr.org] The existence of the paper follows days of speculation that AI companies may be sitting on a massive new finding that could render modern cryptography useless. The new results are not even close to being a threat, the researchers told NPR. They only affect lattice-based encryption, not more popular methods such as RSA encryption, which is used across the Internet. Moreover, a relatively simple change to lattice-based methods could protect against the attack, should it ever come to pass. \"There's been a lot of speculation that's created unnecessary alarm,\" said one of the researchers contacted [www.wsj.com] The U.S. spent years developing encryption systems strong enough to withstand the number-crunching power of tomorrow’s quantum computers. Now, fresh research from Anthropic ANT 15.86%increase; up pointing triangle suggests that some of those next-generation protections are less robust than previously believed, people briefed on the findings say. News of Anthropic’s research began leaking out over the holiday weekend, sparking worries that a breakthrough might threaten the present-day cryptography software used in things like banking and encrypted messaging. Copyright ©2026 Dow Jones & Company,",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Anthropic says its AI hasn’t broken current encryption standards",
+        "selection_description": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world|https://www.forbes.com/sites/siladityaray/2026/12/01/anthropic-reveals-ai-cryptography-breakthrough-but-says-existing-encryption-remains-safe|https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+      },
+      "evidence": [
+        {
+          "title": "Anthropic says its AI hasn’t broken current encryption standards",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+          "domain": "www.theverge.com",
+          "published_date": "2026-11-30T18:06:28-05:00",
+          "text": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
+          "snippet": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Anthropic Reveals AI Cryptography Breakthrough—But Says Existing Encryption Remains Safe",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/01/anthropic-reveals-ai-cryptography-breakthrough-but-says-existing-encryption-remains-safe",
+          "domain": "www.forbes.com",
+          "published_date": "Tue, 01 Dec 2026 00:00:00 GMT",
+          "text": "Unreleased versions of the company’s Claude AI models produced these findings, and Anthropic first shared them with independent cryptography experts and the U.S. government. A key discovery involved a new mathematical method that could eventually offer future quantum computers another way to attack some of the digital security systems designed specifically to guard against them. Anthropic, however, noted that the findings did not have any “practical, real-world consequences for today’s security systems,” as the newly discovered method is dramatically slower than previously known attack methods",
+          "snippet": "Unreleased versions of the company’s Claude AI models produced these findings, and Anthropic first shared them with independent cryptography experts and the U.S. government. A key discovery involved a new mathematical method that could eventually offer future quantum computers another way to attack some of the digital security systems designed specifically to guard against them. Anthropic, however, noted that the findings did not have any “practical, real-world consequences for today’s security systems,” as the newly discovered method is dramatically slower than previously known attack methods",
+          "score": 0.7479843,
+          "origin": "tavily"
+        },
+        {
+          "title": "Anthropic has found a theoretical way to crack advanced encryption : NPR",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+          "domain": "www.npr.org",
+          "published_date": "Mon, 30 Nov 2026 20:10:35 GMT",
+          "text": "The existence of the paper follows days of speculation that AI companies may be sitting on a massive new finding that could render modern cryptography useless. The new results are not even close to being a threat, the researchers told NPR. They only affect lattice-based encryption, not more popular methods such as RSA encryption, which is used across the Internet. Moreover, a relatively simple change to lattice-based methods could protect against the attack, should it ever come to pass. \"There's been a lot of speculation that's created unnecessary alarm,\" said one of the researchers contacted",
+          "snippet": "The existence of the paper follows days of speculation that AI companies may be sitting on a massive new finding that could render modern cryptography useless. The new results are not even close to being a threat, the researchers told NPR. They only affect lattice-based encryption, not more popular methods such as RSA encryption, which is used across the Internet. Moreover, a relatively simple change to lattice-based methods could protect against the attack, should it ever come to pass. \"There's been a lot of speculation that's created unnecessary alarm,\" said one of the researchers contacted",
+          "score": 0.72535694,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "description": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […] [www.theverge.com] In its countersuit, OpenAI alleges that Apple obtained confidential engineering and manufacturing information by rehiring a former employee who had worked at OpenAI for six months. OpenAI says Apple has created a situation in which it can accuse virtually any former employee and their new employer of stealing trade secrets, by using “trapdoors” in policies and products, and encouraging employees to utilize their personal iCloud and iMessage accounts for work purposes. [...] The lawsuit also alleges that Apple has pressured shared suppliers into not assigning resources to OpenAI projects. OpenA",
+      "publish_time": "2026-11-30T14:14:07-05:00",
+      "content": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […] [www.theverge.com] In its countersuit, OpenAI alleges that Apple obtained confidential engineering and manufacturing information by rehiring a former employee who had worked at OpenAI for six months. OpenAI says Apple has created a situation in which it can accuse virtually any former employee and their new employer of stealing trade secrets, by using “trapdoors” in policies and products, and encouraging employees to utilize their personal iCloud and iMessage accounts for work purposes. [...] The lawsuit also alleges that Apple has pressured shared suppliers into not assigning resources to OpenAI projects. OpenA",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "direct",
+      "provenance": {
+        "selection_title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+        "selection_description": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+      },
+      "evidence": [
+        {
+          "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+          "domain": "www.theverge.com",
+          "published_date": "2026-11-30T14:14:07-05:00",
+          "text": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
+          "snippet": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "description": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
+      "publish_time": "2026-11-30T10:15:41-05:00",
+      "content": "",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+        "selection_description": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+      },
+      "evidence": [
+        {
+          "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+          "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+          "domain": "www.theverge.com",
+          "published_date": "2026-11-30T10:15:41-05:00",
+          "text": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
+          "snippet": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "description": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, […]",
+      "publish_time": "2026-12-01T09:55:32-05:00",
+      "content": "",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+        "selection_description": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+      },
+      "evidence": [
+        {
+          "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+          "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-01T09:55:32-05:00",
+          "text": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, […]",
+          "snippet": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, […]",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "description": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […] [www.pcgamer.com] Yet just as with the admission that it's \"running behind\" on new game approvals, the origin of the deluge goes entirely unmentioned in today's update. Valve acknowledges the \"substantial increase in games\" but doesn't call out its source—that is, the rise of generative AI that enables just about anyone to crank out a slopified \"game,\" which is often just a knockoff of somebody else's idea. Valve has previously said that it doesn't want to be a gatekeeper that tells developers \"which tools they should or shouldn't use,\" but it's still odd to see Valve acting like this massive uptick in the numb [arstechnica.com] In recent weeks, many indie developers have complained that Valve’s routine Steam review process, which is supposed to take “3-5 business days,” is stretching into multiple weeks in some cases as Valve works through its backlog. Today, Valve noted that this problem only gets worse in the days surrounding a Next Fest event “due to the volume of demos seeking review in time to participate.” That’s especially true for developers that are new to Steam who “are waiting longer than normal to complete the onboarding process,” Valve writes. [...] Valve has canceled the next edition of its Steam Next F [aftermath.site] The decision comes after Valve says it has run into three separate problems, which are: > The recent substantial increase in games and their associated content (like demos and DLCs) shipping on Steam has led to significant delays in our review process. These delays only gets worse in the lead up to Next Fest due to the volume of demos seeking review in time to participate. > The increase in games participating in Next Fest means we have to rework some aspects of how the fest works and how we merchandise games in order to present the best possible event to players. > A significant influx in new",
+      "publish_time": "2026-12-01T06:48:41-05:00",
+      "content": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […] [www.pcgamer.com] Yet just as with the admission that it's \"running behind\" on new game approvals, the origin of the deluge goes entirely unmentioned in today's update. Valve acknowledges the \"substantial increase in games\" but doesn't call out its source—that is, the rise of generative AI that enables just about anyone to crank out a slopified \"game,\" which is often just a knockoff of somebody else's idea. Valve has previously said that it doesn't want to be a gatekeeper that tells developers \"which tools they should or shouldn't use,\" but it's still odd to see Valve acting like this massive uptick in the numb [arstechnica.com] In recent weeks, many indie developers have complained that Valve’s routine Steam review process, which is supposed to take “3-5 business days,” is stretching into multiple weeks in some cases as Valve works through its backlog. Today, Valve noted that this problem only gets worse in the days surrounding a Next Fest event “due to the volume of demos seeking review in time to participate.” That’s especially true for developers that are new to Steam who “are waiting longer than normal to complete the onboarding process,” Valve writes. [...] Valve has canceled the next edition of its Steam Next F [aftermath.site] The decision comes after Valve says it has run into three separate problems, which are: > The recent substantial increase in games and their associated content (like demos and DLCs) shipping on Steam has led to significant delays in our review process. These delays only gets worse in the lead up to Next Fest due to the volume of demos seeking review in time to participate. > The increase in games participating in Next Fest means we have to rework some aspects of how the fest works and how we merchandise games in order to present the best possible event to players. > A significant influx in new",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Valve cancels indie game showcase amid a deluge of AI slop",
+        "selection_description": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop|https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from|https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos"
+      },
+      "evidence": [
+        {
+          "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+          "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-01T06:48:41-05:00",
+          "text": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]",
+          "snippet": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from | PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from",
+          "domain": "www.pcgamer.com",
+          "published_date": "Mon, 30 Nov 2026 23:20:43 GMT",
+          "text": "Yet just as with the admission that it's \"running behind\" on new game approvals, the origin of the deluge goes entirely unmentioned in today's update. Valve acknowledges the \"substantial increase in games\" but doesn't call out its source—that is, the rise of generative AI that enables just about anyone to crank out a slopified \"game,\" which is often just a knockoff of somebody else's idea. Valve has previously said that it doesn't want to be a gatekeeper that tells developers \"which tools they should or shouldn't use,\" but it's still odd to see Valve acting like this massive uptick in the numb",
+          "snippet": "Yet just as with the admission that it's \"running behind\" on new game approvals, the origin of the deluge goes entirely unmentioned in today's update. Valve acknowledges the \"substantial increase in games\" but doesn't call out its source—that is, the rise of generative AI that enables just about anyone to crank out a slopified \"game,\" which is often just a knockoff of somebody else's idea. Valve has previously said that it doesn't want to be a gatekeeper that tells developers \"which tools they should or shouldn't use,\" but it's still odd to see Valve acting like this massive uptick in the numb",
+          "score": 0.7756048,
+          "origin": "tavily"
+        },
+        {
+          "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop - Ars Technica",
+          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos",
+          "domain": "arstechnica.com",
+          "published_date": "Mon, 30 Nov 2026 22:19:21 GMT",
+          "text": "In recent weeks, many indie developers have complained that Valve’s routine Steam review process, which is supposed to take “3-5 business days,” is stretching into multiple weeks in some cases as Valve works through its backlog. Today, Valve noted that this problem only gets worse in the days surrounding a Next Fest event “due to the volume of demos seeking review in time to participate.” That’s especially true for developers that are new to Steam who “are waiting longer than normal to complete the onboarding process,” Valve writes. [...] Valve has canceled the next edition of its Steam Next F",
+          "snippet": "In recent weeks, many indie developers have complained that Valve’s routine Steam review process, which is supposed to take “3-5 business days,” is stretching into multiple weeks in some cases as Valve works through its backlog. Today, Valve noted that this problem only gets worse in the days surrounding a Next Fest event “due to the volume of demos seeking review in time to participate.” That’s especially true for developers that are new to Steam who “are waiting longer than normal to complete the onboarding process,” Valve writes. [...] Valve has canceled the next edition of its Steam Next F",
+          "score": 0.7678639,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "In Focus | After Nvidia’s crisis, how high will the US chip wall against China go? | South China Morning Post",
+      "link": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
+      "description": "[www.scmp.com] In FocusAfter Nvidia’s crisis, how high will the US chip wall against China go? After Nvidia’s turmoil and the Democrats’ midterm sweep, analysts say the Biden-era ‘small yard, high fence’ strategy may be poised for a return Illustration: Lau Ka-kuen It took Jensen Huang 33 years to build US chipmaker Nvidia into the engine of the artificial intelligence age. Yet last month, the business empire he created nearly slipped from his grasp in just 11 days amid a spiralling series of espionage allegations, extramarital scandals and boardroom turmoil. The crisis has plunged the tech giant into a poli",
+      "publish_time": "Mon, 30 Nov 2026 22:00:17 GMT",
+      "content": "[www.scmp.com] In FocusAfter Nvidia’s crisis, how high will the US chip wall against China go? After Nvidia’s turmoil and the Democrats’ midterm sweep, analysts say the Biden-era ‘small yard, high fence’ strategy may be poised for a return Illustration: Lau Ka-kuen It took Jensen Huang 33 years to build US chipmaker Nvidia into the engine of the artificial intelligence age. Yet last month, the business empire he created nearly slipped from his grasp in just 11 days amid a spiralling series of espionage allegations, extramarital scandals and boardroom turmoil. The crisis has plunged the tech giant into a poli",
+      "priority": 1,
+      "source": "www.scmp.com",
+      "kind": "story",
+      "evidence_status": "reported",
+      "confidence": "reported",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Huang defends China chip strategy, denies national security violations",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Huang defends China chip strategy, denies national security violations",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+        "evidence_count": "1",
+        "evidence_domains": "www.scmp.com",
+        "evidence_urls": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go"
+      },
+      "evidence": [
+        {
+          "title": "In Focus | After Nvidia’s crisis, how high will the US chip wall against China go? | South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
+          "domain": "www.scmp.com",
+          "published_date": "Mon, 30 Nov 2026 22:00:17 GMT",
+          "text": "In FocusAfter Nvidia’s crisis, how high will the US chip wall against China go? After Nvidia’s turmoil and the Democrats’ midterm sweep, analysts say the Biden-era ‘small yard, high fence’ strategy may be poised for a return Illustration: Lau Ka-kuen It took Jensen Huang 33 years to build US chipmaker Nvidia into the engine of the artificial intelligence age. Yet last month, the business empire he created nearly slipped from his grasp in just 11 days amid a spiralling series of espionage allegations, extramarital scandals and boardroom turmoil. The crisis has plunged the tech giant into a poli",
+          "snippet": "In FocusAfter Nvidia’s crisis, how high will the US chip wall against China go? After Nvidia’s turmoil and the Democrats’ midterm sweep, analysts say the Biden-era ‘small yard, high fence’ strategy may be poised for a return Illustration: Lau Ka-kuen It took Jensen Huang 33 years to build US chipmaker Nvidia into the engine of the artificial intelligence age. Yet last month, the business empire he created nearly slipped from his grasp in just 11 days amid a spiralling series of espionage allegations, extramarital scandals and boardroom turmoil. The crisis has plunged the tech giant into a poli",
+          "score": 0.35577488,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-rollup-startup-aries-global-080000390.html",
+      "description": "[finance.yahoo.com] Aries Global, a UK-based startup that buys established software companies and uses AI to improve their products and profitability, has raised $500 million in non-dilutive growth financing from General Catalyst's Customer Value Fund (CVF). Founded two years ago by Michael Mitterlehner (pictured right), a former partner at private equity firm L Catterton, and Thibaut Ceyrolle, a former Snowflake executive and partner at venture capital firm Atomico, Aries is among a growing number of startups pursuing a strategy similar to that of private equity firms, with one key difference: it plans to hold a",
+      "publish_time": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "content": "[finance.yahoo.com] Aries Global, a UK-based startup that buys established software companies and uses AI to improve their products and profitability, has raised $500 million in non-dilutive growth financing from General Catalyst's Customer Value Fund (CVF). Founded two years ago by Michael Mitterlehner (pictured right), a former partner at private equity firm L Catterton, and Thibaut Ceyrolle, a former Snowflake executive and partner at venture capital firm Atomico, Aries is among a growing number of startups pursuing a strategy similar to that of private equity firms, with one key difference: it plans to hold a",
+      "priority": 1,
+      "source": "finance.yahoo.com",
+      "kind": "story",
+      "evidence_status": "reported",
+      "confidence": "reported",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+        "evidence_count": "1",
+        "evidence_domains": "finance.yahoo.com",
+        "evidence_urls": "https://finance.yahoo.com/technology/ai/articles/ai-rollup-startup-aries-global-080000390.html"
+      },
+      "evidence": [
+        {
+          "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-rollup-startup-aries-global-080000390.html",
+          "domain": "finance.yahoo.com",
+          "published_date": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "text": "Aries Global, a UK-based startup that buys established software companies and uses AI to improve their products and profitability, has raised $500 million in non-dilutive growth financing from General Catalyst's Customer Value Fund (CVF). Founded two years ago by Michael Mitterlehner (pictured right), a former partner at private equity firm L Catterton, and Thibaut Ceyrolle, a former Snowflake executive and partner at venture capital firm Atomico, Aries is among a growing number of startups pursuing a strategy similar to that of private equity firms, with one key difference: it plans to hold a",
+          "snippet": "Aries Global, a UK-based startup that buys established software companies and uses AI to improve their products and profitability, has raised $500 million in non-dilutive growth financing from General Catalyst's Customer Value Fund (CVF). Founded two years ago by Michael Mitterlehner (pictured right), a former partner at private equity firm L Catterton, and Thibaut Ceyrolle, a former Snowflake executive and partner at venture capital firm Atomico, Aries is among a growing number of startups pursuing a strategy similar to that of private equity firms, with one key difference: it plans to hold a",
+          "score": 0.8260112,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "description": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […] [www.theverge.com] The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used “sophisticated AI tools” to access systems used to create accounts and apply for financial aid. The College Board says SAT test taker data was breached with help from AI A hacker may have accessed College Board’s systems with ‘sophisticated AI tools.’ STK483_EDUCATION_DSTK483_EDUCATION_DEmma Roth “We have no evidence of i [apnews.com] The security breach affected systems that allow students and others to create new user accounts and to submit profile applications for financial aid, the College Board said in a statement released Friday and updated Sunday. The board said its preliminary assessment found that the breach involved “sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide.” The hackers were able to access basic account information and initiate password resets in some cases, but it doesn’t appear that they accessed test scores and other content, i",
+      "publish_time": "2026-11-30T15:32:52-05:00",
+      "content": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […] [www.theverge.com] The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used “sophisticated AI tools” to access systems used to create accounts and apply for financial aid. The College Board says SAT test taker data was breached with help from AI A hacker may have accessed College Board’s systems with ‘sophisticated AI tools.’ STK483_EDUCATION_DSTK483_EDUCATION_DEmma Roth “We have no evidence of i [apnews.com] The security breach affected systems that allow students and others to create new user accounts and to submit profile applications for financial aid, the College Board said in a statement released Friday and updated Sunday. The board said its preliminary assessment found that the breach involved “sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide.” The hackers were able to access basic account information and initiate password resets in some cases, but it doesn’t appear that they accessed test scores and other content, i",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "The College Board says SAT test taker data was breached with help from AI",
+        "selection_description": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "2",
+        "evidence_urls": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach|https://apnews.com/article/college-board-sats-cyberattack-ai-hack-567e9dedeae6eb32aa6f73937e0181c3"
+      },
+      "evidence": [
+        {
+          "title": "The College Board says SAT test taker data was breached with help from AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+          "domain": "www.theverge.com",
+          "published_date": "2026-11-30T15:32:52-05:00",
+          "text": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
+          "snippet": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "The College Board, which oversees the SAT, says some of its student accounts were hacked | AP News",
+          "url": "https://apnews.com/article/college-board-sats-cyberattack-ai-hack-567e9dedeae6eb32aa6f73937e0181c3",
+          "domain": "apnews.com",
+          "published_date": "Mon, 30 Nov 2026 16:10:05 GMT",
+          "text": "The security breach affected systems that allow students and others to create new user accounts and to submit profile applications for financial aid, the College Board said in a statement released Friday and updated Sunday. The board said its preliminary assessment found that the breach involved “sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide.” The hackers were able to access basic account information and initiate password resets in some cases, but it doesn’t appear that they accessed test scores and other content, i",
+          "snippet": "The security breach affected systems that allow students and others to create new user accounts and to submit profile applications for financial aid, the College Board said in a statement released Friday and updated Sunday. The board said its preliminary assessment found that the breach involved “sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide.” The hackers were able to access basic account information and initiate password resets in some cases, but it doesn’t appear that they accessed test scores and other content, i",
+          "score": 0.7246755,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "description": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […] [www.theverge.com] The new tools are being added to AWS Quick, Amazon’s AI-native workspace for businesses, and provide agent-first architecture, and live data connectivity that enables connected agents to keep projects updated and leave or respond to comments inside files. Quick has its own visible cursor, allowing users to track what agents are working on. The apps will be available online, with native versions planned for HP devices. Amazon says Quick Docs will be available in preview for customers starting in December, with previews for Quick Sheets and Quick Slides following in January 2027. We’ve asked Ama [www.cnbc.com] Amazon began work on the Quick Docs word processor after observing that when people collaborated with artificial intelligence agents, Word \"simply was not the right tool,\" Swami Sivasubramanian, AWS' vice president for agentic AI, told CNBC in an interview. An internal version received \"huge traction\" in a few weeks, he said. Microsoft's Word, Excel and PowerPoint have been around since the 1980s and remain widely used, but they were not built in the era of AI. Google has developed a major competing productivity suite with Docs, Sheets and Slides, while other companies have also introduced alt [www.mushimu.com] Amazon Web Services has launched Quick Docs, Quick Sheets and Quick Slides — AI-native office applications designed to challenge Microsoft 365 and Google…",
+      "publish_time": "2026-11-30T08:14:30-05:00",
+      "content": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […] [www.theverge.com] The new tools are being added to AWS Quick, Amazon’s AI-native workspace for businesses, and provide agent-first architecture, and live data connectivity that enables connected agents to keep projects updated and leave or respond to comments inside files. Quick has its own visible cursor, allowing users to track what agents are working on. The apps will be available online, with native versions planned for HP devices. Amazon says Quick Docs will be available in preview for customers starting in December, with previews for Quick Sheets and Quick Slides following in January 2027. We’ve asked Ama [www.cnbc.com] Amazon began work on the Quick Docs word processor after observing that when people collaborated with artificial intelligence agents, Word \"simply was not the right tool,\" Swami Sivasubramanian, AWS' vice president for agentic AI, told CNBC in an interview. An internal version received \"huge traction\" in a few weeks, he said. Microsoft's Word, Excel and PowerPoint have been around since the 1980s and remain widely used, but they were not built in the era of AI. Google has developed a major competing productivity suite with Docs, Sheets and Slides, while other companies have also introduced alt [www.mushimu.com] Amazon Web Services has launched Quick Docs, Quick Sheets and Quick Slides — AI-native office applications designed to challenge Microsoft 365 and Google…",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Amazon launches AI office apps to challenge Microsoft and Google",
+        "selection_description": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides|https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html|https://www.mushimu.com/post/9799"
+      },
+      "evidence": [
+        {
+          "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+          "domain": "www.theverge.com",
+          "published_date": "2026-11-30T08:14:30-05:00",
+          "text": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
+          "snippet": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Amazon unveils AWS Quick word processor, spreadsheet and slide apps",
+          "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+          "domain": "www.cnbc.com",
+          "published_date": "Mon, 30 Nov 2026 08:01:01 GMT",
+          "text": "Amazon began work on the Quick Docs word processor after observing that when people collaborated with artificial intelligence agents, Word \"simply was not the right tool,\" Swami Sivasubramanian, AWS' vice president for agentic AI, told CNBC in an interview. An internal version received \"huge traction\" in a few weeks, he said. Microsoft's Word, Excel and PowerPoint have been around since the 1980s and remain widely used, but they were not built in the era of AI. Google has developed a major competing productivity suite with Docs, Sheets and Slides, while other companies have also introduced alt",
+          "snippet": "Amazon began work on the Quick Docs word processor after observing that when people collaborated with artificial intelligence agents, Word \"simply was not the right tool,\" Swami Sivasubramanian, AWS' vice president for agentic AI, told CNBC in an interview. An internal version received \"huge traction\" in a few weeks, he said. Microsoft's Word, Excel and PowerPoint have been around since the 1980s and remain widely used, but they were not built in the era of AI. Google has developed a major competing productivity suite with Docs, Sheets and Slides, while other companies have also introduced alt",
+          "score": 0.7709825,
+          "origin": "tavily"
+        },
+        {
+          "title": "Amazon Launches AI-Native Docs, Sheets and Slides to ...",
+          "url": "https://www.mushimu.com/post/9799",
+          "domain": "www.mushimu.com",
+          "published_date": "Mon, 30 Nov 2026 16:00:00 GMT",
+          "text": "Amazon Web Services has launched Quick Docs, Quick Sheets and Quick Slides — AI-native office applications designed to challenge Microsoft 365 and Google…",
+          "snippet": "Amazon Web Services has launched Quick Docs, Quick Sheets and Quick Slides — AI-native office applications designed to challenge Microsoft 365 and Google…",
+          "score": 0.7507356,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes",
+      "description": "[www.bleepingcomputer.com] One affected user reported having approximately 50 unsynced authentication codes that they can no longer access or export because of the crashes. Users having the issue should avoid deleting the Google Authenticator app, as doing so could result in the loss of locally stored and unsynced 2FA codes. Until a fix is available, affected users may need to use previously saved backup codes (if available), different authentication methods, or another device with access to their 2FA codes to sign in. Those who have not yet installed Google Authenticator 5.2.2 should hold off on updating until the issu [9to5mac.com] Update, 11:39 p.m. ET: Google has released version 5.2.3 of Google Authenticator on the App Store that appears to fix the issue. The original story follows below. Google Authenticator version 5.2.2, released earlier today (November 30, 2026), crashes on launch for many iPhone and iPad users, leaving them unable to access their two-factor authentication codes. Here’s what to do in the meantime. Turn off automatic app updates for now As spotted by MacRumors, multiple users are reporting on Google’s support forums that the Google Authenticator app stopped working immediately after they installed [www.macrumors.com] Google Authenticator users should avoid installing the latest 5.2.2 update because it seems to be crashing on launch. google authenticator Multiple people on Google's support forums say that Google Authenticator 5.2.2 crashes on iOS 27, iOS 27.2, iOS 27.2.1, and the iOS 27.3 beta. Users are unable to access two-factor authentication codes for logins because the app doesn't launch. Complaints about the update started rolling in earlier today, and Google hasn't addressed the issue so far. iPads running a version of iPadOS 27 do not ap",
+      "publish_time": "Mon, 30 Nov 2026 23:16:29 GMT",
+      "content": "[www.bleepingcomputer.com] One affected user reported having approximately 50 unsynced authentication codes that they can no longer access or export because of the crashes. Users having the issue should avoid deleting the Google Authenticator app, as doing so could result in the loss of locally stored and unsynced 2FA codes. Until a fix is available, affected users may need to use previously saved backup codes (if available), different authentication methods, or another device with access to their 2FA codes to sign in. Those who have not yet installed Google Authenticator 5.2.2 should hold off on updating until the issu [9to5mac.com] Update, 11:39 p.m. ET: Google has released version 5.2.3 of Google Authenticator on the App Store that appears to fix the issue. The original story follows below. Google Authenticator version 5.2.2, released earlier today (November 30, 2026), crashes on launch for many iPhone and iPad users, leaving them unable to access their two-factor authentication codes. Here’s what to do in the meantime. Turn off automatic app updates for now As spotted by MacRumors, multiple users are reporting on Google’s support forums that the Google Authenticator app stopped working immediately after they installed [www.macrumors.com] Google Authenticator users should avoid installing the latest 5.2.2 update because it seems to be crashing on launch. google authenticator Multiple people on Google's support forums say that Google Authenticator 5.2.2 crashes on iOS 27, iOS 27.2, iOS 27.2.1, and the iOS 27.3 beta. Users are unable to access two-factor authentication codes for logins because the app doesn't launch. Complaints about the update started rolling in earlier today, and Google hasn't addressed the issue so far. iPads running a version of iPadOS 27 do not ap",
+      "priority": 1,
+      "source": "www.bleepingcomputer.com",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+        "evidence_count": "3",
+        "evidence_domains": "9to5mac.com,www.bleepingcomputer.com,www.macrumors.com",
+        "evidence_urls": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes|https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update|https://www.macrumors.com/2026/11/30/google-authenticator-crashing-ios-27"
+      },
+      "evidence": [
+        {
+          "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+          "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes",
+          "domain": "www.bleepingcomputer.com",
+          "published_date": "Mon, 30 Nov 2026 23:16:29 GMT",
+          "text": "One affected user reported having approximately 50 unsynced authentication codes that they can no longer access or export because of the crashes. Users having the issue should avoid deleting the Google Authenticator app, as doing so could result in the loss of locally stored and unsynced 2FA codes. Until a fix is available, affected users may need to use previously saved backup codes (if available), different authentication methods, or another device with access to their 2FA codes to sign in. Those who have not yet installed Google Authenticator 5.2.2 should hold off on updating until the issu",
+          "snippet": "One affected user reported having approximately 50 unsynced authentication codes that they can no longer access or export because of the crashes. Users having the issue should avoid deleting the Google Authenticator app, as doing so could result in the loss of locally stored and unsynced 2FA codes. Until a fix is available, affected users may need to use previously saved backup codes (if available), different authentication methods, or another device with access to their 2FA codes to sign in. Those who have not yet installed Google Authenticator 5.2.2 should hold off on updating until the issu",
+          "score": 0.79613405,
+          "origin": "tavily"
+        },
+        {
+          "title": "If you use Google Authenticator on iPhone or iPad, skip the latest update - 9to5Mac",
+          "url": "https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update",
+          "domain": "9to5mac.com",
+          "published_date": "Tue, 01 Dec 2026 02:46:27 GMT",
+          "text": "Update, 11:39 p.m. ET: Google has released version 5.2.3 of Google Authenticator on the App Store that appears to fix the issue. The original story follows below. Google Authenticator version 5.2.2, released earlier today (November 30, 2026), crashes on launch for many iPhone and iPad users, leaving them unable to access their two-factor authentication codes. Here’s what to do in the meantime. Turn off automatic app updates for now As spotted by MacRumors, multiple users are reporting on Google’s support forums that the Google Authenticator app stopped working immediately after they installed",
+          "snippet": "Update, 11:39 p.m. ET: Google has released version 5.2.3 of Google Authenticator on the App Store that appears to fix the issue. The original story follows below. Google Authenticator version 5.2.2, released earlier today (November 30, 2026), crashes on launch for many iPhone and iPad users, leaving them unable to access their two-factor authentication codes. Here’s what to do in the meantime. Turn off automatic app updates for now As spotted by MacRumors, multiple users are reporting on Google’s support forums that the Google Authenticator app stopped working immediately after they installed",
+          "score": 0.61970145,
+          "origin": "tavily"
+        },
+        {
+          "title": "PSA: Don't Update Google Authenticator on iOS 27 Right Now - MacRumors",
+          "url": "https://www.macrumors.com/2026/11/30/google-authenticator-crashing-ios-27",
+          "domain": "www.macrumors.com",
+          "published_date": "Tue, 01 Dec 2026 02:06:44 GMT",
+          "text": "Google Authenticator users should avoid installing the latest 5.2.2 update because it seems to be crashing on launch. google authenticator Multiple people on Google's support forums say that Google Authenticator 5.2.2 crashes on iOS 27, iOS 27.2, iOS 27.2.1, and the iOS 27.3 beta. Users are unable to access two-factor authentication codes for logins because the app doesn't launch. Complaints about the update started rolling in earlier today, and Google hasn't addressed the issue so far. iPads running a version of iPadOS 27 do not appear to be affected. Affected users should wait for a fix from",
+          "snippet": "Google Authenticator users should avoid installing the latest 5.2.2 update because it seems to be crashing on launch. google authenticator Multiple people on Google's support forums say that Google Authenticator 5.2.2 crashes on iOS 27, iOS 27.2, iOS 27.2.1, and the iOS 27.3 beta. Users are unable to access two-factor authentication codes for logins because the app doesn't launch. Complaints about the update started rolling in earlier today, and Google hasn't addressed the issue so far. iPads running a version of iPadOS 27 do not appear to be affected. Affected users should wait for a fix from",
+          "score": 0.42351764,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Disney+ and Hulu Black Friday deal 2026: Get a full year for $4.99/month | Mashable",
+      "link": "https://mashable.com/entertainment/disney-plus-hulu-best-cyber-monday-streaming-deal",
+      "description": "[mashable.com] Both bundles give you full access to Disney+, Pixar, Marvel, Star Wars, National Geographic, Hulu Originals, next-day fall TV, and movies, plus select live ESPN College Football games and College GameDay on Saturdays inside Disney+. You can stream through both standalone apps or watch select Hulu content directly inside the Disney+ app (up to two simultaneous streams for Hulu content via Disney+), with 4K UHD and Dolby Atmos support on compatible titles, parental controls, and Disney+ Perks included. Apple iPad 11\" 128GB Wi-Fi Retina Tablet (Yellow, 2025 Release) — $399.00 (List Price $449.00) [www.billboard.com] But act fast and sign up now. This limited-time Cyber Monday deal expires on Monday (Nov. 30). What’s Streaming on Disney+ & Hulu? The Disney+ and Hulu Bundle is the streaming home to hit originals, including Percy Jackson and the Olympians, VisionQuest, Only Murders in the Building, The Secret Lives of Mormon Wives: Orange County, The Devil Wears Prada 2, Toy Story 5, The Bear, Avengers Endgame: Encore and others. It also comes with some ESPN programming such as ESPN College GameDay and select live college football games, while Disney+ has the official livestream feed for Super Bowl LXI in Fe",
+      "publish_time": "Mon, 30 Nov 2026 10:19:36 GMT",
+      "content": "[mashable.com] Both bundles give you full access to Disney+, Pixar, Marvel, Star Wars, National Geographic, Hulu Originals, next-day fall TV, and movies, plus select live ESPN College Football games and College GameDay on Saturdays inside Disney+. You can stream through both standalone apps or watch select Hulu content directly inside the Disney+ app (up to two simultaneous streams for Hulu content via Disney+), with 4K UHD and Dolby Atmos support on compatible titles, parental controls, and Disney+ Perks included. Apple iPad 11\" 128GB Wi-Fi Retina Tablet (Yellow, 2025 Release) — $399.00 (List Price $449.00) [www.billboard.com] But act fast and sign up now. This limited-time Cyber Monday deal expires on Monday (Nov. 30). What’s Streaming on Disney+ & Hulu? The Disney+ and Hulu Bundle is the streaming home to hit originals, including Percy Jackson and the Olympians, VisionQuest, Only Murders in the Building, The Secret Lives of Mormon Wives: Orange County, The Devil Wears Prada 2, Toy Story 5, The Bear, Avengers Endgame: Encore and others. It also comes with some ESPN programming such as ESPN College GameDay and select live college football games, while Disney+ has the official livestream feed for Super Bowl LXI in Fe",
+      "priority": 1,
+      "source": "mashable.com",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Disney+ and Hulu officially merge into one streaming app",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Disney+ and Hulu officially merge into one streaming app",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+        "evidence_count": "2",
+        "evidence_domains": "mashable.com,www.billboard.com",
+        "evidence_urls": "https://mashable.com/entertainment/disney-plus-hulu-best-cyber-monday-streaming-deal|https://www.billboard.com/culture/product-recommendations/disney-plus-hulu-bundle-2026-cyber-monday-streaming-deals-1236391228"
+      },
+      "evidence": [
+        {
+          "title": "Disney+ and Hulu Black Friday deal 2026: Get a full year for $4.99/month | Mashable",
+          "url": "https://mashable.com/entertainment/disney-plus-hulu-best-cyber-monday-streaming-deal",
+          "domain": "mashable.com",
+          "published_date": "Mon, 30 Nov 2026 10:19:36 GMT",
+          "text": "Both bundles give you full access to Disney+, Pixar, Marvel, Star Wars, National Geographic, Hulu Originals, next-day fall TV, and movies, plus select live ESPN College Football games and College GameDay on Saturdays inside Disney+. You can stream through both standalone apps or watch select Hulu content directly inside the Disney+ app (up to two simultaneous streams for Hulu content via Disney+), with 4K UHD and Dolby Atmos support on compatible titles, parental controls, and Disney+ Perks included. Apple iPad 11\" 128GB Wi-Fi Retina Tablet (Yellow, 2025 Release) — $399.00 (List Price $449.00)",
+          "snippet": "Both bundles give you full access to Disney+, Pixar, Marvel, Star Wars, National Geographic, Hulu Originals, next-day fall TV, and movies, plus select live ESPN College Football games and College GameDay on Saturdays inside Disney+. You can stream through both standalone apps or watch select Hulu content directly inside the Disney+ app (up to two simultaneous streams for Hulu content via Disney+), with 4K UHD and Dolby Atmos support on compatible titles, parental controls, and Disney+ Perks included. Apple iPad 11\" 128GB Wi-Fi Retina Tablet (Yellow, 2025 Release) — $399.00 (List Price $449.00)",
+          "score": 0.29961726,
+          "origin": "tavily"
+        },
+        {
+          "title": "Cyber Monday: Disney+ & Hulu Bundle, Save 62% Off for a Limited Time",
+          "url": "https://www.billboard.com/culture/product-recommendations/disney-plus-hulu-bundle-2026-cyber-monday-streaming-deals-1236391228",
+          "domain": "www.billboard.com",
+          "published_date": "Mon, 30 Nov 2026 22:10:17 GMT",
+          "text": "But act fast and sign up now. This limited-time Cyber Monday deal expires on Monday (Nov. 30). What’s Streaming on Disney+ & Hulu? The Disney+ and Hulu Bundle is the streaming home to hit originals, including Percy Jackson and the Olympians, VisionQuest, Only Murders in the Building, The Secret Lives of Mormon Wives: Orange County, The Devil Wears Prada 2, Toy Story 5, The Bear, Avengers Endgame: Encore and others. It also comes with some ESPN programming such as ESPN College GameDay and select live college football games, while Disney+ has the official livestream feed for Super Bowl LXI in Fe",
+          "snippet": "But act fast and sign up now. This limited-time Cyber Monday deal expires on Monday (Nov. 30). What’s Streaming on Disney+ & Hulu? The Disney+ and Hulu Bundle is the streaming home to hit originals, including Percy Jackson and the Olympians, VisionQuest, Only Murders in the Building, The Secret Lives of Mormon Wives: Orange County, The Devil Wears Prada 2, Toy Story 5, The Bear, Avengers Endgame: Encore and others. It also comes with some ESPN programming such as ESPN College GameDay and select live college football games, while Disney+ has the official livestream feed for Super Bowl LXI in Fe",
+          "score": 0.19513355,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Beauty Briefing: With consumer feedback reigning supreme, safety rating app Yuka introduces customer reviews - Glossy",
+      "link": "https://www.glossy.co/beauty/beauty-briefing-with-consumer-feedback-reigning-supreme-safety-rating-app-yuka-introduces-customer-reviews",
+      "description": "[www.glossy.co] As consumers have grown weary of the credibility of influencers funded by major brand deals, the comment sections of platforms like Amazon and Reddit have become trusted online resources, thanks to anonymous user scores on beauty product reviews. According to Chapon, Yuka created the customer review function in response to user demand. “If you buy a cosmetic product at Sephora, you always look at the reviews. If you go to a restaurant, you go on Google Maps and check the reviews. So, you trust other comments,” said Chapon. “That’s the information you can trust the most. You know that you can’t",
+      "publish_time": "Tue, 01 Dec 2026 05:00:00 GMT",
+      "content": "[www.glossy.co] As consumers have grown weary of the credibility of influencers funded by major brand deals, the comment sections of platforms like Amazon and Reddit have become trusted online resources, thanks to anonymous user scores on beauty product reviews. According to Chapon, Yuka created the customer review function in response to user demand. “If you buy a cosmetic product at Sephora, you always look at the reviews. If you go to a restaurant, you go on Google Maps and check the reviews. So, you trust other comments,” said Chapon. “That’s the information you can trust the most. You know that you can’t",
+      "priority": 1,
+      "source": "www.glossy.co",
+      "kind": "story",
+      "evidence_status": "reported",
+      "confidence": "reported",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Yuka becomes a Yelp for consumer goods with its new reviews feature",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Yuka becomes a Yelp for consumer goods with its new reviews feature",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/",
+        "evidence_count": "1",
+        "evidence_domains": "www.glossy.co",
+        "evidence_urls": "https://www.glossy.co/beauty/beauty-briefing-with-consumer-feedback-reigning-supreme-safety-rating-app-yuka-introduces-customer-reviews"
+      },
+      "evidence": [
+        {
+          "title": "Beauty Briefing: With consumer feedback reigning supreme, safety rating app Yuka introduces customer reviews - Glossy",
+          "url": "https://www.glossy.co/beauty/beauty-briefing-with-consumer-feedback-reigning-supreme-safety-rating-app-yuka-introduces-customer-reviews",
+          "domain": "www.glossy.co",
+          "published_date": "Tue, 01 Dec 2026 05:00:00 GMT",
+          "text": "As consumers have grown weary of the credibility of influencers funded by major brand deals, the comment sections of platforms like Amazon and Reddit have become trusted online resources, thanks to anonymous user scores on beauty product reviews. According to Chapon, Yuka created the customer review function in response to user demand. “If you buy a cosmetic product at Sephora, you always look at the reviews. If you go to a restaurant, you go on Google Maps and check the reviews. So, you trust other comments,” said Chapon. “That’s the information you can trust the most. You know that you can’t",
+          "snippet": "As consumers have grown weary of the credibility of influencers funded by major brand deals, the comment sections of platforms like Amazon and Reddit have become trusted online resources, thanks to anonymous user scores on beauty product reviews. According to Chapon, Yuka created the customer review function in response to user demand. “If you buy a cosmetic product at Sephora, you always look at the reviews. If you go to a restaurant, you go on Google Maps and check the reviews. So, you trust other comments,” said Chapon. “That’s the information you can trust the most. You know that you can’t",
+          "score": 0.5948455,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "description": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […] [www.foxbusiness.com] U.S. Capitol The U.S. Capitol is reflected in the wet East Plaza following overnight rain on Monday morning, Nov. 30, 2026. (Bill Clark/CQ-Roll Call, Inc via Getty Images / Getty Images) Amodei called for a \"speed limit\" on the use of AI to further develop and advance AI. \"Recursive self-improvement (RSI) — the process of using AI models to improve the next generation of AI models — has quickly gained attention in AI policy,\" he explained. [...] \"In this essay, I suggest an early outline of possible frontier AI legislation focused on five principles: risk assessment requirements, testing and a",
+      "publish_time": "2026-11-30T10:10:04-05:00",
+      "content": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […] [www.foxbusiness.com] U.S. Capitol The U.S. Capitol is reflected in the wet East Plaza following overnight rain on Monday morning, Nov. 30, 2026. (Bill Clark/CQ-Roll Call, Inc via Getty Images / Getty Images) Amodei called for a \"speed limit\" on the use of AI to further develop and advance AI. \"Recursive self-improvement (RSI) — the process of using AI models to improve the next generation of AI models — has quickly gained attention in AI policy,\" he explained. [...] \"In this essay, I suggest an early outline of possible frontier AI legislation focused on five principles: risk assessment requirements, testing and a",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+        "selection_description": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "2",
+        "evidence_urls": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown|https://www.foxbusiness.com/politics/anthropic-ceo-advocates-federal-regulations-industry"
+      },
+      "evidence": [
+        {
+          "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+          "domain": "www.theverge.com",
+          "published_date": "2026-11-30T10:10:04-05:00",
+          "text": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
+          "snippet": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Anthropic's Dario Amodei is calling for federal legislation to regulate AI | Fox Business",
+          "url": "https://www.foxbusiness.com/politics/anthropic-ceo-advocates-federal-regulations-industry",
+          "domain": "www.foxbusiness.com",
+          "published_date": "Mon, 30 Nov 2026 16:44:30 GMT",
+          "text": "U.S. Capitol The U.S. Capitol is reflected in the wet East Plaza following overnight rain on Monday morning, Nov. 30, 2026. (Bill Clark/CQ-Roll Call, Inc via Getty Images / Getty Images) Amodei called for a \"speed limit\" on the use of AI to further develop and advance AI. \"Recursive self-improvement (RSI) — the process of using AI models to improve the next generation of AI models — has quickly gained attention in AI policy,\" he explained. [...] \"In this essay, I suggest an early outline of possible frontier AI legislation focused on five principles: risk assessment requirements, testing and a",
+          "snippet": "U.S. Capitol The U.S. Capitol is reflected in the wet East Plaza following overnight rain on Monday morning, Nov. 30, 2026. (Bill Clark/CQ-Roll Call, Inc via Getty Images / Getty Images) Amodei called for a \"speed limit\" on the use of AI to further develop and advance AI. \"Recursive self-improvement (RSI) — the process of using AI models to improve the next generation of AI models — has quickly gained attention in AI policy,\" he explained. [...] \"In this essay, I suggest an early outline of possible frontier AI legislation focused on five principles: risk assessment requirements, testing and a",
+          "score": 0.6355618,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "description": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […] [www.cnbc.com] Nvidia on Monday broadened its national security and export control programs, including chip-tracking tools aimed at curbing possible \"smuggling and diversion\" as CEO Jensen Huang heads to Washington to face lawmakers. The new effort will require non-U.S. neocloud providers to use Fleet Intelligence to help track and verify a chip's identity, the company said in a release. Nvidia said the technology is already used in at least 100,000 data center GPUs. \"We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and [www.cbsnews.com] On Monday, Nvidia announced it is expanding its national security and export control compliance programs to limit which countries have access to its technology. It marked a pivot for Huang, who took issue with U.S. government bans on the sale of U.S. tech in China in an interview with CBS News in September. \"Every single chip company should go and serve the world, compete for the world,\" he told CBS News. \"That's all about competing. America is about competition.\" [...] \"The regular intelligence briefings provided to the House Intelligence Committee mean we are uniquely positioned to ask Mr. H [nvidianews.nvidia.com] “Protecting U.S. national security and advancing U.S. technological leadership are core priorities for NVIDIA,” said Jensen Huang, President and CEO of NVIDIA. “We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain America’s ability to compete and lead.” Supporting America First-and-Best Supply [...] To help combat the complex issue of possible smuggling and diversion, NVIDIA will require Fleet Intelligence, a secure tool that enables customers to verify the identity and location of their products f",
+      "publish_time": "2026-11-30T10:03:11-05:00",
+      "content": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […] [www.cnbc.com] Nvidia on Monday broadened its national security and export control programs, including chip-tracking tools aimed at curbing possible \"smuggling and diversion\" as CEO Jensen Huang heads to Washington to face lawmakers. The new effort will require non-U.S. neocloud providers to use Fleet Intelligence to help track and verify a chip's identity, the company said in a release. Nvidia said the technology is already used in at least 100,000 data center GPUs. \"We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and [www.cbsnews.com] On Monday, Nvidia announced it is expanding its national security and export control compliance programs to limit which countries have access to its technology. It marked a pivot for Huang, who took issue with U.S. government bans on the sale of U.S. tech in China in an interview with CBS News in September. \"Every single chip company should go and serve the world, compete for the world,\" he told CBS News. \"That's all about competing. America is about competition.\" [...] \"The regular intelligence briefings provided to the House Intelligence Committee mean we are uniquely positioned to ask Mr. H [nvidianews.nvidia.com] “Protecting U.S. national security and advancing U.S. technological leadership are core priorities for NVIDIA,” said Jensen Huang, President and CEO of NVIDIA. “We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain America’s ability to compete and lead.” Supporting America First-and-Best Supply [...] To help combat the complex issue of possible smuggling and diversion, NVIDIA will require Fleet Intelligence, a secure tool that enables customers to verify the identity and location of their products f",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+        "selection_description": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance|https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html|https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees"
+      },
+      "evidence": [
+        {
+          "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+          "domain": "www.theverge.com",
+          "published_date": "2026-11-30T10:03:11-05:00",
+          "text": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
+          "snippet": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Nvidia expands export controls and chip tracking with Huang in DC",
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+          "domain": "www.cnbc.com",
+          "published_date": "Mon, 30 Nov 2026 15:57:17 GMT",
+          "text": "Nvidia on Monday broadened its national security and export control programs, including chip-tracking tools aimed at curbing possible \"smuggling and diversion\" as CEO Jensen Huang heads to Washington to face lawmakers. The new effort will require non-U.S. neocloud providers to use Fleet Intelligence to help track and verify a chip's identity, the company said in a release. Nvidia said the technology is already used in at least 100,000 data center GPUs. \"We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and",
+          "snippet": "Nvidia on Monday broadened its national security and export control programs, including chip-tracking tools aimed at curbing possible \"smuggling and diversion\" as CEO Jensen Huang heads to Washington to face lawmakers. The new effort will require non-U.S. neocloud providers to use Fleet Intelligence to help track and verify a chip's identity, the company said in a release. Nvidia said the technology is already used in at least 100,000 data center GPUs. \"We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and",
+          "score": 0.6693127,
+          "origin": "tavily"
+        },
+        {
+          "title": "Nvidia's Jensen Huang to appear Tuesday for closed-door testimony with House committees - CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees",
+          "domain": "www.cbsnews.com",
+          "published_date": "Mon, 30 Nov 2026 20:18:00 GMT",
+          "text": "On Monday, Nvidia announced it is expanding its national security and export control compliance programs to limit which countries have access to its technology. It marked a pivot for Huang, who took issue with U.S. government bans on the sale of U.S. tech in China in an interview with CBS News in September. \"Every single chip company should go and serve the world, compete for the world,\" he told CBS News. \"That's all about competing. America is about competition.\" [...] \"The regular intelligence briefings provided to the House Intelligence Committee mean we are uniquely positioned to ask Mr. H",
+          "snippet": "On Monday, Nvidia announced it is expanding its national security and export control compliance programs to limit which countries have access to its technology. It marked a pivot for Huang, who took issue with U.S. government bans on the sale of U.S. tech in China in an interview with CBS News in September. \"Every single chip company should go and serve the world, compete for the world,\" he told CBS News. \"That's all about competing. America is about competition.\" [...] \"The regular intelligence briefings provided to the House Intelligence Committee mean we are uniquely positioned to ask Mr. H",
+          "score": 0.6475754,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Google Search Console AI Click Data Reportedly Planned",
+      "link": "https://www.affiversemedia.com/google-search-console-ai-click-data",
+      "description": "[www.affiversemedia.com] Google is reportedly preparing to add click data to Search Console’s dedicated generative AI report, giving publishers a clearer view of traffic from AI search features. The plans were reported in the Search Engine Roundtable on November 29, citing an anonymous source. As of November 30, Google has not announced the reported rollout. For affiliate publishers, separate reporting could help show whether appearances in AI answers bring readers to reviews, comparisons, and buying guides. Schwartz’s source expects click data in the coming weeks. The article does not provide a confirmed launch date [docs.google.com] This guide compares ten tools and services that address URL discovery and submission, including Google Search Console, IndexNow, WordPress plugins, and third-",
+      "publish_time": "Mon, 30 Nov 2026 16:00:00 GMT",
+      "content": "[www.affiversemedia.com] Google is reportedly preparing to add click data to Search Console’s dedicated generative AI report, giving publishers a clearer view of traffic from AI search features. The plans were reported in the Search Engine Roundtable on November 29, citing an anonymous source. As of November 30, Google has not announced the reported rollout. For affiliate publishers, separate reporting could help show whether appearances in AI answers bring readers to reviews, comparisons, and buying guides. Schwartz’s source expects click data in the coming weeks. The article does not provide a confirmed launch date [docs.google.com] This guide compares ten tools and services that address URL discovery and submission, including Google Search Console, IndexNow, WordPress plugins, and third-",
+      "priority": 1,
+      "source": "www.affiversemedia.com",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Google expands its tools for publishers as search traffic dries up",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Google expands its tools for publishers as search traffic dries up",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+        "evidence_count": "2",
+        "evidence_domains": "docs.google.com,www.affiversemedia.com",
+        "evidence_urls": "https://www.affiversemedia.com/google-search-console-ai-click-data|https://docs.google.com/document/d/1EREuxpBlSlRu40xWGoioSSXwMUhk8eDWVtAijq2SKnM/edit"
+      },
+      "evidence": [
+        {
+          "title": "Google Search Console AI Click Data Reportedly Planned",
+          "url": "https://www.affiversemedia.com/google-search-console-ai-click-data",
+          "domain": "www.affiversemedia.com",
+          "published_date": "Mon, 30 Nov 2026 16:00:00 GMT",
+          "text": "Google is reportedly preparing to add click data to Search Console’s dedicated generative AI report, giving publishers a clearer view of traffic from AI search features. The plans were reported in the Search Engine Roundtable on November 29, citing an anonymous source. As of November 30, Google has not announced the reported rollout. For affiliate publishers, separate reporting could help show whether appearances in AI answers bring readers to reviews, comparisons, and buying guides. Schwartz’s source expects click data in the coming weeks. The article does not provide a confirmed launch date",
+          "snippet": "Google is reportedly preparing to add click data to Search Console’s dedicated generative AI report, giving publishers a clearer view of traffic from AI search features. The plans were reported in the Search Engine Roundtable on November 29, citing an anonymous source. As of November 30, Google has not announced the reported rollout. For affiliate publishers, separate reporting could help show whether appearances in AI answers bring readers to reviews, comparisons, and buying guides. Schwartz’s source expects click data in the coming weeks. The article does not provide a confirmed launch date",
+          "score": 0.5745738,
+          "origin": "tavily"
+        },
+        {
+          "title": "Google Indexing Tools Buying Guide 2026",
+          "url": "https://docs.google.com/document/d/1EREuxpBlSlRu40xWGoioSSXwMUhk8eDWVtAijq2SKnM/edit",
+          "domain": "docs.google.com",
+          "published_date": "Mon, 30 Nov 2026 16:00:00 GMT",
+          "text": "This guide compares ten tools and services that address URL discovery and submission, including Google Search Console, IndexNow, WordPress plugins, and third-",
+          "snippet": "This guide compares ten tools and services that address URL discovery and submission, including Google Search Console, IndexNow, WordPress plugins, and third-",
+          "score": 0.19790912,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "description": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […] [finance.yahoo.com] Huang and Nvidia general counsel Tim Teter, meanwhile, will be across town testifying in a closed-door hearing before the chairs and ranking members of the Foreign Affairs Committee and Select Committee on China about shipments of Nvidia chips to China. The hearing was initially expected to include members of the House Intelligence Committee as well, but the latest guidance excludes it. Nvidia was on top of the world during last year's GTC DC. The company's market capitalization reached $5 trillion for the first time, just months after it reached $4 trillion, and Huang was seen as the untoucha",
+      "publish_time": "2026-12-01T10:21:28-05:00",
+      "content": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […] [finance.yahoo.com] Huang and Nvidia general counsel Tim Teter, meanwhile, will be across town testifying in a closed-door hearing before the chairs and ranking members of the Foreign Affairs Committee and Select Committee on China about shipments of Nvidia chips to China. The hearing was initially expected to include members of the House Intelligence Committee as well, but the latest guidance excludes it. Nvidia was on top of the world during last year's GTC DC. The company's market capitalization reached $5 trillion for the first time, just months after it reached $4 trillion, and Huang was seen as the untoucha",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+        "selection_description": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "2",
+        "evidence_urls": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress|https://finance.yahoo.com/technology/article/nvidia-hosts-gtc-dc-event-as-ceo-jensen-huang-testifies-across-town-192355142.html"
+      },
+      "evidence": [
+        {
+          "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-01T10:21:28-05:00",
+          "text": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […]",
+          "snippet": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-hosts-gtc-dc-event-as-ceo-jensen-huang-testifies-across-town-192355142.html",
+          "domain": "finance.yahoo.com",
+          "published_date": "Mon, 30 Nov 2026 19:23:55 GMT",
+          "text": "Huang and Nvidia general counsel Tim Teter, meanwhile, will be across town testifying in a closed-door hearing before the chairs and ranking members of the Foreign Affairs Committee and Select Committee on China about shipments of Nvidia chips to China. The hearing was initially expected to include members of the House Intelligence Committee as well, but the latest guidance excludes it. Nvidia was on top of the world during last year's GTC DC. The company's market capitalization reached $5 trillion for the first time, just months after it reached $4 trillion, and Huang was seen as the untoucha",
+          "snippet": "Huang and Nvidia general counsel Tim Teter, meanwhile, will be across town testifying in a closed-door hearing before the chairs and ranking members of the Foreign Affairs Committee and Select Committee on China about shipments of Nvidia chips to China. The hearing was initially expected to include members of the House Intelligence Committee as well, but the latest guidance excludes it. Nvidia was on top of the world during last year's GTC DC. The company's market capitalization reached $5 trillion for the first time, just months after it reached $4 trillion, and Huang was seen as the untoucha",
+          "score": 0.23196201,
+          "origin": "tavily"
+        }
+      ]
+    }
+  ],
+  "enrichment": {
+    "report_date": "2026-12-02",
+    "reference_dt": "2026-12-02T00:29:18.136791+08:00",
+    "enabled": true,
+    "applied": true,
+    "skip_reason": null,
+    "error": null,
+    "input_count": 24,
+    "input_story_count": 10,
+    "input_lead_count": 14,
+    "lead_resolution_calls": 15,
+    "lead_resolved_count": 6,
+    "lead_unresolved_count": 8,
+    "lead_resolution_runs": [
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 6,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Huang defends China chip strategy, denies national security violations",
+        "query": "Huang defends China chip strategy, denies national security violations",
+        "search_depth": "advanced",
+        "latency_ms": 6133.31,
+        "result_count": 2,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 7,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Canada may take some public services offline following AI-powered hacks on government departments",
+        "query": "Canada may take some public services offline following AI-powered hacks on government departments",
+        "search_depth": "advanced",
+        "latency_ms": 6383.81,
+        "result_count": 3,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 8,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+        "query": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+        "search_depth": "advanced",
+        "latency_ms": 6341.63,
+        "result_count": 4,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 9,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+        "query": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+        "search_depth": "advanced",
+        "latency_ms": 9932.7,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 5,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 10,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "query": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "search_depth": "advanced",
+        "latency_ms": 6687.7,
+        "result_count": 3,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 13,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+        "query": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+        "search_depth": "advanced",
+        "latency_ms": 5561.94,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 14,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Pure raises $13 million to build a modern market for precious metals",
+        "query": "Pure raises $13 million to build a modern market for precious metals",
+        "search_depth": "advanced",
+        "latency_ms": 7067.86,
+        "result_count": 2,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 15,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Disney+ and Hulu officially merge into one streaming app",
+        "query": "Disney+ and Hulu officially merge into one streaming app",
+        "search_depth": "advanced",
+        "latency_ms": 7155.42,
+        "result_count": 4,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 16,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Threads now lets users propose and vote on new communities, adds recommendations",
+        "query": "Threads now lets users propose and vote on new communities, adds recommendations",
+        "search_depth": "advanced",
+        "latency_ms": 9812.35,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 2,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 17,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Khosla Ventures files to raise more than $6B across three new funds",
+        "query": "Khosla Ventures files to raise more than $6B across three new funds",
+        "search_depth": "advanced",
+        "latency_ms": 5013.29,
+        "result_count": 4,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 18,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "YouTube launches year-end recaps for videos and music",
+        "query": "YouTube launches year-end recaps for videos and music",
+        "search_depth": "advanced",
+        "latency_ms": 9104.88,
+        "result_count": 3,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 19,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
+        "query": "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
+        "search_depth": "advanced",
+        "latency_ms": 4909.2,
+        "result_count": 2,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 20,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Yuka becomes a Yelp for consumer goods with its new reviews feature",
+        "query": "Yuka becomes a Yelp for consumer goods with its new reviews feature",
+        "search_depth": "advanced",
+        "latency_ms": 9711.04,
+        "result_count": 5,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 23,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Google expands its tools for publishers as search traffic dries up",
+        "query": "Google expands its tools for publishers as search traffic dries up",
+        "search_depth": "advanced",
+        "latency_ms": 10761.65,
+        "result_count": 5,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 6,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "Huang defends China chip strategy, denies national security violations",
+        "query": "In Focus | After Nvidia’s crisis, how high will the US chip wall against China go? | South China Morning Post official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 6873.37,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      }
+    ],
+    "lead_terminal_error_code": null,
+    "observation_signals": [
+      {
+        "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+        "reason": "no_publishable_evidence"
+      },
+      {
+        "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+        "reason": "no_publishable_evidence"
+      },
+      {
+        "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+        "reason": "no_publishable_evidence"
+      },
+      {
+        "title": "Pure raises $13 million to build a modern market for precious metals",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+        "reason": "no_publishable_evidence"
+      },
+      {
+        "title": "Threads now lets users propose and vote on new communities, adds recommendations",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
+        "reason": "no_publishable_evidence"
+      },
+      {
+        "title": "Khosla Ventures files to raise more than $6B across three new funds",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+        "reason": "no_publishable_evidence"
+      },
+      {
+        "title": "YouTube launches year-end recaps for videos and music",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/",
+        "reason": "no_publishable_evidence"
+      },
+      {
+        "title": "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/",
+        "reason": "no_publishable_evidence"
+      }
+    ],
+    "publishability_rejected": [],
+    "stage_failures": [],
+    "prefiltered_count": 24,
+    "prefilter_stats": {},
+    "prefilter_bucket_counts": {
+      "core_ai": 0,
+      "ai_neighbor": 0,
+      "generic_or_low_signal": 0
+    },
+    "verify_calls": 0,
+    "refill_calls": 0,
+    "fallback_calls": 0,
+    "total_calls": 30,
+    "cluster_count": 0,
+    "clustered_prefilter_count": 0,
+    "cluster_potential_verify_saved_calls": 0,
+    "verify_saved_calls": 0,
+    "reserved_refill_calls": 0,
+    "verified_count": 0,
+    "neighbor_candidates_verified_count": 0,
+    "neighbor_candidates_outside_24h_count": 0,
+    "neighbor_candidates_no_match_count": 0,
+    "preserved_error_count": 0,
+    "preserved_budget_count": 0,
+    "priority_refilled_count": 0,
+    "secondary_refilled_count": 0,
+    "media_refilled_count": 0,
+    "official_refilled_count": 0,
+    "refill_needed_count": 0,
+    "refill_remaining_count": 0,
+    "near_duplicate_rejected_count": 0,
+    "story_cluster_rejected_count": 0,
+    "secondary_duplicate_slip_count": 0,
+    "final_count": 16,
+    "strict_final_count": 16,
+    "strict_refill_accepted_count": 0,
+    "lenient_candidate_count": 0,
+    "proven_within_72h_count": 0,
+    "missing_date_unproven_count": 0,
+    "outside_72h_rejected_count": 0,
+    "lenient_non_ai_count": 0,
+    "lenient_duplicate_or_cluster_count": 0,
+    "lenient_selected_preview": [],
+    "lenient_refill_diagnostics": {
+      "enabled": false,
+      "window_hours": 72,
+      "request_window_hours": 24,
+      "start_date": null,
+      "end_date": null,
+      "stages": {}
+    },
+    "stop_reason": "budget_exhausted",
+    "priority_refill_runs": [],
+    "secondary_refill_runs": [],
+    "official_fallback_runs": [],
+    "priority_refilled_candidates": [],
+    "secondary_refilled_candidates": [],
+    "official_refilled_candidates": [],
+    "accepted_by_stage_preview": {
+      "candidate_enrichment": [
+        "Anthropic says its AI hasn’t broken current encryption standards",
+        "OpenAI countersues Apple for allegedly stealing trade secrets",
+        "Apple’s improving Siri AI responses through licensing deals with several news publishers"
+      ]
+    },
+    "parameters": {
+      "min_articles": 0,
+      "strict_hours": 24,
+      "trust_env": true,
+      "max_total_calls": 30,
+      "max_verify_calls": 0,
+      "max_refill_rounds": 0,
+      "refill_max_results": 8,
+      "refill_search_window_hours": 24,
+      "verify_search_depth": "basic",
+      "verify_max_results": 3,
+      "max_lead_candidates": 10,
+      "lead_search_rounds": 2,
+      "lead_search_depth": "advanced",
+      "lead_max_age_hours": 72,
+      "priority_refill_media_whitelist": [
+        "thenextweb.com",
+        "venturebeat.com"
+      ],
+      "secondary_refill_candidate_domains": [
+        "reuters.com",
+        "arstechnica.com"
+      ],
+      "official_fallback_domains": [
+        "openai.com",
+        "anthropic.com",
+        "ai.google.dev",
+        "x.ai",
+        "deepseek.com",
+        "qwenlm.github.io",
+        "bigmodel.cn",
+        "moonshot.cn",
+        "volcengine.com",
+        "tencent.com"
+      ],
+      "enable_fuzzy_second_pass": false,
+      "enable_official_fallback": false,
+      "lenient_refill_diagnostics_enabled": false,
+      "lenient_refill_window_hours": 72
+    },
+    "notes": [
+      "Only fetched candidates were enriched; independent refill stages were not run."
+    ],
+    "candidate_queue_count": 24,
+    "candidate_dropped_count": 0,
+    "candidate_dropped": [],
+    "candidate_processed_count": 24,
+    "candidate_enrichment_calls": 30,
+    "candidate_enrichment_runs": [
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 1,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Anthropic says its AI hasn’t broken current encryption standards",
+        "query": "Anthropic says its AI hasn’t broken current encryption standards https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "search_depth": "advanced",
+        "latency_ms": 5346.27,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 2,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+        "query": "OpenAI countersues Apple for allegedly stealing trade secrets https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+        "search_depth": "advanced",
+        "latency_ms": 9236.81,
+        "result_count": 5,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 3,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+        "query": "Apple’s improving Siri AI responses through licensing deals with several news publishers https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+        "search_depth": "advanced",
+        "latency_ms": 6243.42,
+        "result_count": 2,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 4,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+        "query": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+        "search_depth": "advanced",
+        "latency_ms": 5961.02,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 5,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 5,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Valve cancels indie game showcase amid a deluge of AI slop",
+        "query": "Valve cancels indie game showcase amid a deluge of AI slop https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+        "search_depth": "advanced",
+        "latency_ms": 5166.72,
+        "result_count": 5,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 6,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Huang defends China chip strategy, denies national security violations",
+        "query": "Huang defends China chip strategy, denies national security violations",
+        "search_depth": "advanced",
+        "latency_ms": 6133.31,
+        "result_count": 2,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 7,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Canada may take some public services offline following AI-powered hacks on government departments",
+        "query": "Canada may take some public services offline following AI-powered hacks on government departments",
+        "search_depth": "advanced",
+        "latency_ms": 6383.81,
+        "result_count": 3,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 8,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+        "query": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+        "search_depth": "advanced",
+        "latency_ms": 6341.63,
+        "result_count": 4,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 9,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+        "query": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+        "search_depth": "advanced",
+        "latency_ms": 9932.7,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 5,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 10,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "query": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "search_depth": "advanced",
+        "latency_ms": 6687.7,
+        "result_count": 3,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 11,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "The College Board says SAT test taker data was breached with help from AI",
+        "query": "The College Board says SAT test taker data was breached with help from AI https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+        "search_depth": "advanced",
+        "latency_ms": 4790.08,
+        "result_count": 4,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 12,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Amazon launches AI office apps to challenge Microsoft and Google",
+        "query": "Amazon launches AI office apps to challenge Microsoft and Google https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+        "search_depth": "advanced",
+        "latency_ms": 8535.75,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 13,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+        "query": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+        "search_depth": "advanced",
+        "latency_ms": 5561.94,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 14,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Pure raises $13 million to build a modern market for precious metals",
+        "query": "Pure raises $13 million to build a modern market for precious metals",
+        "search_depth": "advanced",
+        "latency_ms": 7067.86,
+        "result_count": 2,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 15,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Disney+ and Hulu officially merge into one streaming app",
+        "query": "Disney+ and Hulu officially merge into one streaming app",
+        "search_depth": "advanced",
+        "latency_ms": 7155.42,
+        "result_count": 4,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 16,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Threads now lets users propose and vote on new communities, adds recommendations",
+        "query": "Threads now lets users propose and vote on new communities, adds recommendations",
+        "search_depth": "advanced",
+        "latency_ms": 9812.35,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 2,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 17,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Khosla Ventures files to raise more than $6B across three new funds",
+        "query": "Khosla Ventures files to raise more than $6B across three new funds",
+        "search_depth": "advanced",
+        "latency_ms": 5013.29,
+        "result_count": 4,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 18,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "YouTube launches year-end recaps for videos and music",
+        "query": "YouTube launches year-end recaps for videos and music",
+        "search_depth": "advanced",
+        "latency_ms": 9104.88,
+        "result_count": 3,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 19,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
+        "query": "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
+        "search_depth": "advanced",
+        "latency_ms": 4909.2,
+        "result_count": 2,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 20,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Yuka becomes a Yelp for consumer goods with its new reviews feature",
+        "query": "Yuka becomes a Yelp for consumer goods with its new reviews feature",
+        "search_depth": "advanced",
+        "latency_ms": 9711.04,
+        "result_count": 5,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 21,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+        "query": "Anthropic’s CEO is still calling for someone to put the brakes on AI https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+        "search_depth": "advanced",
+        "latency_ms": 6310.7,
+        "result_count": 5,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 22,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+        "query": "Now Jensen Huang says Nvidia will get tough on AI export controls https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+        "search_depth": "advanced",
+        "latency_ms": 7124.74,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 23,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Google expands its tools for publishers as search traffic dries up",
+        "query": "Google expands its tools for publishers as search traffic dries up",
+        "search_depth": "advanced",
+        "latency_ms": 10761.65,
+        "result_count": 5,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 24,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+        "query": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’ https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+        "search_depth": "advanced",
+        "latency_ms": 5249.19,
+        "result_count": 1,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 1,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "Anthropic says its AI hasn’t broken current encryption standards",
+        "query": "Anthropic Reveals AI Cryptography Breakthrough—But Says Existing Encryption Remains Safe official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 5008.12,
+        "result_count": 3,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 2,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+        "query": "OpenAI countersues Apple for allegedly stealing trade secrets | The Verge official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 5302.07,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 3,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+        "query": "Apple’s improving Siri AI responses through licensing deals with several news publishers Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI respons official announceme",
+        "search_depth": "advanced",
+        "latency_ms": 6149.93,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 5,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 4,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+        "query": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, official announceme",
+        "search_depth": "advanced",
+        "latency_ms": 5874.09,
+        "result_count": 3,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 5,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "Valve cancels indie game showcase amid a deluge of AI slop",
+        "query": "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from | PC Gamer official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 5343.27,
+        "result_count": 5,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 6,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "Huang defends China chip strategy, denies national security violations",
+        "query": "In Focus | After Nvidia’s crisis, how high will the US chip wall against China go? | South China Morning Post official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 6873.37,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      }
+    ],
+    "story_enrichment_calls": 15,
+    "terminal_error_code": null,
+    "recent_dedupe": {
+      "window_days": 3,
+      "checked_days": [
+        "2026-11-30"
+      ],
+      "removed": []
+    }
+  },
+  "summary": {
+    "policy": "required_ai",
+    "items": [
+      {
+        "article_id": "a1",
+        "title": "Anthropic says its AI hasn’t broken current encryption standards",
+        "summary": "Anthropic称其AI发现的新数学方法虽能攻击格密码，但速度太慢暂无现实威胁。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+        "why_it_matters": "缓解市场对量子计算破解加密的恐慌，确认现有系统仍安全。",
+        "source_label": "The Verge",
+        "published_at": "2026-11-30T18:06:28-05:00",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a2",
+        "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+        "summary": "OpenAI反诉Apple通过前员工窃取机密并胁迫供应商阻碍竞争。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+        "why_it_matters": "加剧科技巨头间法律冲突，可能影响供应链合作与人才流动。",
+        "source_label": "The Verge",
+        "published_at": "2026-11-30T14:14:07-05:00",
+        "confidence": "direct"
+      },
+      {
+        "article_id": "a3",
+        "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+        "summary": "Apple宣布与多家新闻机构签约以获取授权内容增强Siri回答准确性。",
+        "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+        "why_it_matters": "推动AI生成内容合规化，为语音助手提供实时权威信息源。",
+        "source_label": "The Verge",
+        "published_at": "2026-11-30T10:15:41-05:00",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a13",
+        "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+        "summary": "Anthropic CEO呼吁立法限制AI自我迭代速度以管控前沿模型风险。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+        "why_it_matters": "引发对AI发展监管政策的讨论，可能影响行业研发节奏。",
+        "source_label": "The Verge",
+        "published_at": "2026-11-30T10:10:04-05:00",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a4",
+        "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+        "summary": "Nvidia与SpaceX联合设计可容纳72颗Rubin GPU的太空AI服务器。",
+        "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+        "why_it_matters": "拓展AI算力至太空场景，提升卫星数据处理能力与部署密度。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-01T09:55:32-05:00",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a5",
+        "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+        "summary": "Valve取消原定于明年二月举办的Steam Next Fest因游戏提交量激增。",
+        "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+        "why_it_matters": "反映AI生成内容冲击审核流程，迫使平台调整发布策略。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-01T06:48:41-05:00",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a6",
+        "title": "In Focus | After Nvidia’s crisis, how high will the US chip wall against China go? | South China Morning Post",
+        "summary": "分析认为Nvidia危机后美国对华芯片封锁策略可能重新收紧。",
+        "url": "https://www.scmp.com/tech/tech-war/article/3376291/after-nvidias-crisis-how-high-will-us-chip-wall-against-china-go",
+        "why_it_matters": "地缘政治紧张局势升级，影响全球半导体供应链与技术合作。",
+        "source_label": "scmp.com",
+        "published_at": "Mon, 30 Nov 2026 22:00:17 GMT",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a7",
+        "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+        "summary": "AI整合初创公司Aries Global获General Catalyst五亿美元非稀释融资。",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-rollup-startup-aries-global-080000390.html",
+        "why_it_matters": "显示资本看好AI赋能传统软件并购模式，推动行业整合趋势。",
+        "source_label": "finance.yahoo.com",
+        "published_at": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a9",
+        "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+        "summary": "Amazon推出Quick Docs等三款AI原生办公应用挑战微软和Google。",
+        "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+        "why_it_matters": "重塑云端协作工具格局，强化AI代理在文档处理中的核心地位。",
+        "source_label": "The Verge",
+        "published_at": "2026-11-30T08:14:30-05:00",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a14",
+        "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+        "summary": "Nvidia增设合规高管职位并扩大出口管制以追踪芯片流向防止走私。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+        "why_it_matters": "加强技术出口合规管理，回应政府关切并降低地缘政治风险。",
+        "source_label": "The Verge",
+        "published_at": "2026-11-30T10:03:11-05:00",
+        "confidence": "corroborated"
+      }
+    ],
+    "discussion_topic": "你最关注哪条AI新闻？",
+    "provider": "ModelScope",
+    "model": "Qwen/Qwen3.5-35B-A3B",
+    "input_fingerprint": "af0789227a5c58903b46d91d09c946950e73546f32428ee0c4c30eafe1edb5c0",
+    "prompt_fingerprint": "392b0f4b3ccf385ce048dbb8b26be130c7bcebd93533425c502b006114bf622c",
+    "attempts": [
+      {
+        "provider": "ModelScope",
+        "model": "Qwen/Qwen3.5-35B-A3B",
+        "status": "ok",
+        "error_kind": null
+      }
+    ],
+    "selection_policy": "source_balanced_v2",
+    "candidate_article_ids": [
+      "a1",
+      "a2",
+      "a3",
+      "a13",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a9",
+      "a14"
+    ],
+    "selection_diagnostics": {
+      "selection_policy": "source_balanced_v2",
+      "catalog_schema_version": 1,
+      "catalog_as_of": "2026-07-18",
+      "input_count": 16,
+      "qualified_count": 16,
+      "core_ai_input_count": 11,
+      "candidate_story_count": 16,
+      "selected_count": 10,
+      "unique_story_count": 10,
+      "duplicate_story_rejected_count": 0,
+      "story_clusters": [],
+      "source_counts": {
+        "finance.yahoo.com": 1,
+        "theverge": 8,
+        "www.scmp.com": 1
+      },
+      "primary_entity_counts": {
+        "amazon": 1,
+        "anthropic": 2,
+        "apple": 1,
+        "nvidia": 2,
+        "openai": 1
+      },
+      "mentioned_entity_counts": {
+        "amazon": 1,
+        "anthropic": 3,
+        "apple": 2,
+        "google": 1,
+        "meta": 1,
+        "microsoft": 1,
+        "nvidia": 2,
+        "openai": 2
+      },
+      "model_family_counts": {
+        "gpt": 1
+      },
+      "topic_counts": {
+        "funding_business": 1,
+        "legal_policy": 1,
+        "model_release": 1,
+        "other_ai": 2,
+        "product_access": 2,
+        "research_benchmark": 1,
+        "safety_security": 2
+      },
+      "region_counts": {
+        "us": 7
+      },
+      "quota_relaxations": [
+        {
+          "article_id": "a9",
+          "constraints": [
+            "source_cap"
+          ]
+        },
+        {
+          "article_id": "a14",
+          "constraints": [
+            "source_cap"
+          ]
+        }
+      ],
+      "selected_metadata": [
+        {
+          "article_id": "a1",
+          "relevance_level": 3,
+          "primary_entity": "anthropic",
+          "mentioned_entities": [
+            "anthropic"
+          ],
+          "model_families": [],
+          "topic": "research_benchmark",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a2",
+          "relevance_level": 3,
+          "primary_entity": "openai",
+          "mentioned_entities": [
+            "openai",
+            "apple"
+          ],
+          "model_families": [
+            "gpt"
+          ],
+          "topic": "legal_policy",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a3",
+          "relevance_level": 3,
+          "primary_entity": "apple",
+          "mentioned_entities": [
+            "apple",
+            "meta",
+            "anthropic",
+            "openai"
+          ],
+          "model_families": [],
+          "topic": "other_ai",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a13",
+          "relevance_level": 3,
+          "primary_entity": "anthropic",
+          "mentioned_entities": [
+            "anthropic"
+          ],
+          "model_families": [],
+          "topic": "product_access",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a4",
+          "relevance_level": 2,
+          "primary_entity": "nvidia",
+          "mentioned_entities": [
+            "nvidia"
+          ],
+          "model_families": [],
+          "topic": "product_access",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a5",
+          "relevance_level": 2,
+          "primary_entity": "",
+          "mentioned_entities": [],
+          "model_families": [],
+          "topic": "other_ai",
+          "regions": []
+        },
+        {
+          "article_id": "a6",
+          "relevance_level": 2,
+          "primary_entity": "",
+          "mentioned_entities": [],
+          "model_families": [],
+          "topic": "safety_security",
+          "regions": []
+        },
+        {
+          "article_id": "a7",
+          "relevance_level": 2,
+          "primary_entity": "",
+          "mentioned_entities": [],
+          "model_families": [],
+          "topic": "funding_business",
+          "regions": []
+        },
+        {
+          "article_id": "a9",
+          "relevance_level": 2,
+          "primary_entity": "amazon",
+          "mentioned_entities": [
+            "amazon",
+            "microsoft",
+            "google"
+          ],
+          "model_families": [],
+          "topic": "model_release",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a14",
+          "relevance_level": 2,
+          "primary_entity": "nvidia",
+          "mentioned_entities": [
+            "nvidia"
+          ],
+          "model_families": [],
+          "topic": "safety_security",
+          "regions": [
+            "us"
+          ]
+        }
+      ]
+    },
+    "validation_passed": true,
+    "presentation": "fact_impact_v1"
+  },
+  "pipeline_diagnostics": {
+    "status": "degraded",
+    "failures": [
+      {
+        "stage": "fetch.agihunt_trending",
+        "code": "headless_chrome_render_failed",
+        "count": 1
+      }
+    ]
+  }
+}
