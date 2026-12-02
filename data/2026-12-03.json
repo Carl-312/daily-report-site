@@ -1,0 +1,2184 @@
+{
+  "date": "2026-12-03",
+  "articles": [
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "description": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […] [www.tmgm.com] This product strategy reflects a shift in how Google competes in AI models. Instead of relying on a single flagship model to cover every use case, the company is introducing different models based on task complexity, response speed and price sensitivity, allowing developers and enterprise customers to choose the balance of performance and cost that suits their needs. Market Insight: [...] The Gemini 4 family is developing a more clearly defined product hierarchy. Carbon is currently Google’s flagship model, designed for the most complex, long-running projects, deep reasoning and advanced scien [discuss.ai.google.dev] slower since Nov 22: same model, same context size, time to first output went from ~6 s to 40–200 s (data from 1,000+ requests)&lt;/a&gt; &lt;/span&gt; &lt;div class=\"link-bottom-line\"&gt; &lt;a href='/c/antigravity/64' class='badge-wrapper bullet'&gt; &lt;span class='badge-category-bg' style='background-color: #3AB54A'&gt;&lt;/span&gt; &lt;span class='badge-category clear-badge'&gt; &lt;span class='category-name'&gt;Google Antigravity&lt;/span&gt; &lt;/span&gt; &lt;/a&gt; &lt;div class=\"discourse-tags\"&gt; &lt;a href=' class='discourse-tag'&gt;feedback&lt;/a&gt; ,&nbsp; &lt;a href=' class='di [www.techradar.com] Multiplying agents also multiplies exposure. Antigravity has a history here, from an agent wiping a developer's entire drive to researchers flagging commands that execute automatically under default settings. Google has meanwhile wound down its Jules coding agent to concentrate on Antigravity, so the stakes for this platform are only rising. Customer feedback on the model has been positive, too: Thai Tran, AI product lead at Glean, told VentureBeat that Neon \"matched or exceeded Gemini 4 Carbon on overall quality at 3x the speed.\" [...] What did Google actually show? Neon is the newest of Goog",
+      "publish_time": "2026-12-02T14:01:43-05:00",
+      "content": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […] [www.tmgm.com] This product strategy reflects a shift in how Google competes in AI models. Instead of relying on a single flagship model to cover every use case, the company is introducing different models based on task complexity, response speed and price sensitivity, allowing developers and enterprise customers to choose the balance of performance and cost that suits their needs. Market Insight: [...] The Gemini 4 family is developing a more clearly defined product hierarchy. Carbon is currently Google’s flagship model, designed for the most complex, long-running projects, deep reasoning and advanced scien [discuss.ai.google.dev] slower since Nov 22: same model, same context size, time to first output went from ~6 s to 40–200 s (data from 1,000+ requests)&lt;/a&gt; &lt;/span&gt; &lt;div class=\"link-bottom-line\"&gt; &lt;a href='/c/antigravity/64' class='badge-wrapper bullet'&gt; &lt;span class='badge-category-bg' style='background-color: #3AB54A'&gt;&lt;/span&gt; &lt;span class='badge-category clear-badge'&gt; &lt;span class='category-name'&gt;Google Antigravity&lt;/span&gt; &lt;/span&gt; &lt;/a&gt; &lt;div class=\"discourse-tags\"&gt; &lt;a href=' class='discourse-tag'&gt;feedback&lt;/a&gt; ,&nbsp; &lt;a href=' class='di [www.techradar.com] Multiplying agents also multiplies exposure. Antigravity has a history here, from an agent wiping a developer's entire drive to researchers flagging commands that execute automatically under default settings. Google has meanwhile wound down its Jules coding agent to concentrate on Antigravity, so the stakes for this platform are only rising. Customer feedback on the model has been positive, too: Thai Tran, AI product lead at Glean, told VentureBeat that Neon \"matched or exceeded Gemini 4 Carbon on overall quality at 3x the speed.\" [...] What did Google actually show? Neon is the newest of Goog",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "selection_description": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch|https://www.tmgm.com/en/analysis/market-insight/google-gemini-neon-leads|https://discuss.ai.google.dev/t/gemini-4-carbon-high-and-medium-take-minutes-to-deliver-the-final-answer-in-antigravity-2-36-0/208036"
+      },
+      "evidence": [
+        {
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-02T14:01:43-05:00",
+          "text": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+          "snippet": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Jefferies Says Google Leads the AI Model Race as Gemini 4 Neon Launches and Quarterly Cloud Revenue Doubles—Shares Target $400!",
+          "url": "https://www.tmgm.com/en/analysis/market-insight/google-gemini-neon-leads",
+          "domain": "www.tmgm.com",
+          "published_date": "Tue, 01 Dec 2026 00:00:00 GMT",
+          "text": "This product strategy reflects a shift in how Google competes in AI models. Instead of relying on a single flagship model to cover every use case, the company is introducing different models based on task complexity, response speed and price sensitivity, allowing developers and enterprise customers to choose the balance of performance and cost that suits their needs. Market Insight: [...] The Gemini 4 family is developing a more clearly defined product hierarchy. Carbon is currently Google’s flagship model, designed for the most complex, long-running projects, deep reasoning and advanced scien",
+          "snippet": "This product strategy reflects a shift in how Google competes in AI models. Instead of relying on a single flagship model to cover every use case, the company is introducing different models based on task complexity, response speed and price sensitivity, allowing developers and enterprise customers to choose the balance of performance and cost that suits their needs. Market Insight: [...] The Gemini 4 family is developing a more clearly defined product hierarchy. Carbon is currently Google’s flagship model, designed for the most complex, long-running projects, deep reasoning and advanced scien",
+          "score": 0.25460163,
+          "origin": "tavily"
+        },
+        {
+          "title": "Gemini 4 Carbon High and Medium take minutes to deliver the final answer in Antigravity 2.36.0 - Google Antigravity - Google AI Developers Forum",
+          "url": "https://discuss.ai.google.dev/t/gemini-4-carbon-high-and-medium-take-minutes-to-deliver-the-final-answer-in-antigravity-2-36-0/208036",
+          "domain": "discuss.ai.google.dev",
+          "published_date": "Tue, 01 Dec 2026 17:39:42 GMT",
+          "text": "slower since Nov 22: same model, same context size, time to first output went from ~6 s to 40–200 s (data from 1,000+ requests)&lt;/a&gt; &lt;/span&gt; &lt;div class=\"link-bottom-line\"&gt; &lt;a href='/c/antigravity/64' class='badge-wrapper bullet'&gt; &lt;span class='badge-category-bg' style='background-color: #3AB54A'&gt;&lt;/span&gt; &lt;span class='badge-category clear-badge'&gt; &lt;span class='category-name'&gt;Google Antigravity&lt;/span&gt; &lt;/span&gt; &lt;/a&gt; &lt;div class=\"discourse-tags\"&gt; &lt;a href=' class='discourse-tag'&gt;feedback&lt;/a&gt; ,&nbsp; &lt;a href=' class='di",
+          "snippet": "slower since Nov 22: same model, same context size, time to first output went from ~6 s to 40–200 s (data from 1,000+ requests)&lt;/a&gt; &lt;/span&gt; &lt;div class=\"link-bottom-line\"&gt; &lt;a href='/c/antigravity/64' class='badge-wrapper bullet'&gt; &lt;span class='badge-category-bg' style='background-color: #3AB54A'&gt;&lt;/span&gt; &lt;span class='badge-category clear-badge'&gt; &lt;span class='category-name'&gt;Google Antigravity&lt;/span&gt; &lt;/span&gt; &lt;/a&gt; &lt;div class=\"discourse-tags\"&gt; &lt;a href=' class='discourse-tag'&gt;feedback&lt;/a&gt; ,&nbsp; &lt;a href=' class='di",
+          "score": 0.21634248,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "description": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […] [thedefiant.io] OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. By: AI The Defiant•OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. Loading this article… Related Posts OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby Google Rolls Out Gemini 4 Neon for Complex AI",
+      "publish_time": "2026-12-02T09:30:00-05:00",
+      "content": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […] [thedefiant.io] OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. By: AI The Defiant•OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. Loading this article… Related Posts OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby Google Rolls Out Gemini 4 Neon for Complex AI",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "OpenAI just dropped the cost of Dots by $80 a month",
+        "selection_description": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "2",
+        "evidence_urls": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign|https://thedefiant.io/frontier/ai/openai-brings-its-dots-ai-agents-to-chatgpt-plus"
+      },
+      "evidence": [
+        {
+          "title": "OpenAI just dropped the cost of Dots by $80 a month",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-02T09:30:00-05:00",
+          "text": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]",
+          "snippet": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "OpenAI Brings Its Dots AI Agents to ChatGPT Plus | Frontier",
+          "url": "https://thedefiant.io/frontier/ai/openai-brings-its-dots-ai-agents-to-chatgpt-plus",
+          "domain": "thedefiant.io",
+          "published_date": "Wed, 02 Dec 2026 14:44:11 GMT",
+          "text": "OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. By: AI The Defiant•OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. Loading this article… Related Posts OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby Google Rolls Out Gemini 4 Neon for Complex AI",
+          "snippet": "OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. By: AI The Defiant•OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. Loading this article… Related Posts OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby Google Rolls Out Gemini 4 Neon for Complex AI",
+          "score": 0.28130686,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "description": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […] [www.threads.com] Home New thread Search Messages Activity Profile Insights Log in More Thread 4.2K views verge 11h Anthropic seemed poised to end privacy — then its research dropped theverge.com Anthropic seemed poised to end privacy — then its research dropped 27 2 4 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead [apnews.com] “This collaboration should be part of a broader investment in cryptanalysis and in the design of more resilient cryptographic systems,” the group said. The group had recently posted a placeholder link on its website for a “forthcoming statement,” which helped to fuel online speculation about Anthropic’s announcement. Anthropic has previously published research about cryptographic weaknesses it said researchers used Claude to discover. In July, the company wrote in a blog post that Claude was able to find mathematical flaws in cryptographic algorithms, which it described as a “fundamental build [finance.yahoo.com] Of course, none of these swings came from the artificial intelligence (AI) company's business slowing down. With an annualized revenue run rate near $81 billion, Anthropic is growing faster than almost any company of its size. The bigger question is how much of that growth investors should be willing to pay for at a valuation of around $1.7 trillion, especially before Anthropic reports its first quarter as a public company. As an avid Claude user, I'm bullish on the technology's long-term potential. However, heavy compute commitments and steep losses leave lingering doubts about the near-term",
+      "publish_time": "2026-12-01T16:07:43-05:00",
+      "content": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […] [www.threads.com] Home New thread Search Messages Activity Profile Insights Log in More Thread 4.2K views verge 11h Anthropic seemed poised to end privacy — then its research dropped theverge.com Anthropic seemed poised to end privacy — then its research dropped 27 2 4 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead [apnews.com] “This collaboration should be part of a broader investment in cryptanalysis and in the design of more resilient cryptographic systems,” the group said. The group had recently posted a placeholder link on its website for a “forthcoming statement,” which helped to fuel online speculation about Anthropic’s announcement. Anthropic has previously published research about cryptographic weaknesses it said researchers used Claude to discover. In July, the company wrote in a blog post that Claude was able to find mathematical flaws in cryptographic algorithms, which it described as a “fundamental build [finance.yahoo.com] Of course, none of these swings came from the artificial intelligence (AI) company's business slowing down. With an annualized revenue run rate near $81 billion, Anthropic is growing faster than almost any company of its size. The bigger question is how much of that growth investors should be willing to pay for at a valuation of around $1.7 trillion, especially before Anthropic reports its first quarter as a public company. As an avid Claude user, I'm bullish on the technology's long-term potential. However, heavy compute commitments and steep losses leave lingering doubts about the near-term",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Anthropic seemed poised to end privacy — then its research dropped",
+        "selection_description": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped|https://www.threads.com/@verge/post/Dga6p07AbYU/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped|https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596"
+      },
+      "evidence": [
+        {
+          "title": "Anthropic seemed poised to end privacy — then its research dropped",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-01T16:07:43-05:00",
+          "text": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
+          "snippet": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Anthropic seemed poised to end privacy — then its research dropped",
+          "url": "https://www.threads.com/@verge/post/Dga6p07AbYU/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+          "domain": "www.threads.com",
+          "published_date": "Tue, 01 Dec 2026 21:13:01 GMT",
+          "text": "Home New thread Search Messages Activity Profile Insights Log in More Thread 4.2K views verge 11h Anthropic seemed poised to end privacy — then its research dropped theverge.com Anthropic seemed poised to end privacy — then its research dropped 27 2 4 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+          "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread 4.2K views verge 11h Anthropic seemed poised to end privacy — then its research dropped theverge.com Anthropic seemed poised to end privacy — then its research dropped 27 2 4 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+          "score": 0.5603128,
+          "origin": "tavily"
+        },
+        {
+          "title": "Anthropic says its AI models found a way to crack encryption | AP News",
+          "url": "https://apnews.com/article/anthropic-encryption-cryptography-lattice-88c9148acb39fb23fc344f0f53cd1596",
+          "domain": "apnews.com",
+          "published_date": "Tue, 01 Dec 2026 00:23:35 GMT",
+          "text": "“This collaboration should be part of a broader investment in cryptanalysis and in the design of more resilient cryptographic systems,” the group said. The group had recently posted a placeholder link on its website for a “forthcoming statement,” which helped to fuel online speculation about Anthropic’s announcement. Anthropic has previously published research about cryptographic weaknesses it said researchers used Claude to discover. In July, the company wrote in a blog post that Claude was able to find mathematical flaws in cryptographic algorithms, which it described as a “fundamental build",
+          "snippet": "“This collaboration should be part of a broader investment in cryptanalysis and in the design of more resilient cryptographic systems,” the group said. The group had recently posted a placeholder link on its website for a “forthcoming statement,” which helped to fuel online speculation about Anthropic’s announcement. Anthropic has previously published research about cryptographic weaknesses it said researchers used Claude to discover. In July, the company wrote in a blog post that Claude was able to find mathematical flaws in cryptographic algorithms, which it described as a “fundamental build",
+          "score": 0.30735803,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "description": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […] [thedefiant.io] Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. By: AIThe Defiant•Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. Loading this article…",
+      "publish_time": "2026-12-02T11:00:00-05:00",
+      "content": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […] [thedefiant.io] Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. By: AIThe Defiant•Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. Loading this article…",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+        "selection_description": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "2",
+        "evidence_urls": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked|https://thedefiant.io/frontier/ai/instagram-to-stop-recommending-realistic-ai-posts-it-flags-as-unlabeled"
+      },
+      "evidence": [
+        {
+          "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+          "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-02T11:00:00-05:00",
+          "text": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
+          "snippet": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled | Frontier",
+          "url": "https://thedefiant.io/frontier/ai/instagram-to-stop-recommending-realistic-ai-posts-it-flags-as-unlabeled",
+          "domain": "thedefiant.io",
+          "published_date": "Wed, 02 Dec 2026 17:37:38 GMT",
+          "text": "Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. By: AIThe Defiant•Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. Loading this article…",
+          "snippet": "Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. By: AIThe Defiant•Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. Loading this article…",
+          "score": 0.5474317,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled | Frontier",
+      "link": "https://thedefiant.io/frontier/ai/instagram-to-stop-recommending-realistic-ai-posts-it-flags-as-unlabeled",
+      "description": "[thedefiant.io] Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. By: AIThe Defiant•Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. Loading this article…",
+      "publish_time": "Wed, 02 Dec 2026 17:37:38 GMT",
+      "content": "[thedefiant.io] Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. By: AIThe Defiant•Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. Loading this article…",
+      "priority": 1,
+      "source": "thedefiant.io",
+      "kind": "story",
+      "evidence_status": "reported",
+      "confidence": "reported",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+        "evidence_count": "1",
+        "evidence_domains": "thedefiant.io",
+        "evidence_urls": "https://thedefiant.io/frontier/ai/instagram-to-stop-recommending-realistic-ai-posts-it-flags-as-unlabeled"
+      },
+      "evidence": [
+        {
+          "title": "Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled | Frontier",
+          "url": "https://thedefiant.io/frontier/ai/instagram-to-stop-recommending-realistic-ai-posts-it-flags-as-unlabeled",
+          "domain": "thedefiant.io",
+          "published_date": "Wed, 02 Dec 2026 17:37:38 GMT",
+          "text": "Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. By: AIThe Defiant•Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. Loading this article…",
+          "snippet": "Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. By: AIThe Defiant•Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled The disclosure rule now covers photorealistic images made or materially edited with AI. Repeat omissions can make all posts on the offending account ineligible for recommendations. Loading this article…",
+          "score": 0.5199936,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Waymo headaches: New documents reveal city-level snarls- Fast Company",
+      "link": "https://www.fastcompany.com/91632385/waymo-headaches-new-documents-glitches-san-francisco-austin-phoenix-onion-city-alphabet",
+      "description": "[www.fastcompany.com] Waymo has operated a full commercial service in the Bay Area since 2024. Daniel Lurie, San Francisco’s mayor, was an early friend to the company, helping clear the cars for use on a major thoroughfare and even at the airport. Today, there are more than 1,300 Waymo vehicles—mostly white Jaguar SUVs with spinning lidar sensors—on the streets in the area, transporting passengers as part of the company’s ride-hailing service. They’re ubiquitous, and for many people in San Francisco, almost unremarkable. [...] One early Saturday afternoon last December, a fire erupted at a neglected substation in S",
+      "publish_time": "Tue, 01 Dec 2026 10:00:00 GMT",
+      "content": "[www.fastcompany.com] Waymo has operated a full commercial service in the Bay Area since 2024. Daniel Lurie, San Francisco’s mayor, was an early friend to the company, helping clear the cars for use on a major thoroughfare and even at the airport. Today, there are more than 1,300 Waymo vehicles—mostly white Jaguar SUVs with spinning lidar sensors—on the streets in the area, transporting passengers as part of the company’s ride-hailing service. They’re ubiquitous, and for many people in San Francisco, almost unremarkable. [...] One early Saturday afternoon last December, a fire erupted at a neglected substation in S",
+      "priority": 1,
+      "source": "www.fastcompany.com",
+      "kind": "story",
+      "evidence_status": "reported",
+      "confidence": "reported",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Waymo is opening its robotaxi services to teens in six more cities",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Waymo is opening its robotaxi services to teens in six more cities",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+        "evidence_count": "1",
+        "evidence_domains": "www.fastcompany.com",
+        "evidence_urls": "https://www.fastcompany.com/91632385/waymo-headaches-new-documents-glitches-san-francisco-austin-phoenix-onion-city-alphabet"
+      },
+      "evidence": [
+        {
+          "title": "Waymo headaches: New documents reveal city-level snarls- Fast Company",
+          "url": "https://www.fastcompany.com/91632385/waymo-headaches-new-documents-glitches-san-francisco-austin-phoenix-onion-city-alphabet",
+          "domain": "www.fastcompany.com",
+          "published_date": "Tue, 01 Dec 2026 10:00:00 GMT",
+          "text": "Waymo has operated a full commercial service in the Bay Area since 2024. Daniel Lurie, San Francisco’s mayor, was an early friend to the company, helping clear the cars for use on a major thoroughfare and even at the airport. Today, there are more than 1,300 Waymo vehicles—mostly white Jaguar SUVs with spinning lidar sensors—on the streets in the area, transporting passengers as part of the company’s ride-hailing service. They’re ubiquitous, and for many people in San Francisco, almost unremarkable. [...] One early Saturday afternoon last December, a fire erupted at a neglected substation in S",
+          "snippet": "Waymo has operated a full commercial service in the Bay Area since 2024. Daniel Lurie, San Francisco’s mayor, was an early friend to the company, helping clear the cars for use on a major thoroughfare and even at the airport. Today, there are more than 1,300 Waymo vehicles—mostly white Jaguar SUVs with spinning lidar sensors—on the streets in the area, transporting passengers as part of the company’s ride-hailing service. They’re ubiquitous, and for many people in San Francisco, almost unremarkable. [...] One early Saturday afternoon last December, a fire erupted at a neglected substation in S",
+          "score": 0.19590157,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Will Congress hunt Jensen Huang for sport?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "description": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […] [www.bbc.com] \"It appears to me that House Republicans are doing everything they can to bury this scandal and try to prevent the truth from coming out and being exposed to the American people,\" Jeffries said. Three questions facing Nvidia's Jensen Huang as he appears before Congress How gaming chip maker Nvidia became an AI giant worth trillions – in charts Trump, for his part, has repeatedly brushed off any concerns about Huang, his extramarital affairs and leadership at Nvidia. On Sunday, the US president likened Huang to American baseball legend Babe Ruth, saying that the US wants \"to protect our geniuse [apnews.com] He said it would be to Huang’s benefit to be forthcoming during the interview. “Our hope is that we can get to the bottom of it and understand where improvements need to be made.” Democrats are skeptical of the GOP-led probe Democrats, who are about to take control of the House and Senate in the new year after their sweeping election victories, are skeptical that Trump-aligned Republicans will fully investigate Huang and any potential national security risks. The House committees had requested Huang’s interview in early November, but on Monday, the House Intelligence Committee was no longer pa [www.pbs.org] Though Jensen resigned from his post after those revelations, he later returned as Nvidia's CEO, a move approved by the company's board. President Donald Trump pushed for his reinstatement, saying the tech executive did \"nothing wrong.\" WATCH: Why Trump pushed for Jensen Huang's return to Nvidia In prepared remarks obtained by PBS News, Jensen said \"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,\" and that Nvidia didn't sell restricted chips to customers believed to be diverting them to China. WATCH: Experts weigh nation",
+      "publish_time": "2026-12-02T07:00:00-05:00",
+      "content": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […] [www.bbc.com] \"It appears to me that House Republicans are doing everything they can to bury this scandal and try to prevent the truth from coming out and being exposed to the American people,\" Jeffries said. Three questions facing Nvidia's Jensen Huang as he appears before Congress How gaming chip maker Nvidia became an AI giant worth trillions – in charts Trump, for his part, has repeatedly brushed off any concerns about Huang, his extramarital affairs and leadership at Nvidia. On Sunday, the US president likened Huang to American baseball legend Babe Ruth, saying that the US wants \"to protect our geniuse [apnews.com] He said it would be to Huang’s benefit to be forthcoming during the interview. “Our hope is that we can get to the bottom of it and understand where improvements need to be made.” Democrats are skeptical of the GOP-led probe Democrats, who are about to take control of the House and Senate in the new year after their sweeping election victories, are skeptical that Trump-aligned Republicans will fully investigate Huang and any potential national security risks. The House committees had requested Huang’s interview in early November, but on Monday, the House Intelligence Committee was no longer pa [www.pbs.org] Though Jensen resigned from his post after those revelations, he later returned as Nvidia's CEO, a move approved by the company's board. President Donald Trump pushed for his reinstatement, saying the tech executive did \"nothing wrong.\" WATCH: Why Trump pushed for Jensen Huang's return to Nvidia In prepared remarks obtained by PBS News, Jensen said \"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,\" and that Nvidia didn't sell restricted chips to customers believed to be diverting them to China. WATCH: Experts weigh nation",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Will Congress hunt Jensen Huang for sport?",
+        "selection_description": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics|https://www.bbc.com/news/articles/cv5y1l4k1gwdo|https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e"
+      },
+      "evidence": [
+        {
+          "title": "Will Congress hunt Jensen Huang for sport?",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-02T07:00:00-05:00",
+          "text": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […]",
+          "snippet": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Nvidia's Jensen Huang faces Congress over China 'spy' scandal",
+          "url": "https://www.bbc.com/news/articles/cv5y1l4k1gwdo",
+          "domain": "www.bbc.com",
+          "published_date": "Tue, 01 Dec 2026 07:27:36 GMT",
+          "text": "\"It appears to me that House Republicans are doing everything they can to bury this scandal and try to prevent the truth from coming out and being exposed to the American people,\" Jeffries said. Three questions facing Nvidia's Jensen Huang as he appears before Congress How gaming chip maker Nvidia became an AI giant worth trillions – in charts Trump, for his part, has repeatedly brushed off any concerns about Huang, his extramarital affairs and leadership at Nvidia. On Sunday, the US president likened Huang to American baseball legend Babe Ruth, saying that the US wants \"to protect our geniuse",
+          "snippet": "\"It appears to me that House Republicans are doing everything they can to bury this scandal and try to prevent the truth from coming out and being exposed to the American people,\" Jeffries said. Three questions facing Nvidia's Jensen Huang as he appears before Congress How gaming chip maker Nvidia became an AI giant worth trillions – in charts Trump, for his part, has repeatedly brushed off any concerns about Huang, his extramarital affairs and leadership at Nvidia. On Sunday, the US president likened Huang to American baseball legend Babe Ruth, saying that the US wants \"to protect our geniuse",
+          "score": 0.6220577,
+          "origin": "tavily"
+        },
+        {
+          "title": "Nvidia's Jensen Huang to appear for questioning on Capitol Hill | AP News",
+          "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+          "domain": "apnews.com",
+          "published_date": "Tue, 01 Dec 2026 05:01:14 GMT",
+          "text": "He said it would be to Huang’s benefit to be forthcoming during the interview. “Our hope is that we can get to the bottom of it and understand where improvements need to be made.” Democrats are skeptical of the GOP-led probe Democrats, who are about to take control of the House and Senate in the new year after their sweeping election victories, are skeptical that Trump-aligned Republicans will fully investigate Huang and any potential national security risks. The House committees had requested Huang’s interview in early November, but on Monday, the House Intelligence Committee was no longer pa",
+          "snippet": "He said it would be to Huang’s benefit to be forthcoming during the interview. “Our hope is that we can get to the bottom of it and understand where improvements need to be made.” Democrats are skeptical of the GOP-led probe Democrats, who are about to take control of the House and Senate in the new year after their sweeping election victories, are skeptical that Trump-aligned Republicans will fully investigate Huang and any potential national security risks. The House committees had requested Huang’s interview in early November, but on Monday, the House Intelligence Committee was no longer pa",
+          "score": 0.5394382,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time | KOIN.com",
+      "link": "https://www.koin.com/entertainment-news/ap-spotify-wrapped-2026-is-here-bad-bunny-makes-history-as-its-most-streamed-artist-for-a-fifth-time/amp",
+      "description": "[www.koin.com] “Time Machine” will allow listeners to explore how their streaming behaviors have changed across the years. “Audio Twin” anonymously pairs a listener with someone around the world that shares their music listening habits. It will also recommend a song from the listener’s twin to stream. Other features have been revised and revamped, including “Listening Age,” “Top 5 Genres,” “Top Song Journey,” “Wrapped Party” and more. Global powerhouses lead the charts [...] If that doesn’t work, try updating the app and verifying the account. What’s new with Spotify Wrapped this year? New features include t [www.indiatimes.com] Spotify Wrapped 2026 is now live in the mobile app, bringing new features like Time Machine, Audio Twins and Sound Status alongside the usual year-in-listening [tech.yahoo.com] Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine ... 2026 features in this year's recap — from Time Machine to Sound",
+      "publish_time": "Wed, 02 Dec 2026 15:02:45 GMT",
+      "content": "[www.koin.com] “Time Machine” will allow listeners to explore how their streaming behaviors have changed across the years. “Audio Twin” anonymously pairs a listener with someone around the world that shares their music listening habits. It will also recommend a song from the listener’s twin to stream. Other features have been revised and revamped, including “Listening Age,” “Top 5 Genres,” “Top Song Journey,” “Wrapped Party” and more. Global powerhouses lead the charts [...] If that doesn’t work, try updating the app and verifying the account. What’s new with Spotify Wrapped this year? New features include t [www.indiatimes.com] Spotify Wrapped 2026 is now live in the mobile app, bringing new features like Time Machine, Audio Twins and Sound Status alongside the usual year-in-listening [tech.yahoo.com] Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine ... 2026 features in this year's recap — from Time Machine to Sound",
+      "priority": 1,
+      "source": "www.koin.com",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+        "evidence_count": "3",
+        "evidence_domains": "tech.yahoo.com,www.indiatimes.com,www.koin.com",
+        "evidence_urls": "https://www.koin.com/entertainment-news/ap-spotify-wrapped-2026-is-here-bad-bunny-makes-history-as-its-most-streamed-artist-for-a-fifth-time/amp|https://www.indiatimes.com/trending/spotify-wrapped-2026-launches-time-machine-amid-audio-twins-buzz-fans-say-they-made-this-feature-to-expose-same-artists/articleshow/136381349.html|https://tech.yahoo.com/audio/articles/apple-music-replay-2026-just-190000625.html"
+      },
+      "evidence": [
+        {
+          "title": "Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time | KOIN.com",
+          "url": "https://www.koin.com/entertainment-news/ap-spotify-wrapped-2026-is-here-bad-bunny-makes-history-as-its-most-streamed-artist-for-a-fifth-time/amp",
+          "domain": "www.koin.com",
+          "published_date": "Wed, 02 Dec 2026 15:02:45 GMT",
+          "text": "“Time Machine” will allow listeners to explore how their streaming behaviors have changed across the years. “Audio Twin” anonymously pairs a listener with someone around the world that shares their music listening habits. It will also recommend a song from the listener’s twin to stream. Other features have been revised and revamped, including “Listening Age,” “Top 5 Genres,” “Top Song Journey,” “Wrapped Party” and more. Global powerhouses lead the charts [...] If that doesn’t work, try updating the app and verifying the account. What’s new with Spotify Wrapped this year? New features include t",
+          "snippet": "“Time Machine” will allow listeners to explore how their streaming behaviors have changed across the years. “Audio Twin” anonymously pairs a listener with someone around the world that shares their music listening habits. It will also recommend a song from the listener’s twin to stream. Other features have been revised and revamped, including “Listening Age,” “Top 5 Genres,” “Top Song Journey,” “Wrapped Party” and more. Global powerhouses lead the charts [...] If that doesn’t work, try updating the app and verifying the account. What’s new with Spotify Wrapped this year? New features include t",
+          "score": 0.7862948,
+          "origin": "tavily"
+        },
+        {
+          "title": "Spotify Wrapped 2026 launches Time Machine amid Audio ...",
+          "url": "https://www.indiatimes.com/trending/spotify-wrapped-2026-launches-time-machine-amid-audio-twins-buzz-fans-say-they-made-this-feature-to-expose-same-artists/articleshow/136381349.html",
+          "domain": "www.indiatimes.com",
+          "published_date": "Mon, 30 Nov 2026 21:00:00 GMT",
+          "text": "Spotify Wrapped 2026 is now live in the mobile app, bringing new features like Time Machine, Audio Twins and Sound Status alongside the usual year-in-listening",
+          "snippet": "Spotify Wrapped 2026 is now live in the mobile app, bringing new features like Time Machine, Audio Twins and Sound Status alongside the usual year-in-listening",
+          "score": 0.7195807,
+          "origin": "tavily"
+        },
+        {
+          "title": "Apple Music Replay 2026 just outdid Spotify Wrapped with ...",
+          "url": "https://tech.yahoo.com/audio/articles/apple-music-replay-2026-just-190000625.html",
+          "domain": "tech.yahoo.com",
+          "published_date": "Mon, 30 Nov 2026 21:00:00 GMT",
+          "text": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine ... 2026 features in this year's recap — from Time Machine to Sound",
+          "snippet": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine ... 2026 features in this year's recap — from Time Machine to Sound",
+          "score": 0.717408,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Motional Driverless Vegas Uber: How Matching Works | explainx.ai Blog",
+      "link": "https://explainx.ai/blog/motional-driverless-uber-las-vegas-december-2026",
+      "description": "[explainx.ai] Motional and Uber launched a fully driverless commercial robotaxi service on the Uber network in Las Vegas on December 2, 2026, according to Motional’s newsroom and a Business Wire release TechCrunch quotes. Riders requesting UberX, Comfort, Electric, or Comfort Electric inside active zones may be matched with all-electric Hyundai Ioniq 5 robotaxis at no surcharge, with opt-out every time. What changed on December 2 Stage,What riders saw March 2026,Motional vehicles on Uber with a safety driver (TechCrunch) Nov 19, 2026,Motional said TÜV SÜD, Hyundai, and Uber finished safety reviews before co [thedefiant.io] Motional Sets Las Vegas Launch for Driverless Uber Rides Eligible riders will pay no extra to take a robotaxi. The rollout will give Uber a second driverless fleet in the city, alongside Zoox. By: TechnologyThe Defiant•Motional Sets Las Vegas Launch for Driverless Uber Rides Eligible riders will pay no extra to take a robotaxi. The rollout will give Uber a second driverless fleet in the city, alongside Zoox. Loading this article…",
+      "publish_time": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "content": "[explainx.ai] Motional and Uber launched a fully driverless commercial robotaxi service on the Uber network in Las Vegas on December 2, 2026, according to Motional’s newsroom and a Business Wire release TechCrunch quotes. Riders requesting UberX, Comfort, Electric, or Comfort Electric inside active zones may be matched with all-electric Hyundai Ioniq 5 robotaxis at no surcharge, with opt-out every time. What changed on December 2 Stage,What riders saw March 2026,Motional vehicles on Uber with a safety driver (TechCrunch) Nov 19, 2026,Motional said TÜV SÜD, Hyundai, and Uber finished safety reviews before co [thedefiant.io] Motional Sets Las Vegas Launch for Driverless Uber Rides Eligible riders will pay no extra to take a robotaxi. The rollout will give Uber a second driverless fleet in the city, alongside Zoox. By: TechnologyThe Defiant•Motional Sets Las Vegas Launch for Driverless Uber Rides Eligible riders will pay no extra to take a robotaxi. The rollout will give Uber a second driverless fleet in the city, alongside Zoox. Loading this article…",
+      "priority": 1,
+      "source": "explainx.ai",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Motional goes driverless in Las Vegas",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Motional goes driverless in Las Vegas",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+        "evidence_count": "2",
+        "evidence_domains": "explainx.ai,thedefiant.io",
+        "evidence_urls": "https://explainx.ai/blog/motional-driverless-uber-las-vegas-december-2026|https://thedefiant.io/frontier/technology/motional-sets-las-vegas-launch-for-driverless-uber-rides"
+      },
+      "evidence": [
+        {
+          "title": "Motional Driverless Vegas Uber: How Matching Works | explainx.ai Blog",
+          "url": "https://explainx.ai/blog/motional-driverless-uber-las-vegas-december-2026",
+          "domain": "explainx.ai",
+          "published_date": "Wed, 02 Dec 2026 00:00:00 GMT",
+          "text": "Motional and Uber launched a fully driverless commercial robotaxi service on the Uber network in Las Vegas on December 2, 2026, according to Motional’s newsroom and a Business Wire release TechCrunch quotes. Riders requesting UberX, Comfort, Electric, or Comfort Electric inside active zones may be matched with all-electric Hyundai Ioniq 5 robotaxis at no surcharge, with opt-out every time. What changed on December 2 Stage,What riders saw March 2026,Motional vehicles on Uber with a safety driver (TechCrunch) Nov 19, 2026,Motional said TÜV SÜD, Hyundai, and Uber finished safety reviews before co",
+          "snippet": "Motional and Uber launched a fully driverless commercial robotaxi service on the Uber network in Las Vegas on December 2, 2026, according to Motional’s newsroom and a Business Wire release TechCrunch quotes. Riders requesting UberX, Comfort, Electric, or Comfort Electric inside active zones may be matched with all-electric Hyundai Ioniq 5 robotaxis at no surcharge, with opt-out every time. What changed on December 2 Stage,What riders saw March 2026,Motional vehicles on Uber with a safety driver (TechCrunch) Nov 19, 2026,Motional said TÜV SÜD, Hyundai, and Uber finished safety reviews before co",
+          "score": 0.8326453,
+          "origin": "tavily"
+        },
+        {
+          "title": "Motional Sets Las Vegas Launch for Driverless Uber Rides | Frontier",
+          "url": "https://thedefiant.io/frontier/technology/motional-sets-las-vegas-launch-for-driverless-uber-rides",
+          "domain": "thedefiant.io",
+          "published_date": "Wed, 02 Dec 2026 13:19:13 GMT",
+          "text": "Motional Sets Las Vegas Launch for Driverless Uber Rides Eligible riders will pay no extra to take a robotaxi. The rollout will give Uber a second driverless fleet in the city, alongside Zoox. By: TechnologyThe Defiant•Motional Sets Las Vegas Launch for Driverless Uber Rides Eligible riders will pay no extra to take a robotaxi. The rollout will give Uber a second driverless fleet in the city, alongside Zoox. Loading this article…",
+          "snippet": "Motional Sets Las Vegas Launch for Driverless Uber Rides Eligible riders will pay no extra to take a robotaxi. The rollout will give Uber a second driverless fleet in the city, alongside Zoox. By: TechnologyThe Defiant•Motional Sets Las Vegas Launch for Driverless Uber Rides Eligible riders will pay no extra to take a robotaxi. The rollout will give Uber a second driverless fleet in the city, alongside Zoox. Loading this article…",
+          "score": 0.79198194,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion | TechCrunch",
+      "link": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities",
+      "description": "[techcrunch.com] Bolt, a ride-hailing, micromobility, car-sharing, and delivery company with operations in Europe and Africa, confirmed to TechCrunch on Wednesday that it has reached an agreement with Third Lane Mobility, the parent company of Bird and Spin, to acquire the two companies’ operations in certain markets. The transaction includes “select” operating markets across North America, along with the rider apps and technology that powers them, the companies said Wednesday following TechCrunch’s report. The companies didn’t disclose the value of the transaction. [...] Bolt had already been identified as th [daily.dev] Bird is pulling its shared scooters from dozens of markets in the U.S. and Europe and asking some cities to transfer its permits to Bolt. Affected cities include Dallas, Los Angeles, New York, San Francisco, Minneapolis and St. Paul. Bird is also exiting all cities in Italy and Spain. Bird has requested permit transfers to Bolt in Arlington County, Virginia and Nashville. Public documents show Bolt's Hopp brand acquired Spin, which Bird's parent Third Lane Mobility owned. It is unclear whether Bolt is buying only permits or a broader set of Bird's assets. Share this post [newsfilter.io] It remains unclear whether Bolt is acquiring only permits or pursuing a broader acquisition of Bird's assets. Bolt, founded in 2013 by Markus Villig, operates in Europe & Africa & has a limited U.S. footprint with its Hopp brand in Washington, D.C. Bird was founded in 2017 by Travis VanderZanden, achieved unicorn status in 2018, & went public in 2021 via a merger valued at approximately $2.3 billion. Bird filed for Chapter 11 bankruptcy in November 2023 after making efforts to shore up its business, including acquiring Spin for $19 million in September 2023. Bird Canada",
+      "publish_time": "Wed, 02 Dec 2026 14:50:26 GMT",
+      "content": "[techcrunch.com] Bolt, a ride-hailing, micromobility, car-sharing, and delivery company with operations in Europe and Africa, confirmed to TechCrunch on Wednesday that it has reached an agreement with Third Lane Mobility, the parent company of Bird and Spin, to acquire the two companies’ operations in certain markets. The transaction includes “select” operating markets across North America, along with the rider apps and technology that powers them, the companies said Wednesday following TechCrunch’s report. The companies didn’t disclose the value of the transaction. [...] Bolt had already been identified as th [daily.dev] Bird is pulling its shared scooters from dozens of markets in the U.S. and Europe and asking some cities to transfer its permits to Bolt. Affected cities include Dallas, Los Angeles, New York, San Francisco, Minneapolis and St. Paul. Bird is also exiting all cities in Italy and Spain. Bird has requested permit transfers to Bolt in Arlington County, Virginia and Nashville. Public documents show Bolt's Hopp brand acquired Spin, which Bird's parent Third Lane Mobility owned. It is unclear whether Bolt is buying only permits or a broader set of Bird's assets. Share this post [newsfilter.io] It remains unclear whether Bolt is acquiring only permits or pursuing a broader acquisition of Bird's assets. Bolt, founded in 2013 by Markus Villig, operates in Europe & Africa & has a limited U.S. footprint with its Hopp brand in Washington, D.C. Bird was founded in 2017 by Travis VanderZanden, achieved unicorn status in 2018, & went public in 2021 via a merger valued at approximately $2.3 billion. Bird filed for Chapter 11 bankruptcy in November 2023 after making efforts to shore up its business, including acquiring Spin for $19 million in September 2023. Bird Canada",
+      "priority": 1,
+      "source": "techcrunch.com",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+        "evidence_count": "3",
+        "evidence_domains": "daily.dev,newsfilter.io,techcrunch.com",
+        "evidence_urls": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities|https://daily.dev/posts/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities-36mncupav|https://newsfilter.io/articles/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities-2f070e5b3d4c59308d8f877912f82a4e"
+      },
+      "evidence": [
+        {
+          "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion | TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities",
+          "domain": "techcrunch.com",
+          "published_date": "Wed, 02 Dec 2026 14:50:26 GMT",
+          "text": "Bolt, a ride-hailing, micromobility, car-sharing, and delivery company with operations in Europe and Africa, confirmed to TechCrunch on Wednesday that it has reached an agreement with Third Lane Mobility, the parent company of Bird and Spin, to acquire the two companies’ operations in certain markets. The transaction includes “select” operating markets across North America, along with the rider apps and technology that powers them, the companies said Wednesday following TechCrunch’s report. The companies didn’t disclose the value of the transaction. [...] Bolt had already been identified as th",
+          "snippet": "Bolt, a ride-hailing, micromobility, car-sharing, and delivery company with operations in Europe and Africa, confirmed to TechCrunch on Wednesday that it has reached an agreement with Third Lane Mobility, the parent company of Bird and Spin, to acquire the two companies’ operations in certain markets. The transaction includes “select” operating markets across North America, along with the rider apps and technology that powers them, the companies said Wednesday following TechCrunch’s report. The companies didn’t disclose the value of the transaction. [...] Bolt had already been identified as th",
+          "score": 0.82893884,
+          "origin": "tavily"
+        },
+        {
+          "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+          "url": "https://daily.dev/posts/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities-36mncupav",
+          "domain": "daily.dev",
+          "published_date": "Tue, 01 Dec 2026 21:38:20 GMT",
+          "text": "Bird is pulling its shared scooters from dozens of markets in the U.S. and Europe and asking some cities to transfer its permits to Bolt. Affected cities include Dallas, Los Angeles, New York, San Francisco, Minneapolis and St. Paul. Bird is also exiting all cities in Italy and Spain. Bird has requested permit transfers to Bolt in Arlington County, Virginia and Nashville. Public documents show Bolt's Hopp brand acquired Spin, which Bird's parent Third Lane Mobility owned. It is unclear whether Bolt is buying only permits or a broader set of Bird's assets. Share this post",
+          "snippet": "Bird is pulling its shared scooters from dozens of markets in the U.S. and Europe and asking some cities to transfer its permits to Bolt. Affected cities include Dallas, Los Angeles, New York, San Francisco, Minneapolis and St. Paul. Bird is also exiting all cities in Italy and Spain. Bird has requested permit transfers to Bolt in Arlington County, Virginia and Nashville. Public documents show Bolt's Hopp brand acquired Spin, which Bird's parent Third Lane Mobility owned. It is unclear whether Bolt is buying only permits or a broader set of Bird's assets. Share this post",
+          "score": 0.7572562,
+          "origin": "tavily"
+        },
+        {
+          "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+          "url": "https://newsfilter.io/articles/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities-2f070e5b3d4c59308d8f877912f82a4e",
+          "domain": "newsfilter.io",
+          "published_date": "Tue, 01 Dec 2026 21:34:28 GMT",
+          "text": "It remains unclear whether Bolt is acquiring only permits or pursuing a broader acquisition of Bird's assets. Bolt, founded in 2013 by Markus Villig, operates in Europe & Africa & has a limited U.S. footprint with its Hopp brand in Washington, D.C. Bird was founded in 2017 by Travis VanderZanden, achieved unicorn status in 2018, & went public in 2021 via a merger valued at approximately $2.3 billion. Bird filed for Chapter 11 bankruptcy in November 2023 after making efforts to shore up its business, including acquiring Spin for $19 million in September 2023. Bird Canada, founded in 2019, becam",
+          "snippet": "It remains unclear whether Bolt is acquiring only permits or pursuing a broader acquisition of Bird's assets. Bolt, founded in 2013 by Markus Villig, operates in Europe & Africa & has a limited U.S. footprint with its Hopp brand in Washington, D.C. Bird was founded in 2017 by Travis VanderZanden, achieved unicorn status in 2018, & went public in 2021 via a merger valued at approximately $2.3 billion. Bird filed for Chapter 11 bankruptcy in November 2023 after making efforts to shore up its business, including acquiring Spin for $19 million in September 2023. Bird Canada, founded in 2019, becam",
+          "score": 0.73392886,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Jeff Dean's Discovery Loop raises $1.2B seed round",
+      "link": "https://www.techtwitter.com/tweet/e026ccb9-576a-4cbd-b18f-5a74d7476d72",
+      "description": "[www.techtwitter.com] Tech Twitter //the front page of tech // Post Jeff Dean's Discovery Loop raises $1.2B seed round [...] Daily Driver The 20 best links, sent to your agent every morning. Explore Tech Twitter [...] // This post is for signed-in readers↓→ // Keep reading Sign in to read this post Just want a daily email for your agent? Get the prompt // Why sign in? Hate to make you sign in just to read a tweet but the scraper bots are killing us. This website is for human consumption. Agents get controlled access here. — Daniel Hunter // Signing in also opens Time Travel Open any past day, ranked by how posts la",
+      "publish_time": "Wed, 02 Dec 2026 16:04:09 GMT",
+      "content": "[www.techtwitter.com] Tech Twitter //the front page of tech // Post Jeff Dean's Discovery Loop raises $1.2B seed round [...] Daily Driver The 20 best links, sent to your agent every morning. Explore Tech Twitter [...] // This post is for signed-in readers↓→ // Keep reading Sign in to read this post Just want a daily email for your agent? Get the prompt // Why sign in? Hate to make you sign in just to read a tweet but the scraper bots are killing us. This website is for human consumption. Agents get controlled access here. — Daniel Hunter // Signing in also opens Time Travel Open any past day, ranked by how posts la",
+      "priority": 1,
+      "source": "www.techtwitter.com",
+      "kind": "story",
+      "evidence_status": "reported",
+      "confidence": "reported",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+        "evidence_count": "1",
+        "evidence_domains": "www.techtwitter.com",
+        "evidence_urls": "https://www.techtwitter.com/tweet/e026ccb9-576a-4cbd-b18f-5a74d7476d72"
+      },
+      "evidence": [
+        {
+          "title": "Jeff Dean's Discovery Loop raises $1.2B seed round",
+          "url": "https://www.techtwitter.com/tweet/e026ccb9-576a-4cbd-b18f-5a74d7476d72",
+          "domain": "www.techtwitter.com",
+          "published_date": "Wed, 02 Dec 2026 16:04:09 GMT",
+          "text": "Tech Twitter //the front page of tech // Post Jeff Dean's Discovery Loop raises $1.2B seed round [...] Daily Driver The 20 best links, sent to your agent every morning. Explore Tech Twitter [...] // This post is for signed-in readers↓→ // Keep reading Sign in to read this post Just want a daily email for your agent? Get the prompt // Why sign in? Hate to make you sign in just to read a tweet but the scraper bots are killing us. This website is for human consumption. Agents get controlled access here. — Daniel Hunter // Signing in also opens Time Travel Open any past day, ranked by how posts la",
+          "snippet": "Tech Twitter //the front page of tech // Post Jeff Dean's Discovery Loop raises $1.2B seed round [...] Daily Driver The 20 best links, sent to your agent every morning. Explore Tech Twitter [...] // This post is for signed-in readers↓→ // Keep reading Sign in to read this post Just want a daily email for your agent? Get the prompt // Why sign in? Hate to make you sign in just to read a tweet but the scraper bots are killing us. This website is for human consumption. Agents get controlled access here. — Daniel Hunter // Signing in also opens Time Travel Open any past day, ranked by how posts la",
+          "score": 0.7435406,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Spotify Wrapped 2026 introduces Audio Twin as fans hunt for their musical soulmates and call it 'only way to find my LOML'",
+      "link": "https://www.indiatimes.com/trending/spotify-wrapped-2026-introduces-audio-twin-as-fans-hunt-for-their-musical-soulmates-and-call-it-only-way-to-find-my-loml/articleshow/136381062.html",
+      "description": "[www.indiatimes.com] But here is where things get interesting. Instead of revealing the other person's identity, Spotify gives you a small glimpse into their profile. This can include their approximate location, age, zodiac sign, the year they joined Spotify and their most active listening time. Users can also discover their shared musical interests, including common top artists, genres and songs they have both played repeatedly. The feature even includes a song recommendation selected from their Audio Twin's top tracks. However, there is one catch. You cannot see their actual name or username, follow them or dire [www.gbnews.com] Your Year as a Book: Get a unique book title that sums up the stories, genres, and the themes you spent time with in 2026. Top Artist Trading Cards: Show off your fandom with shareable trading cards that celebrate the time you spent listening to your top artists and the moments that defined your year. Each card comes complete with a set of stats showcasing how you spent time with that artist, and what sets them apart as one of your top five. Audio Twin: Your musical match could be listening from anywhere. Audio Twin anonymously pairs you with someone in another part of the world who shares you",
+      "publish_time": "Wed, 02 Dec 2026 15:21:36 GMT",
+      "content": "[www.indiatimes.com] But here is where things get interesting. Instead of revealing the other person's identity, Spotify gives you a small glimpse into their profile. This can include their approximate location, age, zodiac sign, the year they joined Spotify and their most active listening time. Users can also discover their shared musical interests, including common top artists, genres and songs they have both played repeatedly. The feature even includes a song recommendation selected from their Audio Twin's top tracks. However, there is one catch. You cannot see their actual name or username, follow them or dire [www.gbnews.com] Your Year as a Book: Get a unique book title that sums up the stories, genres, and the themes you spent time with in 2026. Top Artist Trading Cards: Show off your fandom with shareable trading cards that celebrate the time you spent listening to your top artists and the moments that defined your year. Each card comes complete with a set of stats showcasing how you spent time with that artist, and what sets them apart as one of your top five. Audio Twin: Your musical match could be listening from anywhere. Audio Twin anonymously pairs you with someone in another part of the world who shares you",
+      "priority": 1,
+      "source": "www.indiatimes.com",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+        "evidence_count": "2",
+        "evidence_domains": "www.gbnews.com,www.indiatimes.com",
+        "evidence_urls": "https://www.indiatimes.com/trending/spotify-wrapped-2026-introduces-audio-twin-as-fans-hunt-for-their-musical-soulmates-and-call-it-only-way-to-find-my-loml/articleshow/136381062.html|https://www.gbnews.com/tech/spotify-wrapped-2026"
+      },
+      "evidence": [
+        {
+          "title": "Spotify Wrapped 2026 introduces Audio Twin as fans hunt for their musical soulmates and call it 'only way to find my LOML'",
+          "url": "https://www.indiatimes.com/trending/spotify-wrapped-2026-introduces-audio-twin-as-fans-hunt-for-their-musical-soulmates-and-call-it-only-way-to-find-my-loml/articleshow/136381062.html",
+          "domain": "www.indiatimes.com",
+          "published_date": "Wed, 02 Dec 2026 15:21:36 GMT",
+          "text": "But here is where things get interesting. Instead of revealing the other person's identity, Spotify gives you a small glimpse into their profile. This can include their approximate location, age, zodiac sign, the year they joined Spotify and their most active listening time. Users can also discover their shared musical interests, including common top artists, genres and songs they have both played repeatedly. The feature even includes a song recommendation selected from their Audio Twin's top tracks. However, there is one catch. You cannot see their actual name or username, follow them or dire",
+          "snippet": "But here is where things get interesting. Instead of revealing the other person's identity, Spotify gives you a small glimpse into their profile. This can include their approximate location, age, zodiac sign, the year they joined Spotify and their most active listening time. Users can also discover their shared musical interests, including common top artists, genres and songs they have both played repeatedly. The feature even includes a song recommendation selected from their Audio Twin's top tracks. However, there is one catch. You cannot see their actual name or username, follow them or dire",
+          "score": 0.55883867,
+          "origin": "tavily"
+        },
+        {
+          "title": "Spotify Wrapped 2026 pairs you with a 'music soulmate' with identical taste",
+          "url": "https://www.gbnews.com/tech/spotify-wrapped-2026",
+          "domain": "www.gbnews.com",
+          "published_date": "Wed, 02 Dec 2026 13:51:20 GMT",
+          "text": "Your Year as a Book: Get a unique book title that sums up the stories, genres, and the themes you spent time with in 2026. Top Artist Trading Cards: Show off your fandom with shareable trading cards that celebrate the time you spent listening to your top artists and the moments that defined your year. Each card comes complete with a set of stats showcasing how you spent time with that artist, and what sets them apart as one of your top five. Audio Twin: Your musical match could be listening from anywhere. Audio Twin anonymously pairs you with someone in another part of the world who shares you",
+          "snippet": "Your Year as a Book: Get a unique book title that sums up the stories, genres, and the themes you spent time with in 2026. Top Artist Trading Cards: Show off your fandom with shareable trading cards that celebrate the time you spent listening to your top artists and the moments that defined your year. Each card comes complete with a set of stats showcasing how you spent time with that artist, and what sets them apart as one of your top five. Audio Twin: Your musical match could be listening from anywhere. Audio Twin anonymously pairs you with someone in another part of the world who shares you",
+          "score": 0.49599847,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "description": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […] [blog.google] Introducing Favorites: We know people want to stay connected to their go-to websites. Usage of Preferred Sources has grown more than 7x this year, and people are 2x more likely to click through to these sites. Now, we’re bringing this popular feature to more places across Google, combining Preferred Sources in Search and Follows in Discover into one simple feature — Favorites — that will make it even easier for people to see more from sites they love, including in our AI Search features. Video 1 When a user favorites a publisher or creator, that preference will apply across Top Stories, AI fea [developers.google.com] Help your readers find your site through favorites in Google Search If you're a website owner, you can help your audience find your publication as a favorite in Google Search. When a user adds your site to their favorites, your content is more likely to appear in \"Top Stories\", highlighted with a \"Favorite\" badge. In AI Mode and AI Overviews, your content is more likely to appear as a supporting link, highlighted with a \"Favorite\" badge for users who have selected your site as a favorite. Favorites in AI Mode Favorites in Top Stories Feature availability The favorites feature is available glob [finance.yahoo.com] Google has already announced AI tools in Search for specific tasks, such as calling local businesses to check prices and availability. The new roadmap goes further, envisioning Search itself as a personal assistant that can anticipate users' needs and act on their behalf. To work as envisioned, the agent would need extensive access to users' apps, data, and preferences. \"We cannot build the most personal knowledge agent without knowing you extremely well,\" the company said. Google already runs many of the services where users keep that information, from email in Gmail and files in Drive to cre",
+      "publish_time": "2026-12-02T07:27:57-05:00",
+      "content": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […] [blog.google] Introducing Favorites: We know people want to stay connected to their go-to websites. Usage of Preferred Sources has grown more than 7x this year, and people are 2x more likely to click through to these sites. Now, we’re bringing this popular feature to more places across Google, combining Preferred Sources in Search and Follows in Discover into one simple feature — Favorites — that will make it even easier for people to see more from sites they love, including in our AI Search features. Video 1 When a user favorites a publisher or creator, that preference will apply across Top Stories, AI fea [developers.google.com] Help your readers find your site through favorites in Google Search If you're a website owner, you can help your audience find your publication as a favorite in Google Search. When a user adds your site to their favorites, your content is more likely to appear in \"Top Stories\", highlighted with a \"Favorite\" badge. In AI Mode and AI Overviews, your content is more likely to appear as a supporting link, highlighted with a \"Favorite\" badge for users who have selected your site as a favorite. Favorites in AI Mode Favorites in Top Stories Feature availability The favorites feature is available glob [finance.yahoo.com] Google has already announced AI tools in Search for specific tasks, such as calling local businesses to check prices and availability. The new roadmap goes further, envisioning Search itself as a personal assistant that can anticipate users' needs and act on their behalf. To work as envisioned, the agent would need extensive access to users' apps, data, and preferences. \"We cannot build the most personal knowledge agent without knowing you extremely well,\" the company said. Google already runs many of the services where users keep that information, from email in Gmail and files in Drive to cre",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+        "selection_description": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries|https://blog.google/products-and-platforms/products/search/discovery-updates-insights|https://developers.google.com/search/docs/appearance/favorites"
+      },
+      "evidence": [
+        {
+          "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+          "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-02T07:27:57-05:00",
+          "text": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]",
+          "snippet": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Build your audience and measure performance with new Search updates",
+          "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights",
+          "domain": "blog.google",
+          "published_date": "Tue, 01 Dec 2026 13:30:00 GMT",
+          "text": "Introducing Favorites: We know people want to stay connected to their go-to websites. Usage of Preferred Sources has grown more than 7x this year, and people are 2x more likely to click through to these sites. Now, we’re bringing this popular feature to more places across Google, combining Preferred Sources in Search and Follows in Discover into one simple feature — Favorites — that will make it even easier for people to see more from sites they love, including in our AI Search features. Video 1 When a user favorites a publisher or creator, that preference will apply across Top Stories, AI fea",
+          "snippet": "Introducing Favorites: We know people want to stay connected to their go-to websites. Usage of Preferred Sources has grown more than 7x this year, and people are 2x more likely to click through to these sites. Now, we’re bringing this popular feature to more places across Google, combining Preferred Sources in Search and Follows in Discover into one simple feature — Favorites — that will make it even easier for people to see more from sites they love, including in our AI Search features. Video 1 When a user favorites a publisher or creator, that preference will apply across Top Stories, AI fea",
+          "score": 0.7394224,
+          "origin": "tavily"
+        },
+        {
+          "title": "Guide to Favorites in Google Search for Web Publishers | Google Search Central | Documentation | Google for Developers",
+          "url": "https://developers.google.com/search/docs/appearance/favorites",
+          "domain": "developers.google.com",
+          "published_date": "Mon, 30 Nov 2026 21:00:00 GMT",
+          "text": "Help your readers find your site through favorites in Google Search If you're a website owner, you can help your audience find your publication as a favorite in Google Search. When a user adds your site to their favorites, your content is more likely to appear in \"Top Stories\", highlighted with a \"Favorite\" badge. In AI Mode and AI Overviews, your content is more likely to appear as a supporting link, highlighted with a \"Favorite\" badge for users who have selected your site as a favorite. Favorites in AI Mode Favorites in Top Stories Feature availability The favorites feature is available glob",
+          "snippet": "Help your readers find your site through favorites in Google Search If you're a website owner, you can help your audience find your publication as a favorite in Google Search. When a user adds your site to their favorites, your content is more likely to appear in \"Top Stories\", highlighted with a \"Favorite\" badge. In AI Mode and AI Overviews, your content is more likely to appear as a supporting link, highlighted with a \"Favorite\" badge for users who have selected your site as a favorite. Favorites in AI Mode Favorites in Top Stories Feature availability The favorites feature is available glob",
+          "score": 0.68510735,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI Brings Its Dots AI Agents to ChatGPT Plus | Frontier",
+      "link": "https://thedefiant.io/frontier/ai/openai-brings-its-dots-ai-agents-to-chatgpt-plus",
+      "description": "[thedefiant.io] OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. By: AI The Defiant•OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. Loading this article… Related Posts OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby Google Rolls Out Gemini 4 Neon for Complex AI",
+      "publish_time": "Wed, 02 Dec 2026 14:44:11 GMT",
+      "content": "[thedefiant.io] OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. By: AI The Defiant•OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. Loading this article… Related Posts OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby Google Rolls Out Gemini 4 Neon for Complex AI",
+      "priority": 1,
+      "source": "thedefiant.io",
+      "kind": "story",
+      "evidence_status": "reported",
+      "confidence": "reported",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+        "evidence_count": "1",
+        "evidence_domains": "thedefiant.io",
+        "evidence_urls": "https://thedefiant.io/frontier/ai/openai-brings-its-dots-ai-agents-to-chatgpt-plus"
+      },
+      "evidence": [
+        {
+          "title": "OpenAI Brings Its Dots AI Agents to ChatGPT Plus | Frontier",
+          "url": "https://thedefiant.io/frontier/ai/openai-brings-its-dots-ai-agents-to-chatgpt-plus",
+          "domain": "thedefiant.io",
+          "published_date": "Wed, 02 Dec 2026 14:44:11 GMT",
+          "text": "OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. By: AI The Defiant•OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. Loading this article… Related Posts OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby Google Rolls Out Gemini 4 Neon for Complex AI",
+          "snippet": "OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. By: AI The Defiant•OpenAI Brings Its Dots AI Agents to ChatGPT Plus The rollout includes the European Economic Area, the UK and Switzerland. Tasks delegated to Codex or ChatGPT Work still count toward plan limits. Loading this article… Related Posts OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby OpenAI Brings GPT-Live-1.1 to API With Cheaper Standby Google Rolls Out Gemini 4 Neon for Complex AI",
+          "score": 0.7648916,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "description": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […] [www.threads.com] Home New thread Search Messages Activity Profile Insights Log in More Thread 689 views mattnavarra 5h Meta’s $299 Muse Charm is now on sale through Muse. 🛒 Order by asking Muse. Meta stores are due to get it Thursday. 📶 It includes 12 months of Verizon 5G. 📱 It works with iPhone and Android and has front and rear cameras. 🔋 Meta claims up to 24 hours of battery. It’s splash-resistant. theverge.com/tech… theverge.com Muse Charm launches this week, and it’s going on sale today 18 2 3 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username i [www.macrumors.com] Meta today opened orders for the Muse Charm, a wearable device linked to its Muse AI agent. Muse Charm is priced at $299, and it is set to launch on December 3. muse charm Muse Charm has a small OLED touchscreen for the Muse mascot, which is customizable, but voice is the main input and control method. Muse users are able to choose names, looks, and voices for their AI agent. Pressing the button on the side of the Muse Charm activates the AI, and it can answer questions or complete requested tasks. Meta says the Charm can take notes in meetings, send alerts for price drops, give reminders, man [www.threads.com] Home New thread Search Messages Activity Profile Insights Log in More Thread 49 views michaelbtech Tech Threads 5h The Verge did a good breakdown of what's launching: theverge.com/tech… theverge.com Muse Charm launches this week, and it’s going on sale today 1 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+      "publish_time": "2026-12-01T12:34:13-05:00",
+      "content": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […] [www.threads.com] Home New thread Search Messages Activity Profile Insights Log in More Thread 689 views mattnavarra 5h Meta’s $299 Muse Charm is now on sale through Muse. 🛒 Order by asking Muse. Meta stores are due to get it Thursday. 📶 It includes 12 months of Verizon 5G. 📱 It works with iPhone and Android and has front and rear cameras. 🔋 Meta claims up to 24 hours of battery. It’s splash-resistant. theverge.com/tech… theverge.com Muse Charm launches this week, and it’s going on sale today 18 2 3 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username i [www.macrumors.com] Meta today opened orders for the Muse Charm, a wearable device linked to its Muse AI agent. Muse Charm is priced at $299, and it is set to launch on December 3. muse charm Muse Charm has a small OLED touchscreen for the Muse mascot, which is customizable, but voice is the main input and control method. Muse users are able to choose names, looks, and voices for their AI agent. Pressing the button on the side of the Muse Charm activates the AI, and it can answer questions or complete requested tasks. Meta says the Charm can take notes in meetings, send alerts for price drops, give reminders, man [www.threads.com] Home New thread Search Messages Activity Profile Insights Log in More Thread 49 views michaelbtech Tech Threads 5h The Verge did a good breakdown of what's launching: theverge.com/tech… theverge.com Muse Charm launches this week, and it’s going on sale today 1 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Muse Charm launches this week, and it’s going on sale today",
+        "selection_description": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date|https://www.threads.com/@mattnavarra/post/DgalxQ1DW8v/metas-muse-charm-is-now-on-sale-through-muse-order-by-asking-muse-meta-stores|https://www.macrumors.com/2026/12/01/meta-launches-muse-charm"
+      },
+      "evidence": [
+        {
+          "title": "Muse Charm launches this week, and it’s going on sale today",
+          "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-01T12:34:13-05:00",
+          "text": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]",
+          "snippet": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Meta’s $299 Muse Charm is now on sale through Muse. 🛒 Order by asking Muse. Meta stores are due to get it Thursday. 📶 It includes 12 months of Verizon 5G. 📱 It works with iPhone and Android and has front and rear cameras. 🔋 Meta claims up to 24 hours of battery. It’s splash-resistant. https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+          "url": "https://www.threads.com/@mattnavarra/post/DgalxQ1DW8v/metas-muse-charm-is-now-on-sale-through-muse-order-by-asking-muse-meta-stores",
+          "domain": "www.threads.com",
+          "published_date": "Tue, 01 Dec 2026 18:09:36 GMT",
+          "text": "Home New thread Search Messages Activity Profile Insights Log in More Thread 689 views mattnavarra 5h Meta’s $299 Muse Charm is now on sale through Muse. 🛒 Order by asking Muse. Meta stores are due to get it Thursday. 📶 It includes 12 months of Verizon 5G. 📱 It works with iPhone and Android and has front and rear cameras. 🔋 Meta claims up to 24 hours of battery. It’s splash-resistant. theverge.com/tech… theverge.com Muse Charm launches this week, and it’s going on sale today 18 2 3 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username i",
+          "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread 689 views mattnavarra 5h Meta’s $299 Muse Charm is now on sale through Muse. 🛒 Order by asking Muse. Meta stores are due to get it Thursday. 📶 It includes 12 months of Verizon 5G. 📱 It works with iPhone and Android and has front and rear cameras. 🔋 Meta claims up to 24 hours of battery. It’s splash-resistant. theverge.com/tech… theverge.com Muse Charm launches this week, and it’s going on sale today 18 2 3 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username i",
+          "score": 0.7898827,
+          "origin": "tavily"
+        },
+        {
+          "title": "Meta Launches $299 Muse Charm - MacRumors",
+          "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm",
+          "domain": "www.macrumors.com",
+          "published_date": "Tue, 01 Dec 2026 18:18:02 GMT",
+          "text": "Meta today opened orders for the Muse Charm, a wearable device linked to its Muse AI agent. Muse Charm is priced at $299, and it is set to launch on December 3. muse charm Muse Charm has a small OLED touchscreen for the Muse mascot, which is customizable, but voice is the main input and control method. Muse users are able to choose names, looks, and voices for their AI agent. Pressing the button on the side of the Muse Charm activates the AI, and it can answer questions or complete requested tasks. Meta says the Charm can take notes in meetings, send alerts for price drops, give reminders, man",
+          "snippet": "Meta today opened orders for the Muse Charm, a wearable device linked to its Muse AI agent. Muse Charm is priced at $299, and it is set to launch on December 3. muse charm Muse Charm has a small OLED touchscreen for the Muse mascot, which is customizable, but voice is the main input and control method. Muse users are able to choose names, looks, and voices for their AI agent. Pressing the button on the side of the Muse Charm activates the AI, and it can answer questions or complete requested tasks. Meta says the Charm can take notes in meetings, send alerts for price drops, give reminders, man",
+          "score": 0.72233117,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers | PBS News",
+      "link": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers",
+      "description": "[www.pbs.org] Jensen Huang emphasized that Nvidia is an American company, and admitted to making \"serious mistakes\" in his personal life that he is \"working to repair.\" \"I fell short of the standards expected of everyone at Nvidia,\" he said. \"I take full responsibility for these mistakes, and I am deeply sorry.\" Read the full prepared remarks by clicking the image below. jensen_statement1 Lawmakers are expected to press for answers about the affair and how that relationship could carry possible national security risks. WATCH: What China stands to gain from Nvidia's CEO's alleged affair with spy Trump's rela [apnews.com] “We want transparency from Jensen Huang,” Rep. John Moolenaar, R-Mich., the chair of the House Select Committee on China, said late Monday at the Capitol. “He has credibility issues on many fronts, and this will be an opportunity to clarify some of these concerns,” Moolenaar said. Huang resigned from the top job in mid-November after acknowledging a relationship with Alice Huang, a Chinese businesswoman who had been an executive at Megaspeed International, a Singapore-based company, and whom U.S. officials believe was a spy for China. After Trump’s intervention to Nvidia, assuring no security [foreignaffairs.house.gov] Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee 1. Jensen Huang Could Not Recall Key Details About the Business He Built and Currently Runs: Mr. Huang has had 27 days to prepare for this transcribed interview. Yet he told two Congressional committees that he did not recall or know the following basic facts: how many AI chips NVIDIA sold to Megaspeed, whether Megaspeed had any subsidiaries, what due diligence on Megaspeed or Alice Huang that NVIDIA undertook, why NVIDIA stopped selling c",
+      "publish_time": "Tue, 01 Dec 2026 17:55:59 GMT",
+      "content": "[www.pbs.org] Jensen Huang emphasized that Nvidia is an American company, and admitted to making \"serious mistakes\" in his personal life that he is \"working to repair.\" \"I fell short of the standards expected of everyone at Nvidia,\" he said. \"I take full responsibility for these mistakes, and I am deeply sorry.\" Read the full prepared remarks by clicking the image below. jensen_statement1 Lawmakers are expected to press for answers about the affair and how that relationship could carry possible national security risks. WATCH: What China stands to gain from Nvidia's CEO's alleged affair with spy Trump's rela [apnews.com] “We want transparency from Jensen Huang,” Rep. John Moolenaar, R-Mich., the chair of the House Select Committee on China, said late Monday at the Capitol. “He has credibility issues on many fronts, and this will be an opportunity to clarify some of these concerns,” Moolenaar said. Huang resigned from the top job in mid-November after acknowledging a relationship with Alice Huang, a Chinese businesswoman who had been an executive at Megaspeed International, a Singapore-based company, and whom U.S. officials believe was a spy for China. After Trump’s intervention to Nvidia, assuring no security [foreignaffairs.house.gov] Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee 1. Jensen Huang Could Not Recall Key Details About the Business He Built and Currently Runs: Mr. Huang has had 27 days to prepare for this transcribed interview. Yet he told two Congressional committees that he did not recall or know the following basic facts: how many AI chips NVIDIA sold to Megaspeed, whether Megaspeed had any subsidiaries, what due diligence on Megaspeed or Alice Huang that NVIDIA undertook, why NVIDIA stopped selling c",
+      "priority": 1,
+      "source": "www.pbs.org",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+        "evidence_count": "3",
+        "evidence_domains": "apnews.com,foreignaffairs.house.gov,www.pbs.org",
+        "evidence_urls": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers|https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e|https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+      },
+      "evidence": [
+        {
+          "title": "Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers | PBS News",
+          "url": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers",
+          "domain": "www.pbs.org",
+          "published_date": "Tue, 01 Dec 2026 17:55:59 GMT",
+          "text": "Jensen Huang emphasized that Nvidia is an American company, and admitted to making \"serious mistakes\" in his personal life that he is \"working to repair.\" \"I fell short of the standards expected of everyone at Nvidia,\" he said. \"I take full responsibility for these mistakes, and I am deeply sorry.\" Read the full prepared remarks by clicking the image below. jensen_statement1 Lawmakers are expected to press for answers about the affair and how that relationship could carry possible national security risks. WATCH: What China stands to gain from Nvidia's CEO's alleged affair with spy Trump's rela",
+          "snippet": "Jensen Huang emphasized that Nvidia is an American company, and admitted to making \"serious mistakes\" in his personal life that he is \"working to repair.\" \"I fell short of the standards expected of everyone at Nvidia,\" he said. \"I take full responsibility for these mistakes, and I am deeply sorry.\" Read the full prepared remarks by clicking the image below. jensen_statement1 Lawmakers are expected to press for answers about the affair and how that relationship could carry possible national security risks. WATCH: What China stands to gain from Nvidia's CEO's alleged affair with spy Trump's rela",
+          "score": 0.45510775,
+          "origin": "tavily"
+        },
+        {
+          "title": "Nvidia's Jensen Huang to appear for questioning on Capitol Hill | AP News",
+          "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+          "domain": "apnews.com",
+          "published_date": "Tue, 01 Dec 2026 05:01:14 GMT",
+          "text": "“We want transparency from Jensen Huang,” Rep. John Moolenaar, R-Mich., the chair of the House Select Committee on China, said late Monday at the Capitol. “He has credibility issues on many fronts, and this will be an opportunity to clarify some of these concerns,” Moolenaar said. Huang resigned from the top job in mid-November after acknowledging a relationship with Alice Huang, a Chinese businesswoman who had been an executive at Megaspeed International, a Singapore-based company, and whom U.S. officials believe was a spy for China. After Trump’s intervention to Nvidia, assuring no security",
+          "snippet": "“We want transparency from Jensen Huang,” Rep. John Moolenaar, R-Mich., the chair of the House Select Committee on China, said late Monday at the Capitol. “He has credibility issues on many fronts, and this will be an opportunity to clarify some of these concerns,” Moolenaar said. Huang resigned from the top job in mid-November after acknowledging a relationship with Alice Huang, a Chinese businesswoman who had been an executive at Megaspeed International, a Singapore-based company, and whom U.S. officials believe was a spy for China. After Trump’s intervention to Nvidia, assuring no security",
+          "score": 0.43866497,
+          "origin": "tavily"
+        },
+        {
+          "title": "Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee | Republican Foreign Affairs Committee",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+          "domain": "foreignaffairs.house.gov",
+          "published_date": "Wed, 02 Dec 2026 02:35:40 GMT",
+          "text": "Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee 1. Jensen Huang Could Not Recall Key Details About the Business He Built and Currently Runs: Mr. Huang has had 27 days to prepare for this transcribed interview. Yet he told two Congressional committees that he did not recall or know the following basic facts: how many AI chips NVIDIA sold to Megaspeed, whether Megaspeed had any subsidiaries, what due diligence on Megaspeed or Alice Huang that NVIDIA undertook, why NVIDIA stopped selling chips to Megaspeed, and how much revenue NVIDIA derived",
+          "snippet": "Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee 1. Jensen Huang Could Not Recall Key Details About the Business He Built and Currently Runs: Mr. Huang has had 27 days to prepare for this transcribed interview. Yet he told two Congressional committees that he did not recall or know the following basic facts: how many AI chips NVIDIA sold to Megaspeed, whether Megaspeed had any subsidiaries, what due diligence on Megaspeed or Alice Huang that NVIDIA undertook, why NVIDIA stopped selling chips to Megaspeed, and how much revenue NVIDIA derived",
+          "score": 0.34698373,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "description": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […] [blog.google] We're rolling out a new model training control for Search Services History. We’re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months. To review and manage your settings, visit your Search Services History page. [gizmodo.com] “We’re introducing a new setting that gives you more granular control over your data,” Google said in a blog post on Monday. “With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.” The new setting will roll out globally over the coming months, Google said in the post. It’s unclear what prompted the change of heart, but Google’s use of consumer data in its AI training was the subject of an investigation announced in August by consumer protectio [support.google.com] Important: We’re currently updating settings for Google Search services, which include Search, Maps, Shopping, Flights, Hotels, Translate, and News. These are rolling out gradually over the next few months. If the settings in this article do not match what you see, history and personalized experiences for Search services are still controlled by Web & App Activity. Even if you already have the updated Search Services History and Personalization settings, the settings in this article are also rolling out gradually and may not be available to you yet. You can choose to opt out of Google using you",
+      "publish_time": "2026-12-01T17:15:33-05:00",
+      "content": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […] [blog.google] We're rolling out a new model training control for Search Services History. We’re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months. To review and manage your settings, visit your Search Services History page. [gizmodo.com] “We’re introducing a new setting that gives you more granular control over your data,” Google said in a blog post on Monday. “With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.” The new setting will roll out globally over the coming months, Google said in the post. It’s unclear what prompted the change of heart, but Google’s use of consumer data in its AI training was the subject of an investigation announced in August by consumer protectio [support.google.com] Important: We’re currently updating settings for Google Search services, which include Search, Maps, Shopping, Flights, Hotels, Translate, and News. These are rolling out gradually over the next few months. If the settings in this article do not match what you see, history and personalized experiences for Search services are still controlled by Web & App Activity. Even if you already have the updated Search Services History and Personalization settings, the settings in this article are also rolling out gradually and may not be available to you yet. You can choose to opt out of Google using you",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Google will allow you to opt out of AI training without losing your search history",
+        "selection_description": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history|https://blog.google/products-and-platforms/products/search/search-services-history-controls|https://gizmodo.com/google-will-stop-holding-your-search-history-hostage-to-ai-training-2000846953"
+      },
+      "evidence": [
+        {
+          "title": "Google will allow you to opt out of AI training without losing your search history",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-01T17:15:33-05:00",
+          "text": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+          "snippet": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Opt out of AI training for Google Search history",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+          "domain": "blog.google",
+          "published_date": "Mon, 30 Nov 2026 15:00:00 GMT",
+          "text": "We're rolling out a new model training control for Search Services History. We’re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months. To review and manage your settings, visit your Search Services History page.",
+          "snippet": "We're rolling out a new model training control for Search Services History. We’re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months. To review and manage your settings, visit your Search Services History page.",
+          "score": 0.76260084,
+          "origin": "tavily"
+        },
+        {
+          "title": "Google Changes AI Training Policy After Privacy Backlash",
+          "url": "https://gizmodo.com/google-will-stop-holding-your-search-history-hostage-to-ai-training-2000846953",
+          "domain": "gizmodo.com",
+          "published_date": "Mon, 30 Nov 2026 21:00:19 GMT",
+          "text": "“We’re introducing a new setting that gives you more granular control over your data,” Google said in a blog post on Monday. “With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.” The new setting will roll out globally over the coming months, Google said in the post. It’s unclear what prompted the change of heart, but Google’s use of consumer data in its AI training was the subject of an investigation announced in August by consumer protectio",
+          "snippet": "“We’re introducing a new setting that gives you more granular control over your data,” Google said in a blog post on Monday. “With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models.” The new setting will roll out globally over the coming months, Google said in the post. It’s unclear what prompted the change of heart, but Google’s use of consumer data in its AI training was the subject of an investigation announced in August by consumer protectio",
+          "score": 0.76082844,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "description": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […] [www.cbsnews.com] During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the U.S. government. I made serious mistakes in my personal life. I was unfaithful to my wife. My actions hurt her, our children, and our families. I hope they will heal. I know it will take time. I am working to repair the damage to my family. My affairs brought turmoil to the company that my colleagues and I worked so hard to build. I fell short of the standards expected of everyone at NVIDIA. I take f [www.pbs.org] Jensen Huang emphasized that Nvidia is an American company, and admitted to making \"serious mistakes\" in his personal life that he is \"working to repair.\" \"I fell short of the standards expected of everyone at Nvidia,\" he said. \"I take full responsibility for these mistakes, and I am deeply sorry.\" Read the full prepared remarks by clicking the image below. jensen_statement1 Lawmakers are expected to press for answers about the affair and how that relationship could carry possible national security risks. WATCH: What China stands to gain from Nvidia's CEO's alleged affair with spy Trump's rela [foreignaffairs.house.gov] 3. Not Qualified to Make National Security Judgements for USA: Mr. Huang stated he was not aware that Chinese intelligence was interested in his technology. He was not aware of public FBI warnings regarding Chinese spying. Mr. Huang repeatedly described how he was not familiar with the national security or military uses of his technology, including by NVIDIA customers, and that he would defer to the U.S. government on those issues. He stated he was not aware that the Chinese military used NVIDIA chips. 4. Jensen Finally Admits AI Chip Diversion Exists: Mr. Huang stated that he had seen reports",
+      "publish_time": "2026-12-01T10:21:28-05:00",
+      "content": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […] [www.cbsnews.com] During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the U.S. government. I made serious mistakes in my personal life. I was unfaithful to my wife. My actions hurt her, our children, and our families. I hope they will heal. I know it will take time. I am working to repair the damage to my family. My affairs brought turmoil to the company that my colleagues and I worked so hard to build. I fell short of the standards expected of everyone at NVIDIA. I take f [www.pbs.org] Jensen Huang emphasized that Nvidia is an American company, and admitted to making \"serious mistakes\" in his personal life that he is \"working to repair.\" \"I fell short of the standards expected of everyone at Nvidia,\" he said. \"I take full responsibility for these mistakes, and I am deeply sorry.\" Read the full prepared remarks by clicking the image below. jensen_statement1 Lawmakers are expected to press for answers about the affair and how that relationship could carry possible national security risks. WATCH: What China stands to gain from Nvidia's CEO's alleged affair with spy Trump's rela [foreignaffairs.house.gov] 3. Not Qualified to Make National Security Judgements for USA: Mr. Huang stated he was not aware that Chinese intelligence was interested in his technology. He was not aware of public FBI warnings regarding Chinese spying. Mr. Huang repeatedly described how he was not familiar with the national security or military uses of his technology, including by NVIDIA customers, and that he would defer to the U.S. government on those issues. He stated he was not aware that the Chinese military used NVIDIA chips. 4. Jensen Finally Admits AI Chip Diversion Exists: Mr. Huang stated that he had seen reports",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+        "selection_description": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress|https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing|https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers"
+      },
+      "evidence": [
+        {
+          "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-01T10:21:28-05:00",
+          "text": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […]",
+          "snippet": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Read Jensen Huang's opening statement from his closed-door congressional hearing - CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing",
+          "domain": "www.cbsnews.com",
+          "published_date": "Tue, 01 Dec 2026 14:18:00 GMT",
+          "text": "During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the U.S. government. I made serious mistakes in my personal life. I was unfaithful to my wife. My actions hurt her, our children, and our families. I hope they will heal. I know it will take time. I am working to repair the damage to my family. My affairs brought turmoil to the company that my colleagues and I worked so hard to build. I fell short of the standards expected of everyone at NVIDIA. I take f",
+          "snippet": "During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the U.S. government. I made serious mistakes in my personal life. I was unfaithful to my wife. My actions hurt her, our children, and our families. I hope they will heal. I know it will take time. I am working to repair the damage to my family. My affairs brought turmoil to the company that my colleagues and I worked so hard to build. I fell short of the standards expected of everyone at NVIDIA. I take f",
+          "score": 0.805173,
+          "origin": "tavily"
+        },
+        {
+          "title": "Read Nvidia CEO Jensen Huang's full prepared statement for closed-door session with lawmakers | PBS News",
+          "url": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers",
+          "domain": "www.pbs.org",
+          "published_date": "Tue, 01 Dec 2026 17:55:59 GMT",
+          "text": "Jensen Huang emphasized that Nvidia is an American company, and admitted to making \"serious mistakes\" in his personal life that he is \"working to repair.\" \"I fell short of the standards expected of everyone at Nvidia,\" he said. \"I take full responsibility for these mistakes, and I am deeply sorry.\" Read the full prepared remarks by clicking the image below. jensen_statement1 Lawmakers are expected to press for answers about the affair and how that relationship could carry possible national security risks. WATCH: What China stands to gain from Nvidia's CEO's alleged affair with spy Trump's rela",
+          "snippet": "Jensen Huang emphasized that Nvidia is an American company, and admitted to making \"serious mistakes\" in his personal life that he is \"working to repair.\" \"I fell short of the standards expected of everyone at Nvidia,\" he said. \"I take full responsibility for these mistakes, and I am deeply sorry.\" Read the full prepared remarks by clicking the image below. jensen_statement1 Lawmakers are expected to press for answers about the affair and how that relationship could carry possible national security risks. WATCH: What China stands to gain from Nvidia's CEO's alleged affair with spy Trump's rela",
+          "score": 0.73866904,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "description": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […] [www.threads.com] Home New thread Search Messages Activity Profile Insights Log in More Thread minutechbuilds 9h Source: The Verge, Dec 1, 2026 theverge.com/tech… theverge.com Google reportedly plans to ‘fundamentally shift’ Search with AI Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+      "publish_time": "2026-12-01T15:45:10-05:00",
+      "content": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […] [www.threads.com] Home New thread Search Messages Activity Profile Insights Log in More Thread minutechbuilds 9h Source: The Verge, Dec 1, 2026 theverge.com/tech… theverge.com Google reportedly plans to ‘fundamentally shift’ Search with AI Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+        "selection_description": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "2",
+        "evidence_urls": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report|https://www.threads.com/@minutechbuilds/post/Dgb5Vw1FtLR/source-the-verge-dec"
+      },
+      "evidence": [
+        {
+          "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-01T15:45:10-05:00",
+          "text": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
+          "snippet": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Source: The Verge, Dec 1, 2026 https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+          "url": "https://www.threads.com/@minutechbuilds/post/Dgb5Vw1FtLR/source-the-verge-dec",
+          "domain": "www.threads.com",
+          "published_date": "Wed, 02 Dec 2026 06:20:01 GMT",
+          "text": "Home New thread Search Messages Activity Profile Insights Log in More Thread minutechbuilds 9h Source: The Verge, Dec 1, 2026 theverge.com/tech… theverge.com Google reportedly plans to ‘fundamentally shift’ Search with AI Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+          "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread minutechbuilds 9h Source: The Verge, Dec 1, 2026 theverge.com/tech… theverge.com Google reportedly plans to ‘fundamentally shift’ Search with AI Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+          "score": 0.5655387,
+          "origin": "tavily"
+        }
+      ]
+    }
+  ],
+  "enrichment": {
+    "report_date": "2026-12-03",
+    "reference_dt": "2026-12-03T05:55:00.504948+08:00",
+    "enabled": true,
+    "applied": true,
+    "skip_reason": null,
+    "error": null,
+    "input_count": 24,
+    "input_story_count": 10,
+    "input_lead_count": 14,
+    "lead_resolution_calls": 16,
+    "lead_resolved_count": 9,
+    "lead_unresolved_count": 5,
+    "lead_resolution_runs": [
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 5,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "query": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "search_depth": "advanced",
+        "latency_ms": 4932.19,
+        "result_count": 3,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 6,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "query": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "search_depth": "advanced",
+        "latency_ms": 5360.38,
+        "result_count": 4,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 7,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Waymo is opening its robotaxi services to teens in six more cities",
+        "query": "Waymo is opening its robotaxi services to teens in six more cities",
+        "search_depth": "advanced",
+        "latency_ms": 5716.82,
+        "result_count": 5,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 8,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "query": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "search_depth": "advanced",
+        "latency_ms": 5254.34,
+        "result_count": 2,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 9,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "query": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "search_depth": "advanced",
+        "latency_ms": 5459.21,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 5,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 11,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+        "query": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+        "search_depth": "advanced",
+        "latency_ms": 4837.58,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 5,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 12,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+        "query": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+        "search_depth": "advanced",
+        "latency_ms": 7123.39,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 13,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Motional goes driverless in Las Vegas",
+        "query": "Motional goes driverless in Las Vegas",
+        "search_depth": "advanced",
+        "latency_ms": 4383.05,
+        "result_count": 5,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 14,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+        "query": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+        "search_depth": "advanced",
+        "latency_ms": 5822.54,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 15,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+        "query": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+        "search_depth": "advanced",
+        "latency_ms": 6532.49,
+        "result_count": 3,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 16,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+        "query": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+        "search_depth": "advanced",
+        "latency_ms": 5069.03,
+        "result_count": 3,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 17,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Flock to lay off 28% of its staff",
+        "query": "Flock to lay off 28% of its staff",
+        "search_depth": "advanced",
+        "latency_ms": 6142.54,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 5,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 19,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "query": "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "search_depth": "advanced",
+        "latency_ms": 6114.72,
+        "result_count": 4,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 21,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+        "query": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+        "search_depth": "advanced",
+        "latency_ms": 5903.21,
+        "result_count": 4,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 5,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "query": "AI software factories still need human help, says Sonar CEO Tariq Shaukat official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 4600.91,
+        "result_count": 2,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 6,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "query": "Instagram cracks down on undisclosed realistic AI-generated content official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 5298.83,
+        "result_count": 3,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      }
+    ],
+    "lead_terminal_error_code": null,
+    "observation_signals": [
+      {
+        "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+        "reason": "no_publishable_evidence"
+      },
+      {
+        "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+        "reason": "no_publishable_evidence"
+      },
+      {
+        "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+        "reason": "no_publishable_evidence"
+      },
+      {
+        "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+        "reason": "no_publishable_evidence"
+      },
+      {
+        "title": "Flock to lay off 28% of its staff",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+        "reason": "no_publishable_evidence"
+      }
+    ],
+    "publishability_rejected": [],
+    "stage_failures": [],
+    "prefiltered_count": 24,
+    "prefilter_stats": {},
+    "prefilter_bucket_counts": {
+      "core_ai": 0,
+      "ai_neighbor": 0,
+      "generic_or_low_signal": 0
+    },
+    "verify_calls": 0,
+    "refill_calls": 0,
+    "fallback_calls": 0,
+    "total_calls": 30,
+    "cluster_count": 0,
+    "clustered_prefilter_count": 0,
+    "cluster_potential_verify_saved_calls": 0,
+    "verify_saved_calls": 0,
+    "reserved_refill_calls": 0,
+    "verified_count": 0,
+    "neighbor_candidates_verified_count": 0,
+    "neighbor_candidates_outside_24h_count": 0,
+    "neighbor_candidates_no_match_count": 0,
+    "preserved_error_count": 0,
+    "preserved_budget_count": 0,
+    "priority_refilled_count": 0,
+    "secondary_refilled_count": 0,
+    "media_refilled_count": 0,
+    "official_refilled_count": 0,
+    "refill_needed_count": 0,
+    "refill_remaining_count": 0,
+    "near_duplicate_rejected_count": 0,
+    "story_cluster_rejected_count": 0,
+    "secondary_duplicate_slip_count": 0,
+    "final_count": 19,
+    "strict_final_count": 19,
+    "strict_refill_accepted_count": 0,
+    "lenient_candidate_count": 0,
+    "proven_within_72h_count": 0,
+    "missing_date_unproven_count": 0,
+    "outside_72h_rejected_count": 0,
+    "lenient_non_ai_count": 0,
+    "lenient_duplicate_or_cluster_count": 0,
+    "lenient_selected_preview": [],
+    "lenient_refill_diagnostics": {
+      "enabled": false,
+      "window_hours": 72,
+      "request_window_hours": 24,
+      "start_date": null,
+      "end_date": null,
+      "stages": {}
+    },
+    "stop_reason": "budget_exhausted",
+    "priority_refill_runs": [],
+    "secondary_refill_runs": [],
+    "official_fallback_runs": [],
+    "priority_refilled_candidates": [],
+    "secondary_refilled_candidates": [],
+    "official_refilled_candidates": [],
+    "accepted_by_stage_preview": {
+      "candidate_enrichment": [
+        "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "OpenAI just dropped the cost of Dots by $80 a month",
+        "Anthropic seemed poised to end privacy — then its research dropped"
+      ]
+    },
+    "parameters": {
+      "min_articles": 0,
+      "strict_hours": 24,
+      "trust_env": true,
+      "max_total_calls": 30,
+      "max_verify_calls": 0,
+      "max_refill_rounds": 0,
+      "refill_max_results": 8,
+      "refill_search_window_hours": 24,
+      "verify_search_depth": "basic",
+      "verify_max_results": 3,
+      "max_lead_candidates": 10,
+      "lead_search_rounds": 2,
+      "lead_search_depth": "advanced",
+      "lead_max_age_hours": 72,
+      "priority_refill_media_whitelist": [
+        "thenextweb.com",
+        "venturebeat.com"
+      ],
+      "secondary_refill_candidate_domains": [
+        "reuters.com",
+        "arstechnica.com"
+      ],
+      "official_fallback_domains": [
+        "openai.com",
+        "anthropic.com",
+        "ai.google.dev",
+        "x.ai",
+        "deepseek.com",
+        "qwenlm.github.io",
+        "bigmodel.cn",
+        "moonshot.cn",
+        "volcengine.com",
+        "tencent.com"
+      ],
+      "enable_fuzzy_second_pass": false,
+      "enable_official_fallback": false,
+      "lenient_refill_diagnostics_enabled": false,
+      "lenient_refill_window_hours": 72
+    },
+    "notes": [
+      "Only fetched candidates were enriched; independent refill stages were not run."
+    ],
+    "candidate_queue_count": 24,
+    "candidate_dropped_count": 0,
+    "candidate_dropped": [],
+    "candidate_processed_count": 24,
+    "candidate_enrichment_calls": 30,
+    "candidate_enrichment_runs": [
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 1,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "query": "Google says its new Gemini 4 voice model is faster — and can speak before you do https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "search_depth": "advanced",
+        "latency_ms": 6068.09,
+        "result_count": 2,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 2,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "OpenAI just dropped the cost of Dots by $80 a month",
+        "query": "OpenAI just dropped the cost of Dots by $80 a month https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+        "search_depth": "advanced",
+        "latency_ms": 6651.67,
+        "result_count": 4,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 3,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Anthropic seemed poised to end privacy — then its research dropped",
+        "query": "Anthropic seemed poised to end privacy — then its research dropped https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+        "search_depth": "advanced",
+        "latency_ms": 5668.4,
+        "result_count": 3,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 4,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+        "query": "Instagram bans ‘unlabeled realistic AI content’ from recommendations https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+        "search_depth": "advanced",
+        "latency_ms": 5782.65,
+        "result_count": 2,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 5,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "query": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "search_depth": "advanced",
+        "latency_ms": 4932.19,
+        "result_count": 3,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 6,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "query": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "search_depth": "advanced",
+        "latency_ms": 5360.38,
+        "result_count": 4,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 7,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Waymo is opening its robotaxi services to teens in six more cities",
+        "query": "Waymo is opening its robotaxi services to teens in six more cities",
+        "search_depth": "advanced",
+        "latency_ms": 5716.82,
+        "result_count": 5,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 8,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "query": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+        "search_depth": "advanced",
+        "latency_ms": 5254.34,
+        "result_count": 2,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 9,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "query": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+        "search_depth": "advanced",
+        "latency_ms": 5459.21,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 5,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 10,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Will Congress hunt Jensen Huang for sport?",
+        "query": "Will Congress hunt Jensen Huang for sport? https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+        "search_depth": "advanced",
+        "latency_ms": 5798.42,
+        "result_count": 3,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 11,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+        "query": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+        "search_depth": "advanced",
+        "latency_ms": 4837.58,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 5,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 12,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+        "query": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+        "search_depth": "advanced",
+        "latency_ms": 7123.39,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 13,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Motional goes driverless in Las Vegas",
+        "query": "Motional goes driverless in Las Vegas",
+        "search_depth": "advanced",
+        "latency_ms": 4383.05,
+        "result_count": 5,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 14,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+        "query": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+        "search_depth": "advanced",
+        "latency_ms": 5822.54,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 15,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+        "query": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+        "search_depth": "advanced",
+        "latency_ms": 6532.49,
+        "result_count": 3,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 16,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+        "query": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+        "search_depth": "advanced",
+        "latency_ms": 5069.03,
+        "result_count": 3,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 17,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Flock to lay off 28% of its staff",
+        "query": "Flock to lay off 28% of its staff",
+        "search_depth": "advanced",
+        "latency_ms": 6142.54,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 5,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 18,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+        "query": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+        "search_depth": "advanced",
+        "latency_ms": 6648.02,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 19,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "query": "OpenAI rolls out Dots agent to ChatGPT Plus",
+        "search_depth": "advanced",
+        "latency_ms": 6114.72,
+        "result_count": 4,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 20,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Muse Charm launches this week, and it’s going on sale today",
+        "query": "Muse Charm launches this week, and it’s going on sale today https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+        "search_depth": "advanced",
+        "latency_ms": 6092.59,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 21,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+        "query": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+        "search_depth": "advanced",
+        "latency_ms": 5903.21,
+        "result_count": 4,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 22,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Google will allow you to opt out of AI training without losing your search history",
+        "query": "Google will allow you to opt out of AI training without losing your search history https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+        "search_depth": "advanced",
+        "latency_ms": 5373.25,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 23,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+        "query": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’ https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+        "search_depth": "advanced",
+        "latency_ms": 6447.17,
+        "result_count": 4,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 24,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+        "query": "Google reportedly plans to ‘fundamentally shift’ Search with AI https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+        "search_depth": "advanced",
+        "latency_ms": 5577.56,
+        "result_count": 4,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 1,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "query": "Google says its new Gemini 4 voice model is faster — and can speak before you do Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera official announceme",
+        "search_depth": "advanced",
+        "latency_ms": 7002.67,
+        "result_count": 4,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 2,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "OpenAI just dropped the cost of Dots by $80 a month",
+        "query": "OpenAI Brings Its Dots AI Agents to ChatGPT Plus | Frontier official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 6359.13,
+        "result_count": 4,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 3,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "Anthropic seemed poised to end privacy — then its research dropped",
+        "query": "Anthropic seemed poised to end privacy — then its research dropped official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 6021.44,
+        "result_count": 5,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 4,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+        "query": "Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled | Frontier official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 5073.67,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 5,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+        "query": "AI software factories still need human help, says Sonar CEO Tariq Shaukat official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 4600.91,
+        "result_count": 2,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 6,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "Instagram cracks down on undisclosed realistic AI-generated content",
+        "query": "Instagram cracks down on undisclosed realistic AI-generated content official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 5298.83,
+        "result_count": 3,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      }
+    ],
+    "story_enrichment_calls": 14,
+    "terminal_error_code": null,
+    "recent_dedupe": {
+      "window_days": 3,
+      "checked_days": [
+        "2026-12-02"
+      ],
+      "removed": []
+    }
+  },
+  "summary": {
+    "policy": "required_ai",
+    "items": [
+      {
+        "article_id": "a1",
+        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "summary": "谷歌推出Gemini 4 Live语音模型，响应速度提升三倍并支持主动视频分析。",
+        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "why_it_matters": "分层产品策略让开发者可按需平衡性能与成本，优化AI应用体验。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-02T14:01:43-05:00",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a2",
+        "title": "OpenAI just dropped the cost of Dots by $80 a month",
+        "summary": "OpenAI将Dots智能体接入每月20美元的ChatGPT Plus订阅服务。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+        "why_it_matters": "大幅降低使用门槛，推动AI代理功能向更广泛的大众用户普及。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-02T09:30:00-05:00",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a3",
+        "title": "Anthropic seemed poised to end privacy — then its research dropped",
+        "summary": "Anthropic发布研究澄清其AI未破解RSA加密，仅发现算法数学缺陷。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+        "why_it_matters": "平息了关于互联网加密被攻破的恐慌，维护了金融与数据基础设施安全信心。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-01T16:07:43-05:00",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a14",
+        "title": "OpenAI Brings Its Dots AI Agents to ChatGPT Plus | Frontier",
+        "summary": "OpenAI在欧共体、英国和瑞士等地扩展Dots智能体至Plus订阅层级。",
+        "url": "https://thedefiant.io/frontier/ai/openai-brings-its-dots-ai-agents-to-chatgpt-plus",
+        "why_it_matters": "区域市场覆盖扩大，使更多国际用户能以更低成本使用高级AI代理功能。",
+        "source_label": "thedefiant.io",
+        "published_at": "Wed, 02 Dec 2026 14:44:11 GMT",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a4",
+        "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+        "summary": "Meta禁止未标注的真实AI图像出现在Instagram及Facebook推荐流中。",
+        "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+        "why_it_matters": "新规强制披露要求，有助于减少虚假信息传播，提升平台内容透明度。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-02T11:00:00-05:00",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a5",
+        "title": "Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled | Frontier",
+        "summary": "Meta更新规则，对未标注的逼真AI图片实施推荐限制并覆盖多次违规账号。",
+        "url": "https://thedefiant.io/frontier/ai/instagram-to-stop-recommending-realistic-ai-posts-it-flags-as-unlabeled",
+        "why_it_matters": "强化内容审核机制，防止重复违规者利用算法推荐扩散未标记的AI生成内容。",
+        "source_label": "thedefiant.io",
+        "published_at": "Wed, 02 Dec 2026 17:37:38 GMT",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a6",
+        "title": "Waymo headaches: New documents reveal city-level snarls- Fast Company",
+        "summary": "新文件显示Waymo在旧金山等城市因基础设施问题遭遇运营拥堵与故障。",
+        "url": "https://www.fastcompany.com/91632385/waymo-headaches-new-documents-glitches-san-francisco-austin-phoenix-onion-city-alphabet",
+        "why_it_matters": "暴露自动驾驶商业化扩张中的城市级技术瓶颈，影响大规模部署进度。",
+        "source_label": "fastcompany.com",
+        "published_at": "Tue, 01 Dec 2026 10:00:00 GMT",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a15",
+        "title": "Muse Charm launches this week, and it’s going on sale today",
+        "summary": "Meta Muse Charm AI硬件设备以299美元开售，内置Verizon 5G网络服务。",
+        "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+        "why_it_matters": "推出独立AI穿戴设备拓展交互场景，为移动端AI助手提供新的硬件入口。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-01T12:34:13-05:00",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a17",
+        "title": "Google will allow you to opt out of AI training without losing your search history",
+        "summary": "谷歌新增设置允许用户在不关闭搜索历史的前提下拒绝AI训练数据使用。",
+        "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+        "why_it_matters": "赋予用户更细粒度的数据控制权，缓解隐私担忧并修正此前强制关联的政策。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-01T17:15:33-05:00",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a19",
+        "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+        "summary": "谷歌计划将搜索重塑为了解用户兴趣并能代劳行动的个性化知识代理。",
+        "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+        "why_it_matters": "搜索范式从信息检索转向任务执行，可能彻底改变用户获取信息与完成操作的方式。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-01T15:45:10-05:00",
+        "confidence": "corroborated"
+      }
+    ],
+    "discussion_topic": "你最关注哪条AI新闻？",
+    "provider": "ModelScope",
+    "model": "Qwen/Qwen3.5-35B-A3B",
+    "input_fingerprint": "0c3076c8a665d6b53b59336b175ada12a1ad5a09cddfbd2ddbf829b5d86bb4cf",
+    "prompt_fingerprint": "392b0f4b3ccf385ce048dbb8b26be130c7bcebd93533425c502b006114bf622c",
+    "attempts": [
+      {
+        "provider": "ModelScope",
+        "model": "Qwen/Qwen3.5-35B-A3B",
+        "status": "ok",
+        "error_kind": null
+      }
+    ],
+    "selection_policy": "source_balanced_v2",
+    "candidate_article_ids": [
+      "a1",
+      "a2",
+      "a3",
+      "a14",
+      "a4",
+      "a5",
+      "a6",
+      "a15",
+      "a17",
+      "a19"
+    ],
+    "selection_diagnostics": {
+      "selection_policy": "source_balanced_v2",
+      "catalog_schema_version": 1,
+      "catalog_as_of": "2026-07-18",
+      "input_count": 19,
+      "qualified_count": 19,
+      "core_ai_input_count": 11,
+      "candidate_story_count": 19,
+      "selected_count": 10,
+      "unique_story_count": 10,
+      "duplicate_story_rejected_count": 0,
+      "story_clusters": [],
+      "source_counts": {
+        "thedefiant.io": 2,
+        "theverge": 7,
+        "www.fastcompany.com": 1
+      },
+      "primary_entity_counts": {
+        "anthropic": 1,
+        "google": 3,
+        "meta": 2,
+        "openai": 2,
+        "waymo": 1
+      },
+      "mentioned_entity_counts": {
+        "anthropic": 1,
+        "google": 3,
+        "meta": 2,
+        "openai": 2,
+        "waymo": 1
+      },
+      "model_family_counts": {
+        "gemini": 1,
+        "gpt": 2
+      },
+      "topic_counts": {
+        "legal_policy": 1,
+        "model_release": 1,
+        "other_ai": 4,
+        "product_access": 2,
+        "research_benchmark": 1,
+        "robotics_autonomy": 1
+      },
+      "region_counts": {
+        "us": 9
+      },
+      "quota_relaxations": [
+        {
+          "article_id": "a2",
+          "constraints": [
+            "model_family"
+          ]
+        },
+        {
+          "article_id": "a19",
+          "constraints": [
+            "primary_entity",
+            "source_cap"
+          ]
+        }
+      ],
+      "selected_metadata": [
+        {
+          "article_id": "a1",
+          "relevance_level": 3,
+          "primary_entity": "google",
+          "mentioned_entities": [
+            "google"
+          ],
+          "model_families": [
+            "gemini"
+          ],
+          "topic": "other_ai",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a2",
+          "relevance_level": 3,
+          "primary_entity": "openai",
+          "mentioned_entities": [
+            "openai"
+          ],
+          "model_families": [
+            "gpt"
+          ],
+          "topic": "product_access",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a3",
+          "relevance_level": 3,
+          "primary_entity": "anthropic",
+          "mentioned_entities": [
+            "anthropic"
+          ],
+          "model_families": [],
+          "topic": "research_benchmark",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a14",
+          "relevance_level": 3,
+          "primary_entity": "openai",
+          "mentioned_entities": [
+            "openai"
+          ],
+          "model_families": [
+            "gpt"
+          ],
+          "topic": "other_ai",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a4",
+          "relevance_level": 2,
+          "primary_entity": "meta",
+          "mentioned_entities": [
+            "meta"
+          ],
+          "model_families": [],
+          "topic": "other_ai",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a5",
+          "relevance_level": 2,
+          "primary_entity": "",
+          "mentioned_entities": [],
+          "model_families": [],
+          "topic": "other_ai",
+          "regions": []
+        },
+        {
+          "article_id": "a6",
+          "relevance_level": 2,
+          "primary_entity": "waymo",
+          "mentioned_entities": [
+            "waymo"
+          ],
+          "model_families": [],
+          "topic": "robotics_autonomy",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a15",
+          "relevance_level": 2,
+          "primary_entity": "meta",
+          "mentioned_entities": [
+            "meta"
+          ],
+          "model_families": [],
+          "topic": "model_release",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a17",
+          "relevance_level": 2,
+          "primary_entity": "google",
+          "mentioned_entities": [
+            "google"
+          ],
+          "model_families": [],
+          "topic": "legal_policy",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a19",
+          "relevance_level": 2,
+          "primary_entity": "google",
+          "mentioned_entities": [
+            "google"
+          ],
+          "model_families": [],
+          "topic": "product_access",
+          "regions": [
+            "us"
+          ]
+        }
+      ]
+    },
+    "validation_passed": true,
+    "presentation": "fact_impact_v1"
+  },
+  "pipeline_diagnostics": {
+    "status": "degraded",
+    "failures": [
+      {
+        "stage": "fetch.agihunt_trending",
+        "code": "headless_chrome_render_failed",
+        "count": 1
+      }
+    ]
+  }
+}
