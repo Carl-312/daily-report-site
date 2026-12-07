@@ -1,0 +1,1642 @@
+{
+  "date": "2026-12-07",
+  "articles": [
+    {
+      "title": "AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers",
+      "link": "https://news.aibase.com/zh/daily/32743",
+      "description": "DeepMind开源Formal Papers验证论文 站长之家汇总多方消息，含内测与讨论阶段信息，需以官方为准 欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。 新鲜AI产品 点击了解 ： https://app.aibase.com/zh 1、微信 11 月更新 10 项功能，视频号内测“AI 文转视频” 微信此次更新以AI提效和公私域打通为主线：视频号“文章转视频”内测降低内容生产成本，企微组件与催更机制完善互动和线索沉淀，同时腾讯大幅加码算力，生态协同与AI商业化路径更清晰。 🎬 视频号内测“文章转视频”，自动完成分镜、脚本、素材与配音",
+      "publish_time": "2026-12-07",
+      "content": "AI资讯\n最新日报\n正文\nAI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers\nAI文转视频\n微信\n视频号\n腾讯\n发布时间：\n2026-12-07 15:58:05\n分享\n核心要点\n微信视频号内测AI文章转视频功能\n苹果讨论AI智能体版App Store\n小米AI眼镜Pro定档12月10日\nMiniMax M4披露2.74万亿参数\nDeepMind开源Formal Papers验证论文\n可信度\n中\n站长之家汇总多方消息，含内测与讨论阶段信息，需以官方为准\n目标人群\n开发者\n企业决策者\n研究人员\n关键词\nAI日报\n视频号\nAI智能体\nDeepMind\n大模型\n欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。\n新鲜AI产品\n点击了解\n：\nhttps://app.aibase.com/zh\n1、微信 11 月更新 10 项功能，视频号内测“AI 文转视频”\n微信此次更新以AI提效和公私域打通为主线：视频号“文章转视频”内测降低内容生产成本，企微组件与催更机制完善互动和线索沉淀，同时腾讯大幅加码算力，生态协同与AI商业化路径更清晰。\n【AiBase提要:】\n🎬 视频号内测“文章转视频”，自动完成分镜、脚本、素材与配音\n🔔 公众号上线“期待更新”催更，视频号可挂企微组件沉淀私域\n⚡ 腾讯算力开支同比增225%，加码混元模型等AI能力建设\n2、苹果内部讨论 AI 智能体版 App Store，或实现应用与 Agent 同步安装\n苹果若将应用与AI智能体绑定分发，将重塑App Store分发逻辑与iOS交互范式。该路径能提升智能体触达与调用效率，但需大规模系统架构改造，并考验开发者生态适配能力，目前仍处早期讨论阶段。\n【AiBase提要:】\n🏪 苹果讨论建AI智能体应用商店，探索协同分发模式。\n📲 下载应用时或自动安装配套智能体，类似信息扩展。\n🔄 iOS或从应用中心转向智能体核心交互体系。\n3、全新小米 AI 眼镜 Pro 定档 12 月 10 日，影像大底与 4K 录制迎全面升级\n小米AI眼镜Pro聚焦\n第一\n人称Vlog与AI交互，影像升级力度明显，5000万像素、大底与4K防抖补齐前代短板；眼动追踪及传闻双主控方案若落地，将优化功耗与佩戴体验。实机续航与舒适度仍是关键验证点。\n【AiBase提要:】\n📅 12月10日晚7点发布，已开启1元预定\n📷 5000万像素、1/2.75英寸大底，支持4K防抖录制\n👁️ 眼动追踪+4阵列麦克风与骨传导麦克风，强化交互\n4、MiniMax M4技术细节披露：2.74万亿参数，过去一年完成80%基建重构\nM4以2.74万亿参数和多模态架构冲击国产模型上限，低显存方案MSA2与MFlashKV在受限算力下务实。但强化学习算力占比仅20%，复杂推理与Agent能力仍早期，50分评价清醒。\n【AiBase提要:】\n🧮 M4总参数2.74万亿，单Token激活660亿\n🏗️ 过去一年重构约80% AI基础设施，推出MSA2与MFlashKV\n📈 强化学习算力占比仅20%，下一代计划提升至50%\n5、剪映插件上线豆包工作一周，使用次数破千万\n剪映插件以低门槛嵌入豆包工作台，一周调用量破千万，验证了AI办公与视频创作融合的刚需。该整合减少多工具切换成本，对短视频运营和内容团队具有直接提效价值，是办公场景能力扩展的典型案例。\n【AiBase提要:】\n🎬 剪映插件上线豆包工作一周，调用量破千万\n🔗 AI办公与视频剪辑\n首次\n在同一工作台融合\n⚡ 文档、表格、会议纪要中直接使用剪辑转场字幕\n特效\n6、不应单方面叫停!Anthropic CEO 提出全球暂停 AI 发展设想\n阿莫代伊的倡议将AI治理从企业竞争推向全球协调，正视就业冲击与部署节奏，具有前瞻性；但全球共识与核查机制落地难度大，单边暂停与多边协调的矛盾折射行业深层博弈。\n【AiBase提要:】\n🤖 AI部署速度或需放缓，以应对就业市场潜在冲击\n🌍 呼吁全球共同暂停AI发展并建立对应核查机制\n⚖️ 反对美企单方面暂停，避免引发竞争格局失衡\n7、谷歌 DeepMind 开源 Formal Papers，AI 验证 500 年数学论文揪出 1109 篇偏差\nDeepMind用Lean 4对约2.4万篇数学与计算机论文形式化复验，通过占位符转编译报错筛出1109篇关键结论证伪。该方法规模化验证有价值，但基础公理跳过与转写忠实度限制，需审慎解读。\n【AiBase提要:】\n🔍 对2.4万篇数学与计算机论文进行Lean 4形式化验证\n⚠️ 1109篇关键结论证伪，与原文存在表述偏差\n🧩 公理跳过与转写失真可能造成连锁误判\n本文来源：AIBase基地\n发布时间：2026-12-07 15:58:05\n相关推荐\n查看更多\n微信 11 月更新 10 项功能，视频号内测“AI 文转视频”\n微信\n44\n刚刚\n腾讯微信开源电商多模态模型WeMM-Ecom\nWeMM-Ecom\n443\n6  天前\n灵光开放生态再扩容:新增企业微信、腾讯文档等7项连接能力，累计支持54项外部服务\nAI助手\n552\n11-20\nAI短剧告别野蛮生长:微信12月起强制要求提交AI生成全流程证明视频\n微信短剧\n771\n11-20\n腾讯三季报:WorkBuddy日均Token用量国内第一，云收入同比增长35%\n混元大模型Hy4\n428\n11-18\n灵光生态再扩容!新增微信 ClawBot、QQ机器人、瑞幸咖啡等六大连接器\n灵光\n499\n11-12\n关于我们\n联系我们\n隐私政策\n服务条款",
+      "priority": 1,
+      "source": "aibase",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers",
+        "selection_description": "DeepMind开源Formal Papers验证论文 站长之家汇总多方消息，含内测与讨论阶段信息，需以官方为准 欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。 新鲜AI产品 点击了解 ： https://app.aibase.com/zh 1、微信 11 月更新 10 项功能，视频号内测“AI 文转视频” 微信此次更新以AI提效和公私域打通为主线：视频号“文章转视频”内测降低内容生产成本，企微组件与催更机制完善互动和线索沉淀，同时腾讯大幅加码算力，生态协同与AI商业化路径更清晰。 🎬 视频号内测“文章转视频”，自动完成分镜、脚本、素材与配音",
+        "selection_content": "AI资讯 最新日报 正文 AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers AI文转视频 微信 视频号 腾讯 发布时间： 2026-12-07 15:58:05 分享 核心要点 微信视频号内测AI文章转视频功能 苹果讨论AI智能体版App Store 小米AI眼镜Pro定档12月10日 MiniMax M4披露2.74万亿参数 DeepMind开源Formal Papers验证论文 可信度 中 站长之家汇总多方消息，含内测与讨论阶段信息，需以官方为准 目标人群 开发者 企业决策者 研究人员 关键词 AI日报 视频号 AI智能体 DeepMind 大模型 欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。 新鲜AI产品 点击了解 ： https://app.aibase.com/zh 1、微信 11 月更新 10 项功能，视频号内测“AI 文转视频” 微信此次更新以AI提效和公私域打通为主线：视频号“文章转视频”内测降低内容生产成本，企微组件与催更机制完善互动和线索沉淀，同时腾讯大幅加码算力，生态协同与AI商业化路径更清晰。 【AiBase提要:】 🎬 视频号内测“文章转视频”，自动完成分镜、脚本、素材与配音 🔔 公众号上线“期待更新”催更，视频号可挂企微组件沉淀私域 ⚡ 腾讯算力开支同比增225%，加码混元模型等AI能力建设 2、苹果内部讨论 AI 智能体版 App Store，或实现应用与 Agent 同步安装 苹果若将应用与AI智能体绑定分发，将重塑App Store分发逻辑与iOS交互范式。该路径能提升智能体触达与调用效率，但需大规模系统架构改造，并考验开发者生态适配能力，目前仍处早期讨论阶段。 【AiBase提要:】 🏪 苹果讨论建AI智能体应用商店，探索协同分发模式。 📲 下载应用时或自动安装配套智能体，类似信息扩展。 🔄 iOS或从应用中心转向智能体核心交互体系。 3、全新小米 AI 眼镜 Pro 定档 12 月 10 日，影像大底与 4K 录制迎全面升级 小米AI眼镜Pro聚焦 第一 人称Vlog与AI交互，影像升级力度明显，5000万像素、大底与4K防抖补齐前代短板；眼动追踪及传闻双主控方案若落地，将优化功耗与佩戴体验。实机续航与舒适度仍是关键验证点。 【AiBase提要:】 📅 12月10日晚7点发布，已开启1元预定 📷 5000万像素、1/2.75英寸大底，支持4K防抖录制 👁️ 眼动追踪+4阵列麦克风与骨传导麦克风，强化交互 4、MiniMax M4技术细节披露：2.74万亿参数，过去一年完成80%基建重构 M4以2.74万亿参数和多模态架构冲击国产模型上限，低显存方案MSA2与MFlashKV在受限算力下务实。但强化学习算力占比仅20%，复杂推理与Agent能力仍早期，50分评价清醒。 【AiBase提要:】 🧮 M4总参数2.74万亿，单Token激活660亿 🏗️ 过去一年重构约80% AI基础设施，推出MSA2与MFlashKV 📈 强化学习算力占比仅20%，下一代计划提升至50% 5、剪映插件上线豆包工作一周，使用次数破千万 剪映插件以低门槛嵌入豆包工作台，一周调用量破千万，验证了AI办公与视频创作融合的刚需。该整合减少多工具切换成本，对短视频运营和内容团队具有直接提效价值，是办公场景能力扩展的典型案例。 【AiBase提要:】 🎬 剪映插件上线豆包工作一周，调用量破千万 🔗 AI办公与视频剪辑 首次 在同一工作台融合 ⚡ 文档、表格、会议纪要中直接使用剪辑转场字幕 特效 6、不应单方面叫停!Anthropic CEO 提出全球暂停 AI 发展设想 阿莫代伊的倡议将AI治理从企业竞争推向全球协调，正视就业冲击与部署节奏，具有前瞻性；但全球共识与核查机制落地难度大，单边暂停与多边协调的矛盾折射行业深层博弈。 【AiBase提要:】 🤖 AI部署速度或需放缓，以应对就业市场潜在冲击 🌍 呼吁全球共同暂停AI发展并建立对应核查机制 ⚖️ 反对美企单方面暂停，避免引发竞争格局失衡 7、谷歌 DeepMind 开源 Formal Papers，AI 验证 500 年数学论文揪出 1109 篇偏差 DeepMind用Lean 4对约2.4万篇数学与计算机论文形式化复验，通过占位符转编译报错筛出1109篇关键结论证伪。该方法规模化验证有价值，但基础公理跳过与转写忠实度限制，需审慎解读。 【AiBase提要:】 🔍 对2.4万篇数学与计算机论文进行Lean 4形式化验证 ⚠️ 1109篇关键结论证伪，与原文存在表述偏差 🧩 公理跳过与转写失真可能造成连锁误判 本文来源：AIBase基地 发布时间：2026-12-07 15:58:05 相关推荐 查看更多 微信 11 月更新 10 项功能，视频号内测“AI 文转视频” 微信 44 刚刚 腾讯微信开源电商多模态模型WeMM-Ecom WeMM-Ecom 443 6 天前 灵光开放生态再扩容:新增企业微信、腾讯文档等7项连接能力，累计支持54项外部服务 AI助手 552 11-20 AI短剧告别野蛮生长:微信12月起强制要求提交AI生成全流程证明视频 微信短剧 771 11-20 腾讯三季报:WorkBuddy日均Token用量国内第一，云收入同比增长35% 混元大模型Hy4 428 11-18 灵光生态再扩容!新增微信 ClawBot、QQ机器人、瑞幸咖啡等六大连接器 灵光 499 11-12 关于我们 联系我们 隐私政策 服务条款",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://news.aibase.com/zh/daily/32743"
+      },
+      "evidence": [
+        {
+          "title": "AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers",
+          "url": "https://news.aibase.com/zh/daily/32743",
+          "domain": "news.aibase.com",
+          "published_date": "2026-12-07",
+          "text": "AI资讯 最新日报 正文 AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers AI文转视频 微信 视频号 腾讯 发布时间： 2026-12-07 15:58:05 分享 核心要点 微信视频号内测AI文章转视频功能 苹果讨论AI智能体版App Store 小米AI眼镜Pro定档12月10日 MiniMax M4披露2.74万亿参数 DeepMind开源Formal Papers验证论文 可信度 中 站长之家汇总多方消息，含内测与讨论阶段信息，需以官方为准 目标人群 开发者 企业决策者 研究人员 关键词 AI日报 视频号 AI智能体 DeepMind 大模型 欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。 新鲜AI产品 点击了解 ： https://app.aibase.com/zh 1、微信 11 月更新 10 项功能，视频号内测“AI 文转视频” 微信此次更新以AI提效和公私域打通为主线：视频号“文章转视频”内测降低内容生产成本，企微组件与催更机制完善互动和线索沉淀，同时腾讯大幅加码算力，生态协同与AI商业化路径更清晰。 【AiBase提要:】 🎬 视频号内测“文章转视频”，自动完成分镜、脚本、",
+          "snippet": "AI资讯 最新日报 正文 AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers AI文转视频 微信 视频号 腾讯 发布时间： 2026-12-07 15:58:05 分享 核心要点 微信视频号内测AI文章转视频功能 苹果讨论AI智能体版App Store 小米AI眼镜Pro定档12月10日 MiniMax M4披露2.74万亿参数 DeepMind开源Formal Papers验证论文 可信度 中 站长之家汇总多方消息，含内测与讨论阶段信息，需以官方为准 目标人群 开发者 企业决策者 研究人员 关键词 AI日报 视频号 AI智能体 DeepMind 大模型 欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。 新鲜AI产品 点击了解 ： https://app.aibase.com/zh 1、微信 11 月更新 10 项功能，视频号内测“AI 文转视频” 微信此次更新以AI提效和公私域打通为主线：视频号“文章转视频”内测降低内容生产成本，企微组件与催更机制完善互动和线索沉淀，同时腾讯大幅加码算力，生态协同与AI商业化路径更清晰。 【AiBase提要:】 🎬 视频号内测“文章转视频”，自动完成分镜、脚本、",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "description": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […] [thehackernews.com] Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to the statement, the findings leave NIST's post-quantum standards untouched and pose no immediate threat to the public. Those standards are the quantum-resistant replacements the U.S. government is urging o",
+      "publish_time": "2026-12-05T14:49:32-05:00",
+      "content": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […] [thehackernews.com] Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to the statement, the findings leave NIST's post-quantum standards untouched and pose no immediate threat to the public. Those standards are the quantum-resistant replacements the U.S. government is urging o",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "selection_description": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "2",
+        "evidence_urls": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography|https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+      },
+      "evidence": [
+        {
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-05T14:49:32-05:00",
+          "text": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+          "snippet": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "domain": "thehackernews.com",
+          "published_date": "Sat, 05 Dec 2026 18:12:00 GMT",
+          "text": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to the statement, the findings leave NIST's post-quantum standards untouched and pose no immediate threat to the public. Those standards are the quantum-resistant replacements the U.S. government is urging o",
+          "snippet": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to the statement, the findings leave NIST's post-quantum standards untouched and pose no immediate threat to the public. Those standards are the quantum-resistant replacements the U.S. government is urging o",
+          "score": 0.7704013112145437,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "description": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […] [www.engadget.com] Follow Engadget on Google: Add to favorites YouTube has announced that it will demonetize fully AI-generated music on YouTube and YouTube Music, preventing anyone who uploads it from earning a cut of subscription revenue from YouTube Premium on those songs. Unlike Tidal, however, the company hasn't announced plans to remove the tracks from its platform. As noted by _Variety_, which first reported the news, that may mean people uploading AI music could still make money through YouTube's advertising revenue share. However, that's only if they don't run afoul of the platform's othermonetization g [mahapps.com] YouTube will demonetize fully AI-generated music on YouTube and YouTube Music, which prevents anyone who uploads it from earning a cut of YouTube Premium subscription revenue from those songs. Unlike Tidal, the company has not announced plans to remove these tracks from its platform. YouTube is making it easier for artists to discover if someone is using an AI deepfake version of their singing voice, extending existing tools that allow users to identify when someone uses their face without permission. \"Our industry-first technology automatically scans YouTube for AI-generated content that simu [uk.finance.yahoo.com] YouTube will also let artists detect whether a video uses an unauthorized AI deepfake of their voice, an expansion of the platform's tools to detect visual spoofs of people's likenesses and part of an effort to combat the rise of unauthorized clones of musicians' vocals. (YouTube already provides a tool to flag AI-generated visual likenesses.) The initiative has the support of three major record labels: Sony Music Entertainment, Universal Music Group and Warner Music Group, according to the sources. YouTube plans to announce the news on Monday, according to the sources. YouTube declined to com",
+      "publish_time": "2026-12-06T11:21:15-05:00",
+      "content": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […] [www.engadget.com] Follow Engadget on Google: Add to favorites YouTube has announced that it will demonetize fully AI-generated music on YouTube and YouTube Music, preventing anyone who uploads it from earning a cut of subscription revenue from YouTube Premium on those songs. Unlike Tidal, however, the company hasn't announced plans to remove the tracks from its platform. As noted by _Variety_, which first reported the news, that may mean people uploading AI music could still make money through YouTube's advertising revenue share. However, that's only if they don't run afoul of the platform's othermonetization g [mahapps.com] YouTube will demonetize fully AI-generated music on YouTube and YouTube Music, which prevents anyone who uploads it from earning a cut of YouTube Premium subscription revenue from those songs. Unlike Tidal, the company has not announced plans to remove these tracks from its platform. YouTube is making it easier for artists to discover if someone is using an AI deepfake version of their singing voice, extending existing tools that allow users to identify when someone uses their face without permission. \"Our industry-first technology automatically scans YouTube for AI-generated content that simu [uk.finance.yahoo.com] YouTube will also let artists detect whether a video uses an unauthorized AI deepfake of their voice, an expansion of the platform's tools to detect visual spoofs of people's likenesses and part of an effort to combat the rise of unauthorized clones of musicians' vocals. (YouTube already provides a tool to flag AI-generated visual likenesses.) The initiative has the support of three major record labels: Sony Music Entertainment, Universal Music Group and Warner Music Group, according to the sources. YouTube plans to announce the news on Monday, according to the sources. YouTube declined to com",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "YouTube is demonetizing AI music",
+        "selection_description": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music|https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue|https://blog.youtube/news-and-events/youtube-ai-music-artist-protections"
+      },
+      "evidence": [
+        {
+          "title": "YouTube is demonetizing AI music",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-06T11:21:15-05:00",
+          "text": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+          "snippet": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "YouTube is cutting off AI music from subscription revenue",
+          "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue",
+          "domain": "www.engadget.com",
+          "published_date": "Fri, 04 Dec 2026 23:38:51 GMT",
+          "text": "Follow Engadget on Google: Add to favorites YouTube has announced that it will demonetize fully AI-generated music on YouTube and YouTube Music, preventing anyone who uploads it from earning a cut of subscription revenue from YouTube Premium on those songs. Unlike Tidal, however, the company hasn't announced plans to remove the tracks from its platform. As noted by _Variety_, which first reported the news, that may mean people uploading AI music could still make money through YouTube's advertising revenue share. However, that's only if they don't run afoul of the platform's othermonetization g",
+          "snippet": "Follow Engadget on Google: Add to favorites YouTube has announced that it will demonetize fully AI-generated music on YouTube and YouTube Music, preventing anyone who uploads it from earning a cut of subscription revenue from YouTube Premium on those songs. Unlike Tidal, however, the company hasn't announced plans to remove the tracks from its platform. As noted by _Variety_, which first reported the news, that may mean people uploading AI music could still make money through YouTube's advertising revenue share. However, that's only if they don't run afoul of the platform's othermonetization g",
+          "score": 0.6807300787156285,
+          "origin": "tavily"
+        },
+        {
+          "title": "How we're protecting and rewarding artists as AI changes music - YouTube Blog",
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections",
+          "domain": "blog.youtube",
+          "published_date": "Fri, 04 Dec 2026 21:40:00 GMT",
+          "text": "Many artists already use our likeness detection tool to find AI-generated videos that use their face, and today we’re starting to roll out a new tool for artists and their representatives that detects singing voices. Our industry-first technology automatically scans YouTube for AI-generated content that simulates a participating artist's voice. When it finds a match, the artist chooses whether to request removal or leave it up. When fans pay for a music subscription on YouTube, that money should benefit the people who make the music. That's why we're currently rolling out changes to exclude tr",
+          "snippet": "Many artists already use our likeness detection tool to find AI-generated videos that use their face, and today we’re starting to roll out a new tool for artists and their representatives that detects singing voices. Our industry-first technology automatically scans YouTube for AI-generated content that simulates a participating artist's voice. When it finds a match, the artist chooses whether to request removal or leave it up. When fans pay for a music subscription on YouTube, that money should benefit the people who make the music. That's why we're currently rolling out changes to exclude tr",
+          "score": 0.6689569694543425,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "description": "[techcrunch.com] Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation. The startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its app editor on December 11 and discontinue hosting services on January 4, 2027, taking apps running on the platform offline. Users will have until March 4 to export or migrate their projects before their code, databases, and other assets are permanently deleted, the startup said. [...] “We’ve made the [mlq.ai] Anything, a San Francisco vibe-coding startup, is shutting down the AI app builder that was its main product, just over a year after it raised $11 million at a $100 million valuation [\\[1\\]]( Users were emailed over the weekend, and the company told them: \"We've made the hard decision to take Anything in a new direction. It will no longer be an AI app builder\" [\\[2\\]]( The closure notice on Anything's site says new signups are already closed and will not reopen [\\[1\\]]( The app editor is switched off Dec. 11, after which published apps stay live but cannot be updated. Hosting is turned off Jan [aiweekly.co] Vibe-Coding Startup Anything Shuts Down AI App Builder 15 Months After Raising at $100M Valuation Summary San Francisco vibe-coding startup Anything announced on December 6 that it is winding down its AI app builder just over a year after raising $11M at a $100M valuation from Footwork, Uncork, Bessemer and M13. The company had claimed $2M ARR within two weeks of launch and a community of 1.5 million builders, and did not disclose a specific reason beyond saying it was 'taking Anything in a new direction.' Shared on Bluesky by 1 AI expert Vibe-coding s",
+      "publish_time": "Sun, 06 Dec 2026 21:42:49 GMT",
+      "content": "[techcrunch.com] Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation. The startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its app editor on December 11 and discontinue hosting services on January 4, 2027, taking apps running on the platform offline. Users will have until March 4 to export or migrate their projects before their code, databases, and other assets are permanently deleted, the startup said. [...] “We’ve made the [mlq.ai] Anything, a San Francisco vibe-coding startup, is shutting down the AI app builder that was its main product, just over a year after it raised $11 million at a $100 million valuation [\\[1\\]]( Users were emailed over the weekend, and the company told them: \"We've made the hard decision to take Anything in a new direction. It will no longer be an AI app builder\" [\\[2\\]]( The closure notice on Anything's site says new signups are already closed and will not reopen [\\[1\\]]( The app editor is switched off Dec. 11, after which published apps stay live but cannot be updated. Hosting is turned off Jan [aiweekly.co] Vibe-Coding Startup Anything Shuts Down AI App Builder 15 Months After Raising at $100M Valuation Summary San Francisco vibe-coding startup Anything announced on December 6 that it is winding down its AI app builder just over a year after raising $11M at a $100M valuation from Footwork, Uncork, Bessemer and M13. The company had claimed $2M ARR within two weeks of launch and a community of 1.5 million builders, and did not disclose a specific reason beyond saying it was 'taking Anything in a new direction.' Shared on Bluesky by 1 AI expert Vibe-coding s",
+      "priority": 1,
+      "source": "techcrunch.com",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "evidence_count": "3",
+        "evidence_domains": "aiweekly.co,mlq.ai,techcrunch.com",
+        "evidence_urls": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation|https://mlq.ai/news/anything-shuts-its-ai-app-builder-a-year-after-a-100m-valuation|https://aiweekly.co/alerts/vibe-coding-startup-anything-shuts-down-ai-app-builder-15-months-after-raising"
+      },
+      "evidence": [
+        {
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+          "domain": "techcrunch.com",
+          "published_date": "Sun, 06 Dec 2026 21:42:49 GMT",
+          "text": "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation. The startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its app editor on December 11 and discontinue hosting services on January 4, 2027, taking apps running on the platform offline. Users will have until March 4 to export or migrate their projects before their code, databases, and other assets are permanently deleted, the startup said. [...] “We’ve made the",
+          "snippet": "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation. The startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its app editor on December 11 and discontinue hosting services on January 4, 2027, taking apps running on the platform offline. Users will have until March 4 to export or migrate their projects before their code, databases, and other assets are permanently deleted, the startup said. [...] “We’ve made the",
+          "score": 0.8449215,
+          "origin": "tavily"
+        },
+        {
+          "title": "Anything shuts its AI app builder a year after a $100M valuation | MLQ.ai",
+          "url": "https://mlq.ai/news/anything-shuts-its-ai-app-builder-a-year-after-a-100m-valuation",
+          "domain": "mlq.ai",
+          "published_date": "Sun, 06 Dec 2026 22:00:00 GMT",
+          "text": "Anything, a San Francisco vibe-coding startup, is shutting down the AI app builder that was its main product, just over a year after it raised $11 million at a $100 million valuation [\\[1\\]]( Users were emailed over the weekend, and the company told them: \"We've made the hard decision to take Anything in a new direction. It will no longer be an AI app builder\" [\\[2\\]]( The closure notice on Anything's site says new signups are already closed and will not reopen [\\[1\\]]( The app editor is switched off Dec. 11, after which published apps stay live but cannot be updated. Hosting is turned off Jan",
+          "snippet": "Anything, a San Francisco vibe-coding startup, is shutting down the AI app builder that was its main product, just over a year after it raised $11 million at a $100 million valuation [\\[1\\]]( Users were emailed over the weekend, and the company told them: \"We've made the hard decision to take Anything in a new direction. It will no longer be an AI app builder\" [\\[2\\]]( The closure notice on Anything's site says new signups are already closed and will not reopen [\\[1\\]]( The app editor is switched off Dec. 11, after which published apps stay live but cannot be updated. Hosting is turned off Jan",
+          "score": 0.7442737885110828,
+          "origin": "tavily"
+        },
+        {
+          "title": "Vibe-Coding Startup Anything Shuts Down AI App Builder 15 Months After Raising at $100M Valuation | AI Weekly",
+          "url": "https://aiweekly.co/alerts/vibe-coding-startup-anything-shuts-down-ai-app-builder-15-months-after-raising",
+          "domain": "aiweekly.co",
+          "published_date": "Mon, 07 Dec 2026 01:57:32 GMT",
+          "text": "Vibe-Coding Startup Anything Shuts Down AI App Builder 15 Months After Raising at $100M Valuation Summary San Francisco vibe-coding startup Anything announced on December 6 that it is winding down its AI app builder just over a year after raising $11M at a $100M valuation from Footwork, Uncork, Bessemer and M13. The company had claimed $2M ARR within two weeks of launch and a community of 1.5 million builders, and did not disclose a specific reason beyond saying it was 'taking Anything in a new direction.' Shared on Bluesky by 1 AI expert Vibe-coding startup Anything shuts down its AI app buil",
+          "snippet": "Vibe-Coding Startup Anything Shuts Down AI App Builder 15 Months After Raising at $100M Valuation Summary San Francisco vibe-coding startup Anything announced on December 6 that it is winding down its AI app builder just over a year after raising $11M at a $100M valuation from Footwork, Uncork, Bessemer and M13. The company had claimed $2M ARR within two weeks of launch and a community of 1.5 million builders, and did not disclose a specific reason beyond saying it was 'taking Anything in a new direction.' Shared on Bluesky by 1 AI expert Vibe-coding startup Anything shuts down its AI app buil",
+          "score": 0.6896499783413476,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’ | TechCrunch",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "description": "[techcrunch.com] And when it comes to “mixed text,” which might combine AI- and human-written sentences in various ways (for example, text that was initially drafted by AI and then edited by a human), Spero said Pangram has “a lot of room to improve.” (I worried that my TechCrunch stories — which are researched and written without any AI, but often quote tech company posts that may have been written by AI — would count as “mixed text.” But for what it’s worth, Pangram scored this story as “100% human written.”) “What I ask of Twitter is to not pretend that Pangram is infallible: errors can happen,” Spero said. [tech.yahoo.com] And when it comes to \"mixed text,\" which might combine AI- and human-written sentences in various ways (for example, text that was initially drafted by AI and then edited by a human), Spero said Pangram has \"a lot of room to improve.\" (I worried that my TechCrunch stories — which are researched and written without any AI, but often quote tech company posts that may have been written by AI — would count as \"mixed text.\" But for what it's worth, Pangram scored this story as \"100% human written.\") \"What I ask of Twitter is to not pretend that Pangram is infallible: errors can happen,\" Spero said. [mahapps.com] Pangram CEO Max Spero stated on X that the company should not pretend its AI detection tool is infallible. While the startup claims it is highly confident that if someone writes without AI, it will score the text 100% human, Spero admitted the company has a lot of room to improve regarding mixed text that combines AI drafts with human editing. Spero’s comments responded to programmer Eric S. Raymond, who called the tool useless garbage and a scam after Pangram suggested that parts of his LessWrong blog post were AI-generated. Raymond noted that",
+      "publish_time": "Sun, 06 Dec 2026 16:32:36 GMT",
+      "content": "[techcrunch.com] And when it comes to “mixed text,” which might combine AI- and human-written sentences in various ways (for example, text that was initially drafted by AI and then edited by a human), Spero said Pangram has “a lot of room to improve.” (I worried that my TechCrunch stories — which are researched and written without any AI, but often quote tech company posts that may have been written by AI — would count as “mixed text.” But for what it’s worth, Pangram scored this story as “100% human written.”) “What I ask of Twitter is to not pretend that Pangram is infallible: errors can happen,” Spero said. [tech.yahoo.com] And when it comes to \"mixed text,\" which might combine AI- and human-written sentences in various ways (for example, text that was initially drafted by AI and then edited by a human), Spero said Pangram has \"a lot of room to improve.\" (I worried that my TechCrunch stories — which are researched and written without any AI, but often quote tech company posts that may have been written by AI — would count as \"mixed text.\" But for what it's worth, Pangram scored this story as \"100% human written.\") \"What I ask of Twitter is to not pretend that Pangram is infallible: errors can happen,\" Spero said. [mahapps.com] Pangram CEO Max Spero stated on X that the company should not pretend its AI detection tool is infallible. While the startup claims it is highly confident that if someone writes without AI, it will score the text 100% human, Spero admitted the company has a lot of room to improve regarding mixed text that combines AI drafts with human editing. Spero’s comments responded to programmer Eric S. Raymond, who called the tool useless garbage and a scam after Pangram suggested that parts of his LessWrong blog post were AI-generated. Raymond noted that",
+      "priority": 1,
+      "source": "techcrunch.com",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "evidence_count": "3",
+        "evidence_domains": "mahapps.com,tech.yahoo.com,techcrunch.com,the-decoder.com",
+        "evidence_urls": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible|https://tech.yahoo.com/ai/meta-ai/articles/pangram-ceo-says-not-pretend-163236930.html|https://mahapps.com/ai/pangram-ceo-max-spero-admits-ai-detection-tool-has-room-to-improve"
+      },
+      "evidence": [
+        {
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’ | TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+          "domain": "techcrunch.com",
+          "published_date": "Sun, 06 Dec 2026 16:32:36 GMT",
+          "text": "And when it comes to “mixed text,” which might combine AI- and human-written sentences in various ways (for example, text that was initially drafted by AI and then edited by a human), Spero said Pangram has “a lot of room to improve.” (I worried that my TechCrunch stories — which are researched and written without any AI, but often quote tech company posts that may have been written by AI — would count as “mixed text.” But for what it’s worth, Pangram scored this story as “100% human written.”) “What I ask of Twitter is to not pretend that Pangram is infallible: errors can happen,” Spero said.",
+          "snippet": "And when it comes to “mixed text,” which might combine AI- and human-written sentences in various ways (for example, text that was initially drafted by AI and then edited by a human), Spero said Pangram has “a lot of room to improve.” (I worried that my TechCrunch stories — which are researched and written without any AI, but often quote tech company posts that may have been written by AI — would count as “mixed text.” But for what it’s worth, Pangram scored this story as “100% human written.”) “What I ask of Twitter is to not pretend that Pangram is infallible: errors can happen,” Spero said.",
+          "score": 0.84556025,
+          "origin": "tavily"
+        },
+        {
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "url": "https://tech.yahoo.com/ai/meta-ai/articles/pangram-ceo-says-not-pretend-163236930.html",
+          "domain": "tech.yahoo.com",
+          "published_date": "Sun, 06 Dec 2026 16:32:36 GMT",
+          "text": "And when it comes to \"mixed text,\" which might combine AI- and human-written sentences in various ways (for example, text that was initially drafted by AI and then edited by a human), Spero said Pangram has \"a lot of room to improve.\" (I worried that my TechCrunch stories — which are researched and written without any AI, but often quote tech company posts that may have been written by AI — would count as \"mixed text.\" But for what it's worth, Pangram scored this story as \"100% human written.\") \"What I ask of Twitter is to not pretend that Pangram is infallible: errors can happen,\" Spero said.",
+          "snippet": "And when it comes to \"mixed text,\" which might combine AI- and human-written sentences in various ways (for example, text that was initially drafted by AI and then edited by a human), Spero said Pangram has \"a lot of room to improve.\" (I worried that my TechCrunch stories — which are researched and written without any AI, but often quote tech company posts that may have been written by AI — would count as \"mixed text.\" But for what it's worth, Pangram scored this story as \"100% human written.\") \"What I ask of Twitter is to not pretend that Pangram is infallible: errors can happen,\" Spero said.",
+          "score": 0.778075104081399,
+          "origin": "tavily"
+        },
+        {
+          "title": "Pangram CEO Max Spero admits AI detection tool has room to improve | mahapps",
+          "url": "https://mahapps.com/ai/pangram-ceo-max-spero-admits-ai-detection-tool-has-room-to-improve",
+          "domain": "mahapps.com",
+          "published_date": "Sun, 06 Dec 2026 17:14:25 GMT",
+          "text": "Pangram CEO Max Spero stated on X that the company should not pretend its AI detection tool is infallible. While the startup claims it is highly confident that if someone writes without AI, it will score the text 100% human, Spero admitted the company has a lot of room to improve regarding mixed text that combines AI drafts with human editing. Spero’s comments responded to programmer Eric S. Raymond, who called the tool useless garbage and a scam after Pangram suggested that parts of his LessWrong blog post were AI-generated. Raymond noted that he did not use the resulting bullet points from h",
+          "snippet": "Pangram CEO Max Spero stated on X that the company should not pretend its AI detection tool is infallible. While the startup claims it is highly confident that if someone writes without AI, it will score the text 100% human, Spero admitted the company has a lot of room to improve regarding mixed text that combines AI drafts with human editing. Spero’s comments responded to programmer Eric S. Raymond, who called the tool useless garbage and a scam after Pangram suggested that parts of his LessWrong blog post were AI-generated. Raymond noted that he did not use the resulting bullet points from h",
+          "score": 0.7438028548601131,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis | TechCrunch",
+      "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis",
+      "description": "[techcrunch.com] It’s the payoff from an existential decision made more than two years ago to hit the brakes on a planned commercial deployment and instead overhaul its technology with an AI-first approach to its self-driving system. It’s also an important driver of Uber’s autonomous vehicle ambitions. And if that weren’t enough, it is the first time two competing robotaxi companies — Motional and Zoox — have been on the Uber app in the same city. I interviewed Motional president and CEO Laura Major and wanted to include a couple of my questions and her answers that didn’t make it into this initial article (ed [newsfilter.io] TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis Summary Motional launched a fully driverless robotaxi service in Las Vegas through Uber, marking the first time two competing robotaxi companies operate on the same app in the same city. The launch follows an existential decision by Motional to delay commercial deployment two years ago to overhaul its technology with an AI-first approach. Motional positions itself against competitors by using a trusted, award-winning car platform and offering curbside pickup and drop-off without curated points. Motional stat [superpowerdaily.com] Sources 1. motional.comMotional Robotaxis Now Fully Driverless on Uber in Las Vegas | Motional 2. techcrunch.comTechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis | TechCrunch [...] Hyundai’s role beyond the launch Hyundai Motor Group is Motional’s majority shareholder. Major said working with the automaker on a next-generation platform gives Motional options for scaling more affordably. Asked about the pace of putting robotaxis on the road over the next year, she identified expansion—not a shortage of",
+      "publish_time": "Sun, 06 Dec 2026 17:05:00 GMT",
+      "content": "[techcrunch.com] It’s the payoff from an existential decision made more than two years ago to hit the brakes on a planned commercial deployment and instead overhaul its technology with an AI-first approach to its self-driving system. It’s also an important driver of Uber’s autonomous vehicle ambitions. And if that weren’t enough, it is the first time two competing robotaxi companies — Motional and Zoox — have been on the Uber app in the same city. I interviewed Motional president and CEO Laura Major and wanted to include a couple of my questions and her answers that didn’t make it into this initial article (ed [newsfilter.io] TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis Summary Motional launched a fully driverless robotaxi service in Las Vegas through Uber, marking the first time two competing robotaxi companies operate on the same app in the same city. The launch follows an existential decision by Motional to delay commercial deployment two years ago to overhaul its technology with an AI-first approach. Motional positions itself against competitors by using a trusted, award-winning car platform and offering curbside pickup and drop-off without curated points. Motional stat [superpowerdaily.com] Sources 1. motional.comMotional Robotaxis Now Fully Driverless on Uber in Las Vegas | Motional 2. techcrunch.comTechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis | TechCrunch [...] Hyundai’s role beyond the launch Hyundai Motor Group is Motional’s majority shareholder. Major said working with the automaker on a next-generation platform gives Motional options for scaling more affordably. Asked about the pace of putting robotaxis on the road over the next year, she identified expansion—not a shortage of",
+      "priority": 1,
+      "source": "techcrunch.com",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+        "evidence_count": "3",
+        "evidence_domains": "newsfilter.io,superpowerdaily.com,techcrunch.com",
+        "evidence_urls": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis|https://newsfilter.io/articles/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-de15dcff9d0f56a388cbd3b1a0660b85|https://superpowerdaily.com/posts/motional-ceo-explains-the-ai-overhaul-behind-its-driverless-uber-service-in-las-vegas"
+      },
+      "evidence": [
+        {
+          "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis | TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis",
+          "domain": "techcrunch.com",
+          "published_date": "Sun, 06 Dec 2026 17:05:00 GMT",
+          "text": "It’s the payoff from an existential decision made more than two years ago to hit the brakes on a planned commercial deployment and instead overhaul its technology with an AI-first approach to its self-driving system. It’s also an important driver of Uber’s autonomous vehicle ambitions. And if that weren’t enough, it is the first time two competing robotaxi companies — Motional and Zoox — have been on the Uber app in the same city. I interviewed Motional president and CEO Laura Major and wanted to include a couple of my questions and her answers that didn’t make it into this initial article (ed",
+          "snippet": "It’s the payoff from an existential decision made more than two years ago to hit the brakes on a planned commercial deployment and instead overhaul its technology with an AI-first approach to its self-driving system. It’s also an important driver of Uber’s autonomous vehicle ambitions. And if that weren’t enough, it is the first time two competing robotaxi companies — Motional and Zoox — have been on the Uber app in the same city. I interviewed Motional president and CEO Laura Major and wanted to include a couple of my questions and her answers that didn’t make it into this initial article (ed",
+          "score": 0.8113773,
+          "origin": "tavily"
+        },
+        {
+          "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+          "url": "https://newsfilter.io/articles/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-de15dcff9d0f56a388cbd3b1a0660b85",
+          "domain": "newsfilter.io",
+          "published_date": "Sun, 06 Dec 2026 17:05:00 GMT",
+          "text": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis Summary Motional launched a fully driverless robotaxi service in Las Vegas through Uber, marking the first time two competing robotaxi companies operate on the same app in the same city. The launch follows an existential decision by Motional to delay commercial deployment two years ago to overhaul its technology with an AI-first approach. Motional positions itself against competitors by using a trusted, award-winning car platform and offering curbside pickup and drop-off without curated points. Motional stat",
+          "snippet": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis Summary Motional launched a fully driverless robotaxi service in Las Vegas through Uber, marking the first time two competing robotaxi companies operate on the same app in the same city. The launch follows an existential decision by Motional to delay commercial deployment two years ago to overhaul its technology with an AI-first approach. Motional positions itself against competitors by using a trusted, award-winning car platform and offering curbside pickup and drop-off without curated points. Motional stat",
+          "score": 0.7639389088872778,
+          "origin": "tavily"
+        },
+        {
+          "title": "Motional CEO explains the AI overhaul behind its driverless Uber service in Las Vegas | Superpower Daily",
+          "url": "https://superpowerdaily.com/posts/motional-ceo-explains-the-ai-overhaul-behind-its-driverless-uber-service-in-las-vegas",
+          "domain": "superpowerdaily.com",
+          "published_date": "Sun, 06 Dec 2026 17:29:02 GMT",
+          "text": "Sources 1. motional.comMotional Robotaxis Now Fully Driverless on Uber in Las Vegas | Motional 2. techcrunch.comTechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis | TechCrunch [...] Hyundai’s role beyond the launch Hyundai Motor Group is Motional’s majority shareholder. Major said working with the automaker on a next-generation platform gives Motional options for scaling more affordably. Asked about the pace of putting robotaxis on the road over the next year, she identified expansion—not a shortage of cars—as the task ahead. The deployment builds on a super",
+          "snippet": "Sources 1. motional.comMotional Robotaxis Now Fully Driverless on Uber in Las Vegas | Motional 2. techcrunch.comTechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis | TechCrunch [...] Hyundai’s role beyond the launch Hyundai Motor Group is Motional’s majority shareholder. Major said working with the automaker on a next-generation platform gives Motional options for scaling more affordably. Asked about the pace of putting robotaxis on the road over the next year, she identified expansion—not a shortage of cars—as the task ahead. The deployment builds on a super",
+          "score": 0.6412485143355959,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […] [tech.yahoo.com] Odyssey employs about 80 people across frontier research, foundation model research, and applied research. The company currently runs what Cameron calls few-shot models, which need a handful of examples of a robot's embodiment and camera angles before adapting. He expects models to become one-shot or zero-shot, placing a world model in any body and letting it figure out how to operate. Cameron pointed to a recent demonstration where two robot arms turned on a lamp. Without explicit instruction, the system recognized the lamp needed to be plugged in, and when one gripper could not align the plu [www.threads.com] Home New thread Search Messages Activity Profile Insights Log in More Thread 1.7K views verge 4h How to train your robot, with Odyssey CEO Oliver Cameron theverge.com How to train your robot, with Odyssey CEO Oliver Cameron 9 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead [app.dealroom.co] Emergent dexterity. In one test, a 14bn-parameter world model worked out without instruction that a lamp had to be plugged in, and passed the plug between two robot arms to reorient it. Cameron estimates the task cost around 20 cents, which he expects to fall as big models train smaller, cheaper ones. Robot brains in the cloud. Today's models are few-shot, adapting to a new embodiment from a handful of examples, and Cameron expects one-shot and zero-shot transfer soon. He sees large world models running in data centres and streaming to robots, with tight latency needed in factories but slower,",
+      "publish_time": "2026-12-05T10:00:00-05:00",
+      "content": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […] [tech.yahoo.com] Odyssey employs about 80 people across frontier research, foundation model research, and applied research. The company currently runs what Cameron calls few-shot models, which need a handful of examples of a robot's embodiment and camera angles before adapting. He expects models to become one-shot or zero-shot, placing a world model in any body and letting it figure out how to operate. Cameron pointed to a recent demonstration where two robot arms turned on a lamp. Without explicit instruction, the system recognized the lamp needed to be plugged in, and when one gripper could not align the plu [www.threads.com] Home New thread Search Messages Activity Profile Insights Log in More Thread 1.7K views verge 4h How to train your robot, with Odyssey CEO Oliver Cameron theverge.com How to train your robot, with Odyssey CEO Oliver Cameron 9 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead [app.dealroom.co] Emergent dexterity. In one test, a 14bn-parameter world model worked out without instruction that a lamp had to be plugged in, and passed the plug between two robot arms to reorient it. Cameron estimates the task cost around 20 cents, which he expects to fall as big models train smaller, cheaper ones. Robot brains in the cloud. Today's models are few-shot, adapting to a new embodiment from a handful of examples, and Cameron expects one-shot and zero-shot transfer soon. He sees large world models running in data centres and streaming to robots, with tight latency needed in factories but slower,",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "selection_description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation|https://app.dealroom.co/news/note/odyssey-s-oliver-cameron-world-models-will-beam-robot-brains-down-from-the-cloud|https://tech.yahoo.com/ai/meta-ai/articles/odysseys-oliver-cameron-world-models-182900033.html"
+      },
+      "evidence": [
+        {
+          "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+          "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-05T10:00:00-05:00",
+          "text": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+          "snippet": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Odyssey's Oliver Cameron: world models will beam robot brains down from the cloud | Dealroom.co",
+          "url": "https://app.dealroom.co/news/note/odyssey-s-oliver-cameron-world-models-will-beam-robot-brains-down-from-the-cloud",
+          "domain": "app.dealroom.co",
+          "published_date": "Sun, 06 Dec 2026 07:00:00 GMT",
+          "text": "Emergent dexterity. In one test, a 14bn-parameter world model worked out without instruction that a lamp had to be plugged in, and passed the plug between two robot arms to reorient it. Cameron estimates the task cost around 20 cents, which he expects to fall as big models train smaller, cheaper ones. Robot brains in the cloud. Today's models are few-shot, adapting to a new embodiment from a handful of examples, and Cameron expects one-shot and zero-shot transfer soon. He sees large world models running in data centres and streaming to robots, with tight latency needed in factories but slower,",
+          "snippet": "Emergent dexterity. In one test, a 14bn-parameter world model worked out without instruction that a lamp had to be plugged in, and passed the plug between two robot arms to reorient it. Cameron estimates the task cost around 20 cents, which he expects to fall as big models train smaller, cheaper ones. Robot brains in the cloud. Today's models are few-shot, adapting to a new embodiment from a handful of examples, and Cameron expects one-shot and zero-shot transfer soon. He sees large world models running in data centres and streaming to robots, with tight latency needed in factories but slower,",
+          "score": 0.7129322,
+          "origin": "tavily"
+        },
+        {
+          "title": "Odyssey's Oliver Cameron on world models and robotics",
+          "url": "https://tech.yahoo.com/ai/meta-ai/articles/odysseys-oliver-cameron-world-models-182900033.html",
+          "domain": "tech.yahoo.com",
+          "published_date": "Sat, 05 Dec 2026 18:29:00 GMT",
+          "text": "Odyssey employs about 80 people across frontier research, foundation model research, and applied research. The company currently runs what Cameron calls few-shot models, which need a handful of examples of a robot's embodiment and camera angles before adapting. He expects models to become one-shot or zero-shot, placing a world model in any body and letting it figure out how to operate. Cameron pointed to a recent demonstration where two robot arms turned on a lamp. Without explicit instruction, the system recognized the lamp needed to be plugged in, and when one gripper could not align the plu",
+          "snippet": "Odyssey employs about 80 people across frontier research, foundation model research, and applied research. The company currently runs what Cameron calls few-shot models, which need a handful of examples of a robot's embodiment and camera angles before adapting. He expects models to become one-shot or zero-shot, placing a world model in any body and letting it figure out how to operate. Cameron pointed to a recent demonstration where two robot arms turned on a lamp. Without explicit instruction, the system recognized the lamp needed to be plugged in, and when one gripper could not align the plu",
+          "score": 0.6096404,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+      "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+      "description": "[www.cnbc.com] Evelyn Hockstein | Reuters Attorney General Todd Blanche said Sunday that Nvidia and its co-founder and CEO Jensen Huang haven’t broken any U.S. laws, but an investigation into the chip company’s export practices is continuing. Federal law enforcement has been looking into the possible diversion of restricted servers containing Nvidia chips to China, Blanche said on CBS News’ “Face the Nation.” “Nvidia up to this point today is a good corporate citizen,” Blanche told “Face the Nation.” “If we learn that anybody at Nvidia has committed a crime, whether it’s their CEO or someone lower, they will [techcrunch.com] U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes. “I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen,” Blanche said on Meet the Press. His comments come after Nvidia CEO Jensen Huang appeared before the House and the Senate this week, with committee chairmen in the House criticizing him for “willful blindness to his role in our national security,” while Senator Elizabeth Warre [www.nbcnews.com] The attorney general said that the Justice Department would “continue to make sure Nvidia is doing the right thing with respect to their compliance program” and not violating laws, but maintained that he did not have evidence of any criminal wrongdoing. “I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a a good corporate citizen,” Blanche said. Jensen Huang Testifies Before Senate Banking Committee On US Export Controls [...] Attorney General",
+      "publish_time": "Sun, 06 Dec 2026 20:12:30 GMT",
+      "content": "[www.cnbc.com] Evelyn Hockstein | Reuters Attorney General Todd Blanche said Sunday that Nvidia and its co-founder and CEO Jensen Huang haven’t broken any U.S. laws, but an investigation into the chip company’s export practices is continuing. Federal law enforcement has been looking into the possible diversion of restricted servers containing Nvidia chips to China, Blanche said on CBS News’ “Face the Nation.” “Nvidia up to this point today is a good corporate citizen,” Blanche told “Face the Nation.” “If we learn that anybody at Nvidia has committed a crime, whether it’s their CEO or someone lower, they will [techcrunch.com] U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes. “I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen,” Blanche said on Meet the Press. His comments come after Nvidia CEO Jensen Huang appeared before the House and the Senate this week, with committee chairmen in the House criticizing him for “willful blindness to his role in our national security,” while Senator Elizabeth Warre [www.nbcnews.com] The attorney general said that the Justice Department would “continue to make sure Nvidia is doing the right thing with respect to their compliance program” and not violating laws, but maintained that he did not have evidence of any criminal wrongdoing. “I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a a good corporate citizen,” Blanche said. Jensen Huang Testifies Before Senate Banking Committee On US Export Controls [...] Attorney General",
+      "priority": 1,
+      "source": "www.cnbc.com",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "evidence_count": "3",
+        "evidence_domains": "techcrunch.com,www.cnbc.com,www.nbcnews.com",
+        "evidence_urls": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html|https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes|https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080"
+      },
+      "evidence": [
+        {
+          "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+          "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+          "domain": "www.cnbc.com",
+          "published_date": "Sun, 06 Dec 2026 20:12:30 GMT",
+          "text": "Evelyn Hockstein | Reuters Attorney General Todd Blanche said Sunday that Nvidia and its co-founder and CEO Jensen Huang haven’t broken any U.S. laws, but an investigation into the chip company’s export practices is continuing. Federal law enforcement has been looking into the possible diversion of restricted servers containing Nvidia chips to China, Blanche said on CBS News’ “Face the Nation.” “Nvidia up to this point today is a good corporate citizen,” Blanche told “Face the Nation.” “If we learn that anybody at Nvidia has committed a crime, whether it’s their CEO or someone lower, they will",
+          "snippet": "Evelyn Hockstein | Reuters Attorney General Todd Blanche said Sunday that Nvidia and its co-founder and CEO Jensen Huang haven’t broken any U.S. laws, but an investigation into the chip company’s export practices is continuing. Federal law enforcement has been looking into the possible diversion of restricted servers containing Nvidia chips to China, Blanche said on CBS News’ “Face the Nation.” “Nvidia up to this point today is a good corporate citizen,” Blanche told “Face the Nation.” “If we learn that anybody at Nvidia has committed a crime, whether it’s their CEO or someone lower, they will",
+          "score": 0.85669243,
+          "origin": "tavily"
+        },
+        {
+          "title": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes | TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+          "domain": "techcrunch.com",
+          "published_date": "Sun, 06 Dec 2026 20:29:22 GMT",
+          "text": "U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes. “I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen,” Blanche said on Meet the Press. His comments come after Nvidia CEO Jensen Huang appeared before the House and the Senate this week, with committee chairmen in the House criticizing him for “willful blindness to his role in our national security,” while Senator Elizabeth Warre",
+          "snippet": "U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes. “I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen,” Blanche said on Meet the Press. His comments come after Nvidia CEO Jensen Huang appeared before the House and the Senate this week, with committee chairmen in the House criticizing him for “willful blindness to his role in our national security,” while Senator Elizabeth Warre",
+          "score": 0.8373516763466642,
+          "origin": "tavily"
+        },
+        {
+          "title": "Attorney general says he hasn’t seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearings",
+          "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+          "domain": "www.nbcnews.com",
+          "published_date": "Sun, 06 Dec 2026 15:10:46 GMT",
+          "text": "The attorney general said that the Justice Department would “continue to make sure Nvidia is doing the right thing with respect to their compliance program” and not violating laws, but maintained that he did not have evidence of any criminal wrongdoing. “I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a a good corporate citizen,” Blanche said. Jensen Huang Testifies Before Senate Banking Committee On US Export Controls [...] Attorney General Todd Blanche said on NBC’s “Meet the Press” that he",
+          "snippet": "The attorney general said that the Justice Department would “continue to make sure Nvidia is doing the right thing with respect to their compliance program” and not violating laws, but maintained that he did not have evidence of any criminal wrongdoing. “I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a a good corporate citizen,” Blanche said. Jensen Huang Testifies Before Senate Banking Committee On US Export Controls [...] Attorney General Todd Blanche said on NBC’s “Meet the Press” that he",
+          "score": 0.6873814289381512,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats | TechCrunch",
+      "link": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats",
+      "description": "[techcrunch.com] Wrapped has become a hugely popular annual tradition. And with that popularity come plenty of imitators. This year’s lineup includes familiar names such as Amazon, Apple, and YouTube, alongside a few unexpected additions. Even Waymo has joined the trend for the first time. Plus, we’ve got some recommendations on third-party wrap-ups when the apps don’t offer one themselves. Amazon Music [...] Image Credits:Amazon Amazon Music’s take on Spotify Wrapped was previously known as “My Year in Review,” but the experience has since been rebranded as “Delivered.” The annual recap gives customers a pers [newsfilter.io] YouTube Music's Recap feature identifies top artists, songs, moods, genres, and listening milestones like streaks and total minutes. YouTube's Recap provides a personalized overview of viewing interests, subjects, activity patterns, and includes interactive trivia. Additional year-end recaps may emerge from platforms such as Mastodon, Reddit, SoundCloud, Tidal, and Twitch. Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out. Keywords Media & Entertainment, Apps, Spotify, Tinder, apple music, Waymo [...] Done obsess [www.threads.com] Done obsessing over Spotify Wrapped? Meet the copycats... How it feels to say, “OK Google, kitchen lights off” Online friendships are often fleeting like that.",
+      "publish_time": "Sun, 06 Dec 2026 16:00:00 GMT",
+      "content": "[techcrunch.com] Wrapped has become a hugely popular annual tradition. And with that popularity come plenty of imitators. This year’s lineup includes familiar names such as Amazon, Apple, and YouTube, alongside a few unexpected additions. Even Waymo has joined the trend for the first time. Plus, we’ve got some recommendations on third-party wrap-ups when the apps don’t offer one themselves. Amazon Music [...] Image Credits:Amazon Amazon Music’s take on Spotify Wrapped was previously known as “My Year in Review,” but the experience has since been rebranded as “Delivered.” The annual recap gives customers a pers [newsfilter.io] YouTube Music's Recap feature identifies top artists, songs, moods, genres, and listening milestones like streaks and total minutes. YouTube's Recap provides a personalized overview of viewing interests, subjects, activity patterns, and includes interactive trivia. Additional year-end recaps may emerge from platforms such as Mastodon, Reddit, SoundCloud, Tidal, and Twitch. Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out. Keywords Media & Entertainment, Apps, Spotify, Tinder, apple music, Waymo [...] Done obsess [www.threads.com] Done obsessing over Spotify Wrapped? Meet the copycats... How it feels to say, “OK Google, kitchen lights off” Online friendships are often fleeting like that.",
+      "priority": 1,
+      "source": "techcrunch.com",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+        "evidence_count": "3",
+        "evidence_domains": "newsfilter.io,techcrunch.com,www.threads.com",
+        "evidence_urls": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats|https://newsfilter.io/articles/done-obsessing-over-spotify-wrapped-meet-the-copycats-c6435fee865f5f0b901275f7c62d604c|https://www.threads.com/@techcrunch/post/DgnPDqFGqpl/done-obsessing-over-spotify-wrapped-meet-the-copycats-utm-medium-threads"
+      },
+      "evidence": [
+        {
+          "title": "Done obsessing over Spotify Wrapped? Meet the copycats | TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats",
+          "domain": "techcrunch.com",
+          "published_date": "Sun, 06 Dec 2026 16:00:00 GMT",
+          "text": "Wrapped has become a hugely popular annual tradition. And with that popularity come plenty of imitators. This year’s lineup includes familiar names such as Amazon, Apple, and YouTube, alongside a few unexpected additions. Even Waymo has joined the trend for the first time. Plus, we’ve got some recommendations on third-party wrap-ups when the apps don’t offer one themselves. Amazon Music [...] Image Credits:Amazon Amazon Music’s take on Spotify Wrapped was previously known as “My Year in Review,” but the experience has since been rebranded as “Delivered.” The annual recap gives customers a pers",
+          "snippet": "Wrapped has become a hugely popular annual tradition. And with that popularity come plenty of imitators. This year’s lineup includes familiar names such as Amazon, Apple, and YouTube, alongside a few unexpected additions. Even Waymo has joined the trend for the first time. Plus, we’ve got some recommendations on third-party wrap-ups when the apps don’t offer one themselves. Amazon Music [...] Image Credits:Amazon Amazon Music’s take on Spotify Wrapped was previously known as “My Year in Review,” but the experience has since been rebranded as “Delivered.” The annual recap gives customers a pers",
+          "score": 0.78464925,
+          "origin": "tavily"
+        },
+        {
+          "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+          "url": "https://newsfilter.io/articles/done-obsessing-over-spotify-wrapped-meet-the-copycats-c6435fee865f5f0b901275f7c62d604c",
+          "domain": "newsfilter.io",
+          "published_date": "Sun, 06 Dec 2026 16:00:00 GMT",
+          "text": "YouTube Music's Recap feature identifies top artists, songs, moods, genres, and listening milestones like streaks and total minutes. YouTube's Recap provides a personalized overview of viewing interests, subjects, activity patterns, and includes interactive trivia. Additional year-end recaps may emerge from platforms such as Mastodon, Reddit, SoundCloud, Tidal, and Twitch. Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out. Keywords Media & Entertainment, Apps, Spotify, Tinder, apple music, Waymo [...] Done obsess",
+          "snippet": "YouTube Music's Recap feature identifies top artists, songs, moods, genres, and listening milestones like streaks and total minutes. YouTube's Recap provides a personalized overview of viewing interests, subjects, activity patterns, and includes interactive trivia. Additional year-end recaps may emerge from platforms such as Mastodon, Reddit, SoundCloud, Tidal, and Twitch. Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out. Keywords Media & Entertainment, Apps, Spotify, Tinder, apple music, Waymo [...] Done obsess",
+          "score": 0.7578923426547625,
+          "origin": "tavily"
+        },
+        {
+          "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+          "url": "https://www.threads.com/@techcrunch/post/DgnPDqFGqpl/done-obsessing-over-spotify-wrapped-meet-the-copycats-utm-medium-threads",
+          "domain": "www.threads.com",
+          "published_date": "Sun, 06 Dec 2026 16:00:00 GMT",
+          "text": "Done obsessing over Spotify Wrapped? Meet the copycats... How it feels to say, “OK Google, kitchen lights off” Online friendships are often fleeting like that.",
+          "snippet": "Done obsessing over Spotify Wrapped? Meet the copycats... How it feels to say, “OK Google, kitchen lights off” Online friendships are often fleeting like that.",
+          "score": 0.40356722844064347,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+      "description": "[techcrunch.com] The show’s version of the Huang hearing is a little less biting — in fact, it’s kind of a mess, maybe because the real hearing was already so over-the-top. But if nothing else, it’s an excuse for SNL to welcome some popular former cast members back into the fold. First, we have Bowen Yang returning as Huang, who in his opening statement declares, “Throughout my entire testimony today I will be making two points very clear: One, I am the only person who can run my company. And two, I have no idea how that company works.” Yang soon cedes the spotlight to Senator Elizabeth Warren — who’s dramatic [www.cnn.com] SNLHuangClean2.jpg Bowen Yang and Kate McKinnon made a return to “Saturday Night Live,” lampooning Nvidia CEO Jensen Huang’s contentious Senate hearing. CNN SNLHuangClean2.jpg Bowen Yang and Kate McKinnon made a return to “Saturday Night Live,” lampooning Nvidia CEO Jensen Huang’s contentious Senate hearing. CNN Screenshot 2026-12-04 at 8.48.40 PM.png The fourth annual CNN Heroes Legacy Award honored award-winning singer-songwriter, actress, and philanthropist Dolly Parton with a special tribute and an exclusive appearance by Parton’s goddaughter, performer and Grammy Award-winning singer Mile [deadline.com] It was a pretty safe bet that Saturday Night Live would open with a satire on this week’s Senate hearing with Nvidia CEO Jensen Huang, a three-hour event that was plenty entertaining in real life. Bowen Yang returned again as Huang, and Kate McKinnon was back as Sen. Elizabeth Warren (D-MA), the top Democrat on the committee. Much of the skit riffed on Huang’s claim that he had no idea the woman he had an affair with, Alice Huang, may have been a Chinese spy. The real Huang was grilled throughout the hearing for his willful blindness, to the poin",
+      "publish_time": "Sun, 06 Dec 2026 21:03:40 GMT",
+      "content": "[techcrunch.com] The show’s version of the Huang hearing is a little less biting — in fact, it’s kind of a mess, maybe because the real hearing was already so over-the-top. But if nothing else, it’s an excuse for SNL to welcome some popular former cast members back into the fold. First, we have Bowen Yang returning as Huang, who in his opening statement declares, “Throughout my entire testimony today I will be making two points very clear: One, I am the only person who can run my company. And two, I have no idea how that company works.” Yang soon cedes the spotlight to Senator Elizabeth Warren — who’s dramatic [www.cnn.com] SNLHuangClean2.jpg Bowen Yang and Kate McKinnon made a return to “Saturday Night Live,” lampooning Nvidia CEO Jensen Huang’s contentious Senate hearing. CNN SNLHuangClean2.jpg Bowen Yang and Kate McKinnon made a return to “Saturday Night Live,” lampooning Nvidia CEO Jensen Huang’s contentious Senate hearing. CNN Screenshot 2026-12-04 at 8.48.40 PM.png The fourth annual CNN Heroes Legacy Award honored award-winning singer-songwriter, actress, and philanthropist Dolly Parton with a special tribute and an exclusive appearance by Parton’s goddaughter, performer and Grammy Award-winning singer Mile [deadline.com] It was a pretty safe bet that Saturday Night Live would open with a satire on this week’s Senate hearing with Nvidia CEO Jensen Huang, a three-hour event that was plenty entertaining in real life. Bowen Yang returned again as Huang, and Kate McKinnon was back as Sen. Elizabeth Warren (D-MA), the top Democrat on the committee. Much of the skit riffed on Huang’s claim that he had no idea the woman he had an affair with, Alice Huang, may have been a Chinese spy. The real Huang was grilled throughout the hearing for his willful blindness, to the poin",
+      "priority": 1,
+      "source": "techcrunch.com",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "input_kind": "story",
+        "retrieval": "homepage_title_only",
+        "publish_time_semantics": "source_published_at",
+        "selection_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "selection_description": "",
+        "selection_content": "",
+        "resolution_stage": "tavily_lead_resolution",
+        "lead_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "lead_source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+        "evidence_count": "3",
+        "evidence_domains": "deadline.com,finance.yahoo.com,techcrunch.com,www.cnn.com",
+        "evidence_urls": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing|https://www.cnn.com/2026/12/06/entertainment/video/snl-alum-return-to-spoof-jensen-huangs-senate-hearing-vrtc|https://deadline.com/2026/12/saturday-night-live-open-jensen-huang-senate-hearing-1237241804"
+      },
+      "evidence": [
+        {
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+          "domain": "techcrunch.com",
+          "published_date": "Sun, 06 Dec 2026 21:03:40 GMT",
+          "text": "The show’s version of the Huang hearing is a little less biting — in fact, it’s kind of a mess, maybe because the real hearing was already so over-the-top. But if nothing else, it’s an excuse for SNL to welcome some popular former cast members back into the fold. First, we have Bowen Yang returning as Huang, who in his opening statement declares, “Throughout my entire testimony today I will be making two points very clear: One, I am the only person who can run my company. And two, I have no idea how that company works.” Yang soon cedes the spotlight to Senator Elizabeth Warren — who’s dramatic",
+          "snippet": "The show’s version of the Huang hearing is a little less biting — in fact, it’s kind of a mess, maybe because the real hearing was already so over-the-top. But if nothing else, it’s an excuse for SNL to welcome some popular former cast members back into the fold. First, we have Bowen Yang returning as Huang, who in his opening statement declares, “Throughout my entire testimony today I will be making two points very clear: One, I am the only person who can run my company. And two, I have no idea how that company works.” Yang soon cedes the spotlight to Senator Elizabeth Warren — who’s dramatic",
+          "score": 0.8025555,
+          "origin": "tavily"
+        },
+        {
+          "title": "‘SNL’ alum return to spoof Jensen Huang’s Senate hearing | CNN",
+          "url": "https://www.cnn.com/2026/12/06/entertainment/video/snl-alum-return-to-spoof-jensen-huangs-senate-hearing-vrtc",
+          "domain": "www.cnn.com",
+          "published_date": "Sun, 06 Dec 2026 07:00:00 GMT",
+          "text": "SNLHuangClean2.jpg Bowen Yang and Kate McKinnon made a return to “Saturday Night Live,” lampooning Nvidia CEO Jensen Huang’s contentious Senate hearing. CNN SNLHuangClean2.jpg Bowen Yang and Kate McKinnon made a return to “Saturday Night Live,” lampooning Nvidia CEO Jensen Huang’s contentious Senate hearing. CNN Screenshot 2026-12-04 at 8.48.40 PM.png The fourth annual CNN Heroes Legacy Award honored award-winning singer-songwriter, actress, and philanthropist Dolly Parton with a special tribute and an exclusive appearance by Parton’s goddaughter, performer and Grammy Award-winning singer Mile",
+          "snippet": "SNLHuangClean2.jpg Bowen Yang and Kate McKinnon made a return to “Saturday Night Live,” lampooning Nvidia CEO Jensen Huang’s contentious Senate hearing. CNN SNLHuangClean2.jpg Bowen Yang and Kate McKinnon made a return to “Saturday Night Live,” lampooning Nvidia CEO Jensen Huang’s contentious Senate hearing. CNN Screenshot 2026-12-04 at 8.48.40 PM.png The fourth annual CNN Heroes Legacy Award honored award-winning singer-songwriter, actress, and philanthropist Dolly Parton with a special tribute and an exclusive appearance by Parton’s goddaughter, performer and Grammy Award-winning singer Mile",
+          "score": 0.6311511537178051,
+          "origin": "tavily"
+        },
+        {
+          "title": "'Saturday Night Live' Skewers The Senate's Jensen Huang Hearing",
+          "url": "https://deadline.com/2026/12/saturday-night-live-open-jensen-huang-senate-hearing-1237241804",
+          "domain": "deadline.com",
+          "published_date": "Sun, 06 Dec 2026 04:56:36 GMT",
+          "text": "It was a pretty safe bet that Saturday Night Live would open with a satire on this week’s Senate hearing with Nvidia CEO Jensen Huang, a three-hour event that was plenty entertaining in real life. Bowen Yang returned again as Huang, and Kate McKinnon was back as Sen. Elizabeth Warren (D-MA), the top Democrat on the committee. Much of the skit riffed on Huang’s claim that he had no idea the woman he had an affair with, Alice Huang, may have been a Chinese spy. The real Huang was grilled throughout the hearing for his willful blindness, to the point that some lawmakers sounded incredulous at the",
+          "snippet": "It was a pretty safe bet that Saturday Night Live would open with a satire on this week’s Senate hearing with Nvidia CEO Jensen Huang, a three-hour event that was plenty entertaining in real life. Bowen Yang returned again as Huang, and Kate McKinnon was back as Sen. Elizabeth Warren (D-MA), the top Democrat on the committee. Much of the skit riffed on Huang’s claim that he had no idea the woman he had an affair with, Alice Huang, may have been a Chinese spy. The real Huang was grilled throughout the hearing for his willful blindness, to the point that some lawmakers sounded incredulous at the",
+          "score": 0.5317438932258745,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […] [www.artnews.com] View of the interior of Pioneer Works. Ski simulators, air hockey, and s’mores were among the diversions on offer Thursday night at Palantir’s holiday party, held at Pioneer Works in Red Hook, Brooklyn, according to video footage posted on Instagram by independent reporter Wali Khan. A representative of the arts and science center confirmed to Hell Gate, the Brooklyn-based outlet that first reported the party that night, that the event had taken place. By Friday morning, the backlash had moved online, and by midday, the artists participating in its current group show announced they had closed [stereogum.com] The blowback from Brooklyn's artist community has been severe. Pioneer Works' COO initially told Hell Gate that a rental \"implies no endorsement\" of a client. By Friday evening, the venue apologized, admitting it \"should not have accepted this booking\" and pledging to publish a formal policy for corporate rentals by Jan. 15. It's closed this weekend. Artists in residence released a statement saying nobody told them in advance about the rental. Finnegan Shannon and their collaborators shut down their group show There's no me without you two weeks early, and LaJuné McMillian closed their install [www.artforum.com] News of the Palantir party quickly spread online after Wali Khan, a reporter for New York news platform Hell Gate, posted video on his Instagram the night of the party showing revelers enjoying delights that included ski simulators, s’mores, and a photo booth. Commenters were quick to condemn Pioneer Works, which offers private rentals as a way to generate income for its events, 85 percent of which are free. Hell Gate reported that Pioneer Works COO Stephanie Hemshrot had confirmed the booking, noting that “a rental implies no endorsement of a client’s business or views.” [...] According to th",
+      "publish_time": "2026-12-05T17:46:47-05:00",
+      "content": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […] [www.artnews.com] View of the interior of Pioneer Works. Ski simulators, air hockey, and s’mores were among the diversions on offer Thursday night at Palantir’s holiday party, held at Pioneer Works in Red Hook, Brooklyn, according to video footage posted on Instagram by independent reporter Wali Khan. A representative of the arts and science center confirmed to Hell Gate, the Brooklyn-based outlet that first reported the party that night, that the event had taken place. By Friday morning, the backlash had moved online, and by midday, the artists participating in its current group show announced they had closed [stereogum.com] The blowback from Brooklyn's artist community has been severe. Pioneer Works' COO initially told Hell Gate that a rental \"implies no endorsement\" of a client. By Friday evening, the venue apologized, admitting it \"should not have accepted this booking\" and pledging to publish a formal policy for corporate rentals by Jan. 15. It's closed this weekend. Artists in residence released a statement saying nobody told them in advance about the rental. Finnegan Shannon and their collaborators shut down their group show There's no me without you two weeks early, and LaJuné McMillian closed their install [www.artforum.com] News of the Palantir party quickly spread online after Wali Khan, a reporter for New York news platform Hell Gate, posted video on his Instagram the night of the party showing revelers enjoying delights that included ski simulators, s’mores, and a photo booth. Commenters were quick to condemn Pioneer Works, which offers private rentals as a way to generate income for its events, 85 percent of which are free. Hell Gate reported that Pioneer Works COO Stephanie Hemshrot had confirmed the booking, noting that “a rental implies no endorsement of a client’s business or views.” [...] According to th",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "selection_description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party|https://www.artnews.com/art-news/news/pioneer-works-palantir-holiday-party-controversy-1234809225|https://stereogum.com/2526665/artists-cancel-pioneer-works-shows-after-venue-hosts-palantir-holiday-party/news"
+      },
+      "evidence": [
+        {
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-05T17:46:47-05:00",
+          "text": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+          "snippet": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Pioneer Works Faces Backlash After Hosting Palantir Holiday Party",
+          "url": "https://www.artnews.com/art-news/news/pioneer-works-palantir-holiday-party-controversy-1234809225",
+          "domain": "www.artnews.com",
+          "published_date": "Fri, 04 Dec 2026 19:44:34 GMT",
+          "text": "View of the interior of Pioneer Works. Ski simulators, air hockey, and s’mores were among the diversions on offer Thursday night at Palantir’s holiday party, held at Pioneer Works in Red Hook, Brooklyn, according to video footage posted on Instagram by independent reporter Wali Khan. A representative of the arts and science center confirmed to Hell Gate, the Brooklyn-based outlet that first reported the party that night, that the event had taken place. By Friday morning, the backlash had moved online, and by midday, the artists participating in its current group show announced they had closed",
+          "snippet": "View of the interior of Pioneer Works. Ski simulators, air hockey, and s’mores were among the diversions on offer Thursday night at Palantir’s holiday party, held at Pioneer Works in Red Hook, Brooklyn, according to video footage posted on Instagram by independent reporter Wali Khan. A representative of the arts and science center confirmed to Hell Gate, the Brooklyn-based outlet that first reported the party that night, that the event had taken place. By Friday morning, the backlash had moved online, and by midday, the artists participating in its current group show announced they had closed",
+          "score": 0.76629364,
+          "origin": "tavily"
+        },
+        {
+          "title": "Artists Cancel Pioneer Works Shows After Venue Hosts Palantir Holiday Party",
+          "url": "https://stereogum.com/2526665/artists-cancel-pioneer-works-shows-after-venue-hosts-palantir-holiday-party/news",
+          "domain": "stereogum.com",
+          "published_date": "Sat, 05 Dec 2026 15:47:12 GMT",
+          "text": "The blowback from Brooklyn's artist community has been severe. Pioneer Works' COO initially told Hell Gate that a rental \"implies no endorsement\" of a client. By Friday evening, the venue apologized, admitting it \"should not have accepted this booking\" and pledging to publish a formal policy for corporate rentals by Jan. 15. It's closed this weekend. Artists in residence released a statement saying nobody told them in advance about the rental. Finnegan Shannon and their collaborators shut down their group show There's no me without you two weeks early, and LaJuné McMillian closed their install",
+          "snippet": "The blowback from Brooklyn's artist community has been severe. Pioneer Works' COO initially told Hell Gate that a rental \"implies no endorsement\" of a client. By Friday evening, the venue apologized, admitting it \"should not have accepted this booking\" and pledging to publish a formal policy for corporate rentals by Jan. 15. It's closed this weekend. Artists in residence released a statement saying nobody told them in advance about the rental. Finnegan Shannon and their collaborators shut down their group show There's no me without you two weeks early, and LaJuné McMillian closed their install",
+          "score": 0.6284857690015645,
+          "origin": "tavily"
+        }
+      ]
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "description": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […] [gigazine.net] According to reporter Gurman, Apple is reportedly in discussions to develop an App Store for AI agents. One specific proposal is that 'when you download an iPhone app, the corresponding AI agent will also be automatically installed.' If this is realized, Gurman notes that Apple could enter the field of AI agents while maintaining the existing App Store business model. Related Posts: in AI, Software, Smartphone, Posted by logu\\_ii [...] Gurman explains that Apple is cautious about redesigning iOS for revenue reasons. Shifting its focus from apps to AI agents could jeopardize its App Store busin [www.cultofmac.com] So, it is considering an app store for AI agents. One scenario involves allowing developers to bundle AI agents with their iPhone apps. The installation process could work similar to iMessage extensions, automatically installing the AI agent in the background when you download the main app from the App Store. For end users, this will remove the hassle of finding and setting up agents separately. However, for now the idea remains under discussion. There is no clarity whether Apple will move forward with this approach. Apple is protecting the App Store business AI agents threaten the existing ap [www.phonearena.com] Apple discusses an App Store for AI agents as the safest path past Siri on iPhone 18 Pro It builds on Apple's own agent work, which is not expected until late 2027 at the earliest. Burgundy iPhone 18 Pro front beside burgundy iPhone 18 Pro Max back The iPhone 18 Pro is where an Apple agent store would have to live, with the app grid still at the center. | Image by Apple Apple has discussed building an App Store for AI agents, says a new Mark Gurman, Bloomberg's chief Apple correspondent, reported today in his Power On newsletter that Apple held internal discussions about an App Store just for",
+      "publish_time": "2026-12-06T14:11:59-05:00",
+      "content": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […] [gigazine.net] According to reporter Gurman, Apple is reportedly in discussions to develop an App Store for AI agents. One specific proposal is that 'when you download an iPhone app, the corresponding AI agent will also be automatically installed.' If this is realized, Gurman notes that Apple could enter the field of AI agents while maintaining the existing App Store business model. Related Posts: in AI, Software, Smartphone, Posted by logu\\_ii [...] Gurman explains that Apple is cautious about redesigning iOS for revenue reasons. Shifting its focus from apps to AI agents could jeopardize its App Store busin [www.cultofmac.com] So, it is considering an app store for AI agents. One scenario involves allowing developers to bundle AI agents with their iPhone apps. The installation process could work similar to iMessage extensions, automatically installing the AI agent in the background when you download the main app from the App Store. For end users, this will remove the hassle of finding and setting up agents separately. However, for now the idea remains under discussion. There is no clarity whether Apple will move forward with this approach. Apple is protecting the App Store business AI agents threaten the existing ap [www.phonearena.com] Apple discusses an App Store for AI agents as the safest path past Siri on iPhone 18 Pro It builds on Apple's own agent work, which is not expected until late 2027 at the earliest. Burgundy iPhone 18 Pro front beside burgundy iPhone 18 Pro Max back The iPhone 18 Pro is where an Apple agent store would have to live, with the app grid still at the center. | Image by Apple Apple has discussed building an App Store for AI agents, says a new Mark Gurman, Bloomberg's chief Apple correspondent, reported today in his Power On newsletter that Apple held internal discussions about an App Store just for",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "corroborated",
+      "confidence": "corroborated",
+      "provenance": {
+        "selection_title": "Apple could build an App Store for AI agents",
+        "selection_description": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "3",
+        "evidence_urls": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store|https://gigazine.net/gsc_news/en/20261207-apple-build-app-store-ai-agents|https://www.cultofmac.com/news/apple-next-app-store-could-put-ai-agents-iphone"
+      },
+      "evidence": [
+        {
+          "title": "Apple could build an App Store for AI agents",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-06T14:11:59-05:00",
+          "text": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+          "snippet": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+          "score": 1.0,
+          "origin": "fetch"
+        },
+        {
+          "title": "Apple is reportedly considering an App Store for AI agents. - GIGAZINE",
+          "url": "https://gigazine.net/gsc_news/en/20261207-apple-build-app-store-ai-agents",
+          "domain": "gigazine.net",
+          "published_date": "Mon, 07 Dec 2026 05:02:00 GMT",
+          "text": "According to reporter Gurman, Apple is reportedly in discussions to develop an App Store for AI agents. One specific proposal is that 'when you download an iPhone app, the corresponding AI agent will also be automatically installed.' If this is realized, Gurman notes that Apple could enter the field of AI agents while maintaining the existing App Store business model. Related Posts: in AI, Software, Smartphone, Posted by logu\\_ii [...] Gurman explains that Apple is cautious about redesigning iOS for revenue reasons. Shifting its focus from apps to AI agents could jeopardize its App Store busin",
+          "snippet": "According to reporter Gurman, Apple is reportedly in discussions to develop an App Store for AI agents. One specific proposal is that 'when you download an iPhone app, the corresponding AI agent will also be automatically installed.' If this is realized, Gurman notes that Apple could enter the field of AI agents while maintaining the existing App Store business model. Related Posts: in AI, Software, Smartphone, Posted by logu\\_ii [...] Gurman explains that Apple is cautious about redesigning iOS for revenue reasons. Shifting its focus from apps to AI agents could jeopardize its App Store busin",
+          "score": 0.7749242,
+          "origin": "tavily"
+        },
+        {
+          "title": "Apple’s next App Store could put AI agents on your iPhone | Cult of Mac",
+          "url": "https://www.cultofmac.com/news/apple-next-app-store-could-put-ai-agents-iphone",
+          "domain": "www.cultofmac.com",
+          "published_date": "Mon, 07 Dec 2026 04:32:54 GMT",
+          "text": "So, it is considering an app store for AI agents. One scenario involves allowing developers to bundle AI agents with their iPhone apps. The installation process could work similar to iMessage extensions, automatically installing the AI agent in the background when you download the main app from the App Store. For end users, this will remove the hassle of finding and setting up agents separately. However, for now the idea remains under discussion. There is no clarity whether Apple will move forward with this approach. Apple is protecting the App Store business AI agents threaten the existing ap",
+          "snippet": "So, it is considering an app store for AI agents. One scenario involves allowing developers to bundle AI agents with their iPhone apps. The installation process could work similar to iMessage extensions, automatically installing the AI agent in the background when you download the main app from the App Store. For end users, this will remove the hassle of finding and setting up agents separately. However, for now the idea remains under discussion. There is no clarity whether Apple will move forward with this approach. Apple is protecting the App Store business AI agents threaten the existing ap",
+          "score": 0.7463863466887185,
+          "origin": "tavily"
+        }
+      ]
+    }
+  ],
+  "enrichment": {
+    "report_date": "2026-12-07",
+    "reference_dt": "2026-12-07T16:47:48.572199+08:00",
+    "enabled": true,
+    "applied": true,
+    "skip_reason": null,
+    "error": null,
+    "input_count": 12,
+    "input_story_count": 6,
+    "input_lead_count": 6,
+    "lead_resolution_calls": 12,
+    "lead_resolved_count": 6,
+    "lead_unresolved_count": 0,
+    "lead_resolution_runs": [
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 4,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "query": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "search_depth": "advanced",
+        "latency_ms": 5525.4,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 5,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "query": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "search_depth": "advanced",
+        "latency_ms": 4724.2,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 6,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+        "query": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+        "search_depth": "advanced",
+        "latency_ms": 5302.17,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 8,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "query": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "search_depth": "advanced",
+        "latency_ms": 6381.5,
+        "result_count": 4,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 9,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "query": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "search_depth": "advanced",
+        "latency_ms": 4726.52,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 10,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "query": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "search_depth": "advanced",
+        "latency_ms": 6505.7,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 4,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "query": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 5593.53,
+        "result_count": 4,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 2,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 5,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "query": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’ | TechCrunch official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 4769.18,
+        "result_count": 5,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 6,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+        "query": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis | TechCrunch official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 5783.89,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 3,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 8,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "query": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 6798.9,
+        "result_count": 4,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 9,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "query": "Done obsessing over Spotify Wrapped? Meet the copycats | TechCrunch official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 4972.62,
+        "result_count": 4,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 2,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 10,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "query": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 4195.63,
+        "result_count": 3,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      }
+    ],
+    "lead_terminal_error_code": null,
+    "observation_signals": [],
+    "publishability_rejected": [],
+    "stage_failures": [],
+    "prefiltered_count": 12,
+    "prefilter_stats": {},
+    "prefilter_bucket_counts": {
+      "core_ai": 0,
+      "ai_neighbor": 0,
+      "generic_or_low_signal": 0
+    },
+    "verify_calls": 0,
+    "refill_calls": 0,
+    "fallback_calls": 0,
+    "total_calls": 24,
+    "cluster_count": 0,
+    "clustered_prefilter_count": 0,
+    "cluster_potential_verify_saved_calls": 0,
+    "verify_saved_calls": 0,
+    "reserved_refill_calls": 0,
+    "verified_count": 0,
+    "neighbor_candidates_verified_count": 0,
+    "neighbor_candidates_outside_24h_count": 0,
+    "neighbor_candidates_no_match_count": 0,
+    "preserved_error_count": 0,
+    "preserved_budget_count": 0,
+    "priority_refilled_count": 0,
+    "secondary_refilled_count": 0,
+    "media_refilled_count": 0,
+    "official_refilled_count": 0,
+    "refill_needed_count": 0,
+    "refill_remaining_count": 0,
+    "near_duplicate_rejected_count": 0,
+    "story_cluster_rejected_count": 0,
+    "secondary_duplicate_slip_count": 0,
+    "final_count": 12,
+    "strict_final_count": 12,
+    "strict_refill_accepted_count": 0,
+    "lenient_candidate_count": 0,
+    "proven_within_72h_count": 0,
+    "missing_date_unproven_count": 0,
+    "outside_72h_rejected_count": 0,
+    "lenient_non_ai_count": 0,
+    "lenient_duplicate_or_cluster_count": 0,
+    "lenient_selected_preview": [],
+    "lenient_refill_diagnostics": {
+      "enabled": false,
+      "window_hours": 72,
+      "request_window_hours": 24,
+      "start_date": null,
+      "end_date": null,
+      "stages": {}
+    },
+    "stop_reason": "candidate_queue_exhausted",
+    "priority_refill_runs": [],
+    "secondary_refill_runs": [],
+    "official_fallback_runs": [],
+    "priority_refilled_candidates": [],
+    "secondary_refilled_candidates": [],
+    "official_refilled_candidates": [],
+    "accepted_by_stage_preview": {
+      "candidate_enrichment": [
+        "AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers",
+        "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "YouTube is demonetizing AI music"
+      ]
+    },
+    "parameters": {
+      "min_articles": 0,
+      "strict_hours": 24,
+      "trust_env": true,
+      "max_total_calls": 30,
+      "max_verify_calls": 0,
+      "max_refill_rounds": 0,
+      "refill_max_results": 8,
+      "refill_search_window_hours": 24,
+      "verify_search_depth": "basic",
+      "verify_max_results": 3,
+      "max_lead_candidates": 10,
+      "lead_search_rounds": 2,
+      "lead_search_depth": "advanced",
+      "lead_max_age_hours": 72,
+      "priority_refill_media_whitelist": [
+        "thenextweb.com",
+        "venturebeat.com"
+      ],
+      "secondary_refill_candidate_domains": [
+        "reuters.com",
+        "arstechnica.com"
+      ],
+      "official_fallback_domains": [
+        "openai.com",
+        "anthropic.com",
+        "ai.google.dev",
+        "x.ai",
+        "deepseek.com",
+        "qwenlm.github.io",
+        "bigmodel.cn",
+        "moonshot.cn",
+        "volcengine.com",
+        "tencent.com"
+      ],
+      "enable_fuzzy_second_pass": false,
+      "enable_official_fallback": false,
+      "lenient_refill_diagnostics_enabled": false,
+      "lenient_refill_window_hours": 72
+    },
+    "notes": [
+      "Only fetched candidates were enriched; independent refill stages were not run."
+    ],
+    "candidate_queue_count": 12,
+    "candidate_dropped_count": 0,
+    "candidate_dropped": [],
+    "candidate_processed_count": 12,
+    "candidate_enrichment_calls": 24,
+    "candidate_enrichment_runs": [
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 1,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers",
+        "query": "AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers https://news.aibase.com/zh/daily/32743",
+        "search_depth": "advanced",
+        "latency_ms": 6539.71,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 5,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 2,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "query": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "search_depth": "advanced",
+        "latency_ms": 5555.47,
+        "result_count": 3,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 3,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "YouTube is demonetizing AI music",
+        "query": "YouTube is demonetizing AI music https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "search_depth": "advanced",
+        "latency_ms": 4989.82,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 4,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "query": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "search_depth": "advanced",
+        "latency_ms": 5525.4,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 5,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "query": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "search_depth": "advanced",
+        "latency_ms": 4724.2,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 6,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+        "query": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+        "search_depth": "advanced",
+        "latency_ms": 5302.17,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 7,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "query": "How to train your robot, with Odyssey CEO Oliver Cameron https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "search_depth": "advanced",
+        "latency_ms": 4602.53,
+        "result_count": 2,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 8,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "query": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "search_depth": "advanced",
+        "latency_ms": 6381.5,
+        "result_count": 4,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 9,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "query": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "search_depth": "advanced",
+        "latency_ms": 4726.52,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 10,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "query": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "search_depth": "advanced",
+        "latency_ms": 6505.7,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 11,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "query": "Brooklyn art space faces backlash after hosting Palantir holiday party https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+        "search_depth": "advanced",
+        "latency_ms": 5315.99,
+        "result_count": 5,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 3,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 12,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Apple could build an App Store for AI agents",
+        "query": "Apple could build an App Store for AI agents https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "search_depth": "advanced",
+        "latency_ms": 5419.49,
+        "result_count": 5,
+        "accepted_evidence_count": 3,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 1,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers",
+        "query": "AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers DeepMind开源Formal Papers验证论文 站长之家汇总多方消息，含内测与讨论阶段信息，需以官方为准 欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。 新鲜AI产品 点击了解 ： https://app.aibase.com/zh 1、微信 11 月更新 10 项功能，视频号内测“AI 文转视频” 微信此次更新以AI提效和公私域打通为主线：视频号“文章转视频”内测降低内容生产成本，企微组件与催更机制完善互动和线索沉淀，同时腾讯大幅加码算力，生态协同与AI商业化路径更清晰。 🎬 视频号内测“文章转视频”， official announceme",
+        "search_depth": "advanced",
+        "latency_ms": 5744.94,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 5,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 2,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "query": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government  official announceme",
+        "search_depth": "advanced",
+        "latency_ms": 5816.2,
+        "result_count": 5,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 4,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 3,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "YouTube is demonetizing AI music",
+        "query": "YouTube is cutting off AI music from subscription revenue official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 4349.62,
+        "result_count": 5,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 4,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "query": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 5593.53,
+        "result_count": 4,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 2,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 5,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+        "query": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’ | TechCrunch official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 4769.18,
+        "result_count": 5,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 6,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+        "query": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis | TechCrunch official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 5783.89,
+        "result_count": 5,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 3,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 7,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "query": "Odyssey's Oliver Cameron on world models and robotics official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 6758.8,
+        "result_count": 3,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 8,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+        "query": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 6798.9,
+        "result_count": 4,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 1,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 9,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "query": "Done obsessing over Spotify Wrapped? Meet the copycats | TechCrunch official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 4972.62,
+        "result_count": 4,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 2,
+        "rejected_invalid_count": 2,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 10,
+        "candidate_kind": "lead",
+        "round": 2,
+        "candidate_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+        "query": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 4195.63,
+        "result_count": 3,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 11,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+        "query": "Pioneer Works Faces Backlash After Hosting Palantir Holiday Party official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 3938.67,
+        "result_count": 5,
+        "accepted_evidence_count": 2,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 1,
+        "request_outcome": "success",
+        "error_code": null
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 12,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "Apple could build an App Store for AI agents",
+        "query": "Apple is reportedly considering an App Store for AI agents. - GIGAZINE official announcement details pricing benchmark funding impact",
+        "search_depth": "advanced",
+        "latency_ms": 4480.43,
+        "result_count": 3,
+        "accepted_evidence_count": 1,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "success",
+        "error_code": null
+      }
+    ],
+    "story_enrichment_calls": 12,
+    "terminal_error_code": null,
+    "recent_dedupe": {
+      "window_days": 3,
+      "checked_days": [],
+      "removed": []
+    }
+  },
+  "summary": {
+    "policy": "required_ai",
+    "items": [
+      {
+        "article_id": "a1",
+        "title": "AI日报：视频号内测“AI 文转视频”；苹果讨论 AI 智能体版 App Store；DeepMind 开源 Formal Papers",
+        "summary": "微信视频号正在内测文章转视频功能，可自动完成分镜脚本与配音。",
+        "url": "https://news.aibase.com/zh/daily/32743",
+        "why_it_matters": "降低内容生产成本，推动腾讯AI商业化路径清晰化。",
+        "source_label": "AIBase",
+        "published_at": "2026-12-07",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a2",
+        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "summary": "OpenAI与Anthropic发现现有互联网加密数学存在固有缺陷且已披露。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "why_it_matters": "虽无即时威胁但需关注量子安全标准对未来的影响。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-05T14:49:32-05:00",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a3",
+        "title": "YouTube is demonetizing AI music",
+        "summary": "YouTube宣布停止向全AI生成音乐提供订阅收入分成并推出检测工具。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "why_it_matters": "改变创作者收益结构并强化平台对真人艺术家的保护。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-06T11:21:15-05:00",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a4",
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "summary": "估值十亿美元的Anything公司关闭其AI应用构建器服务并停止新用户注册。",
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+        "why_it_matters": "反映AI应用开发工具在商业落地中面临严峻挑战。",
+        "source_label": "TechCrunch",
+        "published_at": "Sun, 06 Dec 2026 21:42:49 GMT",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a5",
+        "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’ | TechCrunch",
+        "summary": "Pangram CEO承认其AI检测工具在处理混合文本时仍有不足且非完美。",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+        "why_it_matters": "提示当前AI检测技术在复杂场景下仍存在误判风险。",
+        "source_label": "TechCrunch",
+        "published_at": "Sun, 06 Dec 2026 16:32:36 GMT",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a6",
+        "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis | TechCrunch",
+        "summary": "Motional通过Uber在拉斯维加斯推出完全无人驾驶出租车服务。",
+        "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis",
+        "why_it_matters": "实现两大竞争对手同城运营，标志自动驾驶规模化新阶段。",
+        "source_label": "TechCrunch",
+        "published_at": "Sun, 06 Dec 2026 17:05:00 GMT",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a7",
+        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "summary": "Odyssey展示世界模型让机器人自主理解并操作物理设备无需指令。",
+        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "why_it_matters": "少样本学习进展有望大幅降低机器人训练成本与门槛。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-05T10:00:00-05:00",
+        "confidence": "corroborated"
+      },
+      {
+        "article_id": "a12",
+        "title": "Apple could build an App Store for AI agents",
+        "summary": "苹果正讨论开发AI智能体版App Store以捆绑安装智能助手。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "why_it_matters": "可能重塑iOS生态分发模式并平衡AI转型与营收关系。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-06T14:11:59-05:00",
+        "confidence": "corroborated"
+      }
+    ],
+    "discussion_topic": "你最关注哪条AI新闻？",
+    "provider": "ModelScope",
+    "model": "Qwen/Qwen3.5-35B-A3B",
+    "input_fingerprint": "d3bc500d19e1bfd5dbc24691a49aa86428ab687a258c6247eff55bb822edd033",
+    "prompt_fingerprint": "392b0f4b3ccf385ce048dbb8b26be130c7bcebd93533425c502b006114bf622c",
+    "attempts": [
+      {
+        "provider": "ModelScope",
+        "model": "Qwen/Qwen3.5-35B-A3B",
+        "status": "ok",
+        "error_kind": null
+      }
+    ],
+    "selection_policy": "source_balanced_v2",
+    "candidate_article_ids": [
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a12"
+    ],
+    "selection_diagnostics": {
+      "selection_policy": "source_balanced_v2",
+      "catalog_schema_version": 1,
+      "catalog_as_of": "2026-07-18",
+      "input_count": 12,
+      "qualified_count": 12,
+      "core_ai_input_count": 8,
+      "candidate_story_count": 12,
+      "selected_count": 8,
+      "unique_story_count": 8,
+      "duplicate_story_rejected_count": 0,
+      "story_clusters": [],
+      "source_counts": {
+        "aibase": 1,
+        "techcrunch.com": 3,
+        "theverge": 4
+      },
+      "primary_entity_counts": {
+        "amazon": 1,
+        "apple": 2,
+        "openai": 1,
+        "zoox": 1
+      },
+      "mentioned_entity_counts": {
+        "amazon": 1,
+        "anthropic": 2,
+        "apple": 2,
+        "bytedance": 1,
+        "google": 1,
+        "minimax": 1,
+        "openai": 1,
+        "tencent": 1,
+        "xiaomi": 1,
+        "zoox": 1
+      },
+      "model_family_counts": {
+        "doubao": 1,
+        "hunyuan": 1,
+        "minimax": 1
+      },
+      "topic_counts": {
+        "funding_business": 1,
+        "legal_policy": 1,
+        "other_ai": 4,
+        "safety_security": 2
+      },
+      "region_counts": {
+        "cn": 1,
+        "us": 5
+      },
+      "quota_relaxations": [],
+      "selected_metadata": [
+        {
+          "article_id": "a1",
+          "relevance_level": 3,
+          "primary_entity": "apple",
+          "mentioned_entities": [
+            "apple",
+            "google",
+            "tencent",
+            "xiaomi",
+            "minimax",
+            "bytedance",
+            "anthropic"
+          ],
+          "model_families": [
+            "doubao",
+            "hunyuan",
+            "minimax"
+          ],
+          "topic": "legal_policy",
+          "regions": [
+            "cn",
+            "us"
+          ]
+        },
+        {
+          "article_id": "a2",
+          "relevance_level": 3,
+          "primary_entity": "openai",
+          "mentioned_entities": [
+            "openai",
+            "anthropic"
+          ],
+          "model_families": [],
+          "topic": "safety_security",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a3",
+          "relevance_level": 2,
+          "primary_entity": "",
+          "mentioned_entities": [],
+          "model_families": [],
+          "topic": "safety_security",
+          "regions": []
+        },
+        {
+          "article_id": "a4",
+          "relevance_level": 2,
+          "primary_entity": "",
+          "mentioned_entities": [],
+          "model_families": [],
+          "topic": "funding_business",
+          "regions": []
+        },
+        {
+          "article_id": "a5",
+          "relevance_level": 2,
+          "primary_entity": "",
+          "mentioned_entities": [],
+          "model_families": [],
+          "topic": "other_ai",
+          "regions": []
+        },
+        {
+          "article_id": "a6",
+          "relevance_level": 2,
+          "primary_entity": "zoox",
+          "mentioned_entities": [
+            "zoox"
+          ],
+          "model_families": [],
+          "topic": "other_ai",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a7",
+          "relevance_level": 2,
+          "primary_entity": "amazon",
+          "mentioned_entities": [
+            "amazon"
+          ],
+          "model_families": [],
+          "topic": "other_ai",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a12",
+          "relevance_level": 2,
+          "primary_entity": "apple",
+          "mentioned_entities": [
+            "apple"
+          ],
+          "model_families": [],
+          "topic": "other_ai",
+          "regions": [
+            "us"
+          ]
+        }
+      ]
+    },
+    "validation_passed": true,
+    "presentation": "fact_impact_v1"
+  },
+  "pipeline_diagnostics": {
+    "status": "degraded",
+    "failures": [
+      {
+        "stage": "fetch.agihunt_trending",
+        "code": "agihunt_trending_invalid_dom",
+        "count": 1
+      }
+    ]
+  }
+}
