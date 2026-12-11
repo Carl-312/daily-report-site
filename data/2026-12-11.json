@@ -1,0 +1,1648 @@
+{
+  "date": "2026-12-11",
+  "articles": [
+    {
+      "title": "AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件",
+      "link": "https://news.aibase.com/zh/daily/32858",
+      "description": "Anthropic推出工作智能体Claude Duet 站长之家为科技媒体，内容为公开信息汇总，部分产品细节需以官方为准。 欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。 新鲜AI产品 点击了解 ： https://app.aibase.com/zh 1、一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1 谷歌用Live 1与Transcribe 1区分实时和批量场景，形成明确分工。低延迟、低词错误率及8小时长音频处理指标具竞争力，自动语种识别也有利于企业快速落地。但其在复杂口音和强噪声环境下的稳定性仍需更多实际场景验证。",
+      "publish_time": "2026-12-11",
+      "content": "AI资讯\n最新日报\n正文\nAI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件\nGeminiTranscribeLive1\nGeminiTranscribe1\n实时语音转录\n批量语音转录\n发布时间：\n2026-12-11 16:04:35\n分享\n核心要点\n谷歌发布两款Gemini语音转录模型\n火山引擎上线知识视频Agent\nKimi Work接入超30款办公插件\nOpenAI扩充IPO团队冲刺上市\nAnthropic推出工作智能体Claude Duet\n可信度\n中\n站长之家为科技媒体，内容为公开信息汇总，部分产品细节需以官方为准。\n目标人群\n开发者\n企业决策者\n投资者\n关键词\nGemini\n语音转录\n知识视频Agent\nKimi Work\nClaude Duet\n欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。\n新鲜AI产品\n点击了解\n：\nhttps://app.aibase.com/zh\n1、一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1\n谷歌用Live 1与Transcribe 1区分实时和批量场景，形成明确分工。低延迟、低词错误率及8小时长音频处理指标具竞争力，自动语种识别也有利于企业快速落地。但其在复杂口音和强噪声环境下的稳定性仍需更多实际场景验证。\n【AiBase提要:】\n⚡ Live 1主打低延迟实时转写，适配客服与语音助手\n⏱️ Transcribe 1单次处理8小时音频，提速约30%并可区分8人\n🌐 支持88/93种语言自动识别，已接入Gemini应用与YouTube字幕\n2、火山引擎上线知识视频Agent：生成成本低至0.5元/分钟\n该产品将Agent能力下沉到视频生成环节，以混合编排兼顾内容严谨与画面表现，并通过API与Harness嵌入降低企业集成成本，但需持续验证复杂场景下的生成稳定性。\n【AiBase提要:】\n🧠 混合编排LLM与DiT，兼顾内容严谨与画面表现力\n🔌 通过API嵌入Harness与工作流，支持高并发调用\n💰 生成成本低至0.5元/分钟，降低企业视频制作门槛\n详情链接:https://docs.volcengine.com/docs/ark/knowledge-video-api-guide?lang=zh\n3、打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件\nKimi Work 从AI助手向跨应用协同中枢演进，接入30余款主流办公插件可显著减少工具切换成本。技能录制将重复操作沉淀为可复用流程，方向务实。不过当前桌面端优先，移动端覆盖、第三方授权和数据安全仍是落地关键。\n【AiBase提要:】\n🔌 接入飞书、钉钉、企业微信等30+办公插件\n🧩 侧边栏安装授权后，对话中直接下达跨软件任务\n🎬 技能录制功能上线，macOS桌面端可复现操作流程\n4、\n最高\n年薪 32.5 万美元！OpenAI 扩充 IPO 团队冲刺上市\nOpenAI加速筹备2027年IPO，新设投资者关系岗位并强化高管团队，凸显上市决心。面对Anthropic估值与营收反超的压力，其企业业务翻倍、单季营收破百亿美元，但需向华尔街证明技术、市场及ChatGPT广告业务足以抗衡强敌。\n【AiBase提要:】\n💼 新设个人与机构投资者关系岗，\n最高\n基本年薪32.5万美元\n🧑‍💼 聘请曾主导阿里上市的简·彭纳出任投资者关系主管\n📈 三季度企业业务翻倍，单季总营收\n首次\n突破100亿美元\n5、“千问大小姐”上线APP，千问回应：暂无豆姐、大肥鱼入驻的计划\n文章报道了由社区共创的虚拟形象“千问大小姐”上线千问APP，并引发网友对豆姐、大肥鱼等角色入驻的期待。官方回应暂无计划，显示二创IP产品化趋势与官方审慎运营之间的平衡。\n【AiBase提要:】\n🤝 “千问大小姐”由社区创作者和用户共同塑造，二创作品多次登热门。\n💬 用户在千问APP内切换主题即可与“大小姐”直接聊天互动。\n🚫 官方回应暂无豆姐、大肥鱼等其他热门AI角色入驻计划。\n6、大模型“瘦身”成定局？Kimi 新模型适配国产芯片，告别高价算力\nKimi 推出 Flash 轻量模型，以参数压缩和国产芯片适配直击推理成本痛点，标志大模型竞争转向效率与成本平衡。此举有望降低对英伟达高端卡依赖，推动国产算力落地，但轻量模型在复杂任务上的能力边界仍待验证。\n【AiBase提要:】\n🪶 月之暗面推出 Kimi\n首款\nFlash 轻量模型，加入轻量化赛道\n🔧 深度适配平头哥等国产芯片及老款 H 系列芯片，降低推理成本\n🚀 释放 B 系列高端算力，集中投入下一代旗舰模型研发\n7、全天候主动干活？Anthropic 推出工作智能体 Claude Duet\nClaude Duet 正式开放标志着 AI 智能体从被动问答迈向主动执行，跨工具整合与云端持续运行能力突出；其在自动化效率与安全审核之间引入分级控制，是当前企业级 AI 落地的务实路径。\n【AiBase提要:】\n🌍 全球150多国开放，Pro/Max/Ultra及Team用户免费使用\n🤖 主动查看邮箱日历Slack，云端独立执行任务，关机也可推进\n🛡️ 晨间简报推送优先事项，敏感付款等关键操作仍经安全校验\n发布时间：2026-12-11 16:04:35\n相关推荐\n查看更多\n一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1\nGeminiAudio\n109\n6  小时前\nAI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖\n英伟达\n68\n刚刚\n阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频\n阿里云\n139\n刚刚\n缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome\nAlphaFoldKinome\n93\n4  分钟前\n字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度\n字节跳动\n144\n9  分钟前\n超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御\n凯捷研究院\n98\n45  分钟前\n关于我们\n联系我们\n隐私政策\n服务条款",
+      "priority": 1,
+      "source": "aibase",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件",
+        "selection_description": "Anthropic推出工作智能体Claude Duet 站长之家为科技媒体，内容为公开信息汇总，部分产品细节需以官方为准。 欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。 新鲜AI产品 点击了解 ： https://app.aibase.com/zh 1、一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1 谷歌用Live 1与Transcribe 1区分实时和批量场景，形成明确分工。低延迟、低词错误率及8小时长音频处理指标具竞争力，自动语种识别也有利于企业快速落地。但其在复杂口音和强噪声环境下的稳定性仍需更多实际场景验证。",
+        "selection_content": "AI资讯 最新日报 正文 AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件 GeminiTranscribeLive1 GeminiTranscribe1 实时语音转录 批量语音转录 发布时间： 2026-12-11 16:04:35 分享 核心要点 谷歌发布两款Gemini语音转录模型 火山引擎上线知识视频Agent Kimi Work接入超30款办公插件 OpenAI扩充IPO团队冲刺上市 Anthropic推出工作智能体Claude Duet 可信度 中 站长之家为科技媒体，内容为公开信息汇总，部分产品细节需以官方为准。 目标人群 开发者 企业决策者 投资者 关键词 Gemini 语音转录 知识视频Agent Kimi Work Claude Duet 欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。 新鲜AI产品 点击了解 ： https://app.aibase.com/zh 1、一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1 谷歌用Live 1与Transcribe 1区分实时和批量场景，形成明确分工。低延迟、低词错误率及8小时长音频处理指标具竞争力，自动语种识别也有利于企业快速落地。但其在复杂口音和强噪声环境下的稳定性仍需更多实际场景验证。 【AiBase提要:】 ⚡ Live 1主打低延迟实时转写，适配客服与语音助手 ⏱️ Transcribe 1单次处理8小时音频，提速约30%并可区分8人 🌐 支持88/93种语言自动识别，已接入Gemini应用与YouTube字幕 2、火山引擎上线知识视频Agent：生成成本低至0.5元/分钟 该产品将Agent能力下沉到视频生成环节，以混合编排兼顾内容严谨与画面表现，并通过API与Harness嵌入降低企业集成成本，但需持续验证复杂场景下的生成稳定性。 【AiBase提要:】 🧠 混合编排LLM与DiT，兼顾内容严谨与画面表现力 🔌 通过API嵌入Harness与工作流，支持高并发调用 💰 生成成本低至0.5元/分钟，降低企业视频制作门槛 详情链接:https://docs.volcengine.com/docs/ark/knowledge-video-api-guide?lang=zh 3、打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件 Kimi Work 从AI助手向跨应用协同中枢演进，接入30余款主流办公插件可显著减少工具切换成本。技能录制将重复操作沉淀为可复用流程，方向务实。不过当前桌面端优先，移动端覆盖、第三方授权和数据安全仍是落地关键。 【AiBase提要:】 🔌 接入飞书、钉钉、企业微信等30+办公插件 🧩 侧边栏安装授权后，对话中直接下达跨软件任务 🎬 技能录制功能上线，macOS桌面端可复现操作流程 4、 最高 年薪 32.5 万美元！OpenAI 扩充 IPO 团队冲刺上市 OpenAI加速筹备2027年IPO，新设投资者关系岗位并强化高管团队，凸显上市决心。面对Anthropic估值与营收反超的压力，其企业业务翻倍、单季营收破百亿美元，但需向华尔街证明技术、市场及ChatGPT广告业务足以抗衡强敌。 【AiBase提要:】 💼 新设个人与机构投资者关系岗， 最高 基本年薪32.5万美元 🧑‍💼 聘请曾主导阿里上市的简·彭纳出任投资者关系主管 📈 三季度企业业务翻倍，单季总营收 首次 突破100亿美元 5、“千问大小姐”上线APP，千问回应：暂无豆姐、大肥鱼入驻的计划 文章报道了由社区共创的虚拟形象“千问大小姐”上线千问APP，并引发网友对豆姐、大肥鱼等角色入驻的期待。官方回应暂无计划，显示二创IP产品化趋势与官方审慎运营之间的平衡。 【AiBase提要:】 🤝 “千问大小姐”由社区创作者和用户共同塑造，二创作品多次登热门。 💬 用户在千问APP内切换主题即可与“大小姐”直接聊天互动。 🚫 官方回应暂无豆姐、大肥鱼等其他热门AI角色入驻计划。 6、大模型“瘦身”成定局？Kimi 新模型适配国产芯片，告别高价算力 Kimi 推出 Flash 轻量模型，以参数压缩和国产芯片适配直击推理成本痛点，标志大模型竞争转向效率与成本平衡。此举有望降低对英伟达高端卡依赖，推动国产算力落地，但轻量模型在复杂任务上的能力边界仍待验证。 【AiBase提要:】 🪶 月之暗面推出 Kimi 首款 Flash 轻量模型，加入轻量化赛道 🔧 深度适配平头哥等国产芯片及老款 H 系列芯片，降低推理成本 🚀 释放 B 系列高端算力，集中投入下一代旗舰模型研发 7、全天候主动干活？Anthropic 推出工作智能体 Claude Duet Claude Duet 正式开放标志着 AI 智能体从被动问答迈向主动执行，跨工具整合与云端持续运行能力突出；其在自动化效率与安全审核之间引入分级控制，是当前企业级 AI 落地的务实路径。 【AiBase提要:】 🌍 全球150多国开放，Pro/Max/Ultra及Team用户免费使用 🤖 主动查看邮箱日历Slack，云端独立执行任务，关机也可推进 🛡️ 晨间简报推送优先事项，敏感付款等关键操作仍经安全校验 发布时间：2026-12-11 16:04:35 相关推荐 查看更多 一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1 GeminiAudio 109 6 小时前 AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖 英伟达 68 刚刚 阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频 阿里云 139 刚刚 缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome AlphaFoldKinome 93 4 分钟前 字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度 字节跳动 144 9 分钟前 超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御 凯捷研究院 98 45 分钟前 关于我们 联系我们 隐私政策 服务条款",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://news.aibase.com/zh/daily/32858"
+      },
+      "evidence": [
+        {
+          "title": "AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件",
+          "url": "https://news.aibase.com/zh/daily/32858",
+          "domain": "news.aibase.com",
+          "published_date": "2026-12-11",
+          "text": "AI资讯 最新日报 正文 AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件 GeminiTranscribeLive1 GeminiTranscribe1 实时语音转录 批量语音转录 发布时间： 2026-12-11 16:04:35 分享 核心要点 谷歌发布两款Gemini语音转录模型 火山引擎上线知识视频Agent Kimi Work接入超30款办公插件 OpenAI扩充IPO团队冲刺上市 Anthropic推出工作智能体Claude Duet 可信度 中 站长之家为科技媒体，内容为公开信息汇总，部分产品细节需以官方为准。 目标人群 开发者 企业决策者 投资者 关键词 Gemini 语音转录 知识视频Agent Kimi Work Claude Duet 欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。 新鲜AI产品 点击了解 ： https://app.aibase.com/zh 1、一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1 谷歌用Live 1与Transcribe 1区分实时和批",
+          "snippet": "AI资讯 最新日报 正文 AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件 GeminiTranscribeLive1 GeminiTranscribe1 实时语音转录 批量语音转录 发布时间： 2026-12-11 16:04:35 分享 核心要点 谷歌发布两款Gemini语音转录模型 火山引擎上线知识视频Agent Kimi Work接入超30款办公插件 OpenAI扩充IPO团队冲刺上市 Anthropic推出工作智能体Claude Duet 可信度 中 站长之家为科技媒体，内容为公开信息汇总，部分产品细节需以官方为准。 目标人群 开发者 企业决策者 投资者 关键词 Gemini 语音转录 知识视频Agent Kimi Work Claude Duet 欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。 新鲜AI产品 点击了解 ： https://app.aibase.com/zh 1、一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1 谷歌用Live 1与Transcribe 1区分实时和批",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "description": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+      "publish_time": "2026-12-10T16:59:56-05:00",
+      "content": "",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "selection_description": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+      },
+      "evidence": [
+        {
+          "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-10T16:59:56-05:00",
+          "text": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+          "snippet": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "description": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]",
+      "publish_time": "2026-12-10T10:00:00-05:00",
+      "content": "",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "Meet the man who designed Anthropic’s wild corporate structure",
+        "selection_description": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei"
+      },
+      "evidence": [
+        {
+          "title": "Meet the man who designed Anthropic’s wild corporate structure",
+          "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-10T10:00:00-05:00",
+          "text": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]",
+          "snippet": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "description": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+      "publish_time": "2026-12-11T08:00:00-05:00",
+      "content": "",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "Elizabeth Warren is sharpening her knives for the AI industry",
+        "selection_description": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+      },
+      "evidence": [
+        {
+          "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-11T08:00:00-05:00",
+          "text": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+          "snippet": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "description": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
+      "publish_time": "2026-12-11T04:07:13-05:00",
+      "content": "",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "After outcry, Chamberlain decides it doesn’t own your data",
+        "selection_description": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
+      },
+      "evidence": [
+        {
+          "title": "After outcry, Chamberlain decides it doesn’t own your data",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-11T04:07:13-05:00",
+          "text": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
+          "snippet": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "description": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+      "publish_time": "2026-12-10T16:28:16-05:00",
+      "content": "",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "selection_description": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+      },
+      "evidence": [
+        {
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-10T16:28:16-05:00",
+          "text": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+          "snippet": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "Cryptography for normies",
+      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "description": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]",
+      "publish_time": "2026-12-10T12:37:01-05:00",
+      "content": "",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "Cryptography for normies",
+        "selection_description": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
+      },
+      "evidence": [
+        {
+          "title": "Cryptography for normies",
+          "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-10T12:37:01-05:00",
+          "text": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]",
+          "snippet": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "Meta’s Muse Charm is a little too cute",
+      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "description": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+      "publish_time": "2026-12-11T08:00:00-05:00",
+      "content": "",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "Meta’s Muse Charm is a little too cute",
+        "selection_description": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"
+      },
+      "evidence": [
+        {
+          "title": "Meta’s Muse Charm is a little too cute",
+          "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-11T08:00:00-05:00",
+          "text": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+          "snippet": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "The minimalist phones are starting to figure it out",
+      "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "description": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
+      "publish_time": "2026-12-11T10:00:00-05:00",
+      "content": "",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "The minimalist phones are starting to figure it out",
+        "selection_description": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore"
+      },
+      "evidence": [
+        {
+          "title": "The minimalist phones are starting to figure it out",
+          "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-11T10:00:00-05:00",
+          "text": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
+          "snippet": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "description": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+      "publish_time": "2026-12-10T14:29:32-05:00",
+      "content": "",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "Google’s new Gemini transcription models are built right into the app",
+        "selection_description": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+      },
+      "evidence": [
+        {
+          "title": "Google’s new Gemini transcription models are built right into the app",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-10T14:29:32-05:00",
+          "text": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+          "snippet": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    },
+    {
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "description": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]",
+      "publish_time": "2026-12-10T09:00:00-05:00",
+      "content": "",
+      "priority": 1,
+      "source": "theverge",
+      "kind": "story",
+      "evidence_status": "direct",
+      "confidence": "reported",
+      "provenance": {
+        "selection_title": "I wore Google’s trendy new AI glasses for a week",
+        "selection_description": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]",
+        "selection_content": "",
+        "input_kind": "story",
+        "resolution_stage": "tavily_story_enrichment",
+        "evidence_count": "1",
+        "evidence_urls": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
+      },
+      "evidence": [
+        {
+          "title": "I wore Google’s trendy new AI glasses for a week",
+          "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+          "domain": "www.theverge.com",
+          "published_date": "2026-12-10T09:00:00-05:00",
+          "text": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]",
+          "snippet": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]",
+          "score": 1.0,
+          "origin": "fetch"
+        }
+      ]
+    }
+  ],
+  "enrichment": {
+    "report_date": "2026-12-11",
+    "reference_dt": "2026-12-11T23:36:31.458250+08:00",
+    "enabled": true,
+    "applied": true,
+    "skip_reason": null,
+    "error": null,
+    "input_count": 25,
+    "input_story_count": 11,
+    "input_lead_count": 14,
+    "lead_resolution_calls": 14,
+    "lead_resolved_count": 0,
+    "lead_unresolved_count": 14,
+    "lead_resolution_runs": [
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 8,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+        "query": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 9,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "query": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 10,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+        "query": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 13,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+        "query": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 14,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+        "query": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 15,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Allstate’s website is down again, while agents complain of continued outages",
+        "query": "Allstate’s website is down again, while agents complain of continued outages",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 16,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "It shouldn’t be this easy to launch an online smear campaign",
+        "query": "It shouldn’t be this easy to launch an online smear campaign",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 17,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+        "query": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 18,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+        "query": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 20,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+        "query": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 21,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+        "query": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 23,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Nvidia’s stock gives back its Huang bump entirely",
+        "query": "Nvidia’s stock gives back its Huang bump entirely",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 24,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Gemini in Chrome can now automatically apply saved AI skills",
+        "query": "Gemini in Chrome can now automatically apply saved AI skills",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 25,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Google engineer resigns over ‘reckless pace of AI development’",
+        "query": "Google engineer resigns over ‘reckless pace of AI development’",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      }
+    ],
+    "lead_terminal_error_code": null,
+    "observation_signals": [
+      {
+        "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+        "reason": "lead_resolution_request_failed"
+      },
+      {
+        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+        "reason": "lead_resolution_request_failed"
+      },
+      {
+        "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+        "reason": "lead_resolution_request_failed"
+      },
+      {
+        "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+        "reason": "lead_resolution_request_failed"
+      },
+      {
+        "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+        "reason": "lead_resolution_request_failed"
+      },
+      {
+        "title": "Allstate’s website is down again, while agents complain of continued outages",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+        "reason": "lead_resolution_request_failed"
+      },
+      {
+        "title": "It shouldn’t be this easy to launch an online smear campaign",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+        "reason": "lead_resolution_request_failed"
+      },
+      {
+        "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+        "reason": "lead_resolution_request_failed"
+      },
+      {
+        "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+        "reason": "lead_resolution_request_failed"
+      },
+      {
+        "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+        "reason": "lead_resolution_request_failed"
+      },
+      {
+        "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+        "reason": "lead_resolution_request_failed"
+      },
+      {
+        "title": "Nvidia’s stock gives back its Huang bump entirely",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+        "reason": "lead_resolution_request_failed"
+      },
+      {
+        "title": "Gemini in Chrome can now automatically apply saved AI skills",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+        "reason": "lead_resolution_request_failed"
+      },
+      {
+        "title": "Google engineer resigns over ‘reckless pace of AI development’",
+        "source": "techcrunch",
+        "signal_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+        "reason": "lead_resolution_request_failed"
+      }
+    ],
+    "publishability_rejected": [],
+    "stage_failures": [
+      {
+        "stage": "candidate_enrichment",
+        "code": "http_error",
+        "count": 30
+      }
+    ],
+    "prefiltered_count": 25,
+    "prefilter_stats": {},
+    "prefilter_bucket_counts": {
+      "core_ai": 0,
+      "ai_neighbor": 0,
+      "generic_or_low_signal": 0
+    },
+    "verify_calls": 0,
+    "refill_calls": 0,
+    "fallback_calls": 0,
+    "total_calls": 30,
+    "cluster_count": 0,
+    "clustered_prefilter_count": 0,
+    "cluster_potential_verify_saved_calls": 0,
+    "verify_saved_calls": 0,
+    "reserved_refill_calls": 0,
+    "verified_count": 0,
+    "neighbor_candidates_verified_count": 0,
+    "neighbor_candidates_outside_24h_count": 0,
+    "neighbor_candidates_no_match_count": 0,
+    "preserved_error_count": 0,
+    "preserved_budget_count": 0,
+    "priority_refilled_count": 0,
+    "secondary_refilled_count": 0,
+    "media_refilled_count": 0,
+    "official_refilled_count": 0,
+    "refill_needed_count": 0,
+    "refill_remaining_count": 0,
+    "near_duplicate_rejected_count": 0,
+    "story_cluster_rejected_count": 0,
+    "secondary_duplicate_slip_count": 0,
+    "final_count": 11,
+    "strict_final_count": 11,
+    "strict_refill_accepted_count": 0,
+    "lenient_candidate_count": 0,
+    "proven_within_72h_count": 0,
+    "missing_date_unproven_count": 0,
+    "outside_72h_rejected_count": 0,
+    "lenient_non_ai_count": 0,
+    "lenient_duplicate_or_cluster_count": 0,
+    "lenient_selected_preview": [],
+    "lenient_refill_diagnostics": {
+      "enabled": false,
+      "window_hours": 72,
+      "request_window_hours": 24,
+      "start_date": null,
+      "end_date": null,
+      "stages": {}
+    },
+    "stop_reason": "budget_exhausted",
+    "priority_refill_runs": [],
+    "secondary_refill_runs": [],
+    "official_fallback_runs": [],
+    "priority_refilled_candidates": [],
+    "secondary_refilled_candidates": [],
+    "official_refilled_candidates": [],
+    "accepted_by_stage_preview": {
+      "candidate_enrichment": [
+        "AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件",
+        "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "Meet the man who designed Anthropic’s wild corporate structure"
+      ]
+    },
+    "parameters": {
+      "min_articles": 0,
+      "strict_hours": 24,
+      "trust_env": true,
+      "max_total_calls": 30,
+      "max_verify_calls": 0,
+      "max_refill_rounds": 0,
+      "refill_max_results": 8,
+      "refill_search_window_hours": 24,
+      "verify_search_depth": "basic",
+      "verify_max_results": 3,
+      "max_lead_candidates": 10,
+      "lead_search_rounds": 2,
+      "lead_search_depth": "advanced",
+      "lead_max_age_hours": 72,
+      "priority_refill_media_whitelist": [
+        "thenextweb.com",
+        "venturebeat.com"
+      ],
+      "secondary_refill_candidate_domains": [
+        "reuters.com",
+        "arstechnica.com"
+      ],
+      "official_fallback_domains": [
+        "openai.com",
+        "anthropic.com",
+        "ai.google.dev",
+        "x.ai",
+        "deepseek.com",
+        "qwenlm.github.io",
+        "bigmodel.cn",
+        "moonshot.cn",
+        "volcengine.com",
+        "tencent.com"
+      ],
+      "enable_fuzzy_second_pass": false,
+      "enable_official_fallback": false,
+      "lenient_refill_diagnostics_enabled": false,
+      "lenient_refill_window_hours": 72
+    },
+    "notes": [
+      "Only fetched candidates were enriched; independent refill stages were not run."
+    ],
+    "candidate_queue_count": 25,
+    "candidate_dropped_count": 0,
+    "candidate_dropped": [],
+    "candidate_processed_count": 25,
+    "candidate_enrichment_calls": 30,
+    "candidate_enrichment_runs": [
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 1,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件",
+        "query": "AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件 https://news.aibase.com/zh/daily/32858",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 2,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "query": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 3,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Meet the man who designed Anthropic’s wild corporate structure",
+        "query": "Meet the man who designed Anthropic’s wild corporate structure https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 4,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Elizabeth Warren is sharpening her knives for the AI industry",
+        "query": "Elizabeth Warren is sharpening her knives for the AI industry https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 5,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "After outcry, Chamberlain decides it doesn’t own your data",
+        "query": "After outcry, Chamberlain decides it doesn’t own your data https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 6,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "query": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 7,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Cryptography for normies",
+        "query": "Cryptography for normies https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 8,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+        "query": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 9,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "query": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 10,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+        "query": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 11,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Meta’s Muse Charm is a little too cute",
+        "query": "Meta’s Muse Charm is a little too cute https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 12,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "The minimalist phones are starting to figure it out",
+        "query": "The minimalist phones are starting to figure it out https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 13,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+        "query": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 14,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+        "query": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 15,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Allstate’s website is down again, while agents complain of continued outages",
+        "query": "Allstate’s website is down again, while agents complain of continued outages",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 16,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "It shouldn’t be this easy to launch an online smear campaign",
+        "query": "It shouldn’t be this easy to launch an online smear campaign",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 17,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+        "query": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 18,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+        "query": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 19,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "Google’s new Gemini transcription models are built right into the app",
+        "query": "Google’s new Gemini transcription models are built right into the app https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 20,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+        "query": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 21,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+        "query": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 22,
+        "candidate_kind": "story",
+        "round": 1,
+        "candidate_title": "I wore Google’s trendy new AI glasses for a week",
+        "query": "I wore Google’s trendy new AI glasses for a week https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 23,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Nvidia’s stock gives back its Huang bump entirely",
+        "query": "Nvidia’s stock gives back its Huang bump entirely",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 24,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Gemini in Chrome can now automatically apply saved AI skills",
+        "query": "Gemini in Chrome can now automatically apply saved AI skills",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 25,
+        "candidate_kind": "lead",
+        "round": 1,
+        "candidate_title": "Google engineer resigns over ‘reckless pace of AI development’",
+        "query": "Google engineer resigns over ‘reckless pace of AI development’",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 1,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件",
+        "query": "AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件 Anthropic推出工作智能体Claude Duet 站长之家为科技媒体，内容为公开信息汇总，部分产品细节需以官方为准。 欢迎来到【AI日报】栏目!这里是你每天探索人工智能世界的指南，每天我们为你呈现AI领域的热点内容，聚焦开发者，助你洞悉技术趋势、了解创新AI产品应用。 新鲜AI产品 点击了解 ： https://app.aibase.com/zh 1、一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1 谷歌用Live 1与Transcribe 1区分实时和批量场景，形成明确分工。低延迟、低词错误率及8小时长音频 official announceme",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 2,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "query": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Support official announceme",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 3,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "Meet the man who designed Anthropic’s wild corporate structure",
+        "query": "Meet the man who designed Anthropic’s wild corporate structure Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanis official announceme",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 4,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "Elizabeth Warren is sharpening her knives for the AI industry",
+        "query": "Elizabeth Warren is sharpening her knives for the AI industry Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speec official announceme",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      },
+      {
+        "stage": "candidate_enrichment",
+        "candidate_index": 5,
+        "candidate_kind": "story",
+        "round": 2,
+        "candidate_title": "After outcry, Chamberlain decides it doesn’t own your data",
+        "query": "After outcry, Chamberlain decides it doesn’t own your data On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better o official announceme",
+        "search_depth": "advanced",
+        "latency_ms": null,
+        "result_count": 0,
+        "accepted_evidence_count": 0,
+        "rejected_irrelevant_count": 0,
+        "rejected_invalid_count": 0,
+        "request_outcome": "http_error",
+        "error_code": "http_error"
+      }
+    ],
+    "story_enrichment_calls": 16,
+    "terminal_error_code": null,
+    "recent_dedupe": {
+      "window_days": 3,
+      "checked_days": [
+        "2026-12-09"
+      ],
+      "removed": []
+    }
+  },
+  "summary": {
+    "policy": "required_ai",
+    "items": [
+      {
+        "article_id": "a1",
+        "title": "AI日报：谷歌发布两款 Gemini 语音转录模型；火山引擎上线知识视频Agent；Kimi Work 接入超 30 款办公插件",
+        "summary": "谷歌发布两款Gemini语音转录模型，支持8小时录音转写与自动语种识别功能。",
+        "url": "https://news.aibase.com/zh/daily/32858",
+        "why_it_matters": "长音频处理与低延迟能力将提升企业会议记录效率并降低落地门槛。",
+        "source_label": "AIBase",
+        "published_at": "2026-12-11",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a2",
+        "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+        "summary": "苹果HomeView更新后支持接入ChatGPT、Claude等第三方AI聊天助手服务。",
+        "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+        "why_it_matters": "打破生态壁垒使智能屏成为多模型交互入口，增强用户选择灵活性。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-10T16:59:56-05:00",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a3",
+        "title": "Meet the man who designed Anthropic’s wild corporate structure",
+        "summary": "哈佛教授诺亚·费尔德曼设计Anthropic独特的长期利益信托治理结构体系。",
+        "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+        "why_it_matters": "该架构通过董事会控制权机制保障AI安全目标优先于短期商业利益。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-10T10:00:00-05:00",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a10",
+        "title": "Google’s new Gemini transcription models are built right into the app",
+        "summary": "谷歌推出Gemini Transcribe Live 1与Transcribe 1，内置应用并支持千词定制。",
+        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+        "why_it_matters": "高精度转写与自定义术语功能直接赋能开发者构建垂直领域语音应用。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-10T14:29:32-05:00",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a11",
+        "title": "I wore Google’s trendy new AI glasses for a week",
+        "summary": "体验者佩戴Google Android XR眼镜一周，实测Gemini语音交互推荐咖啡场景。",
+        "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+        "why_it_matters": "真实场景验证了AR眼镜在嘈杂环境中语音助手的实用性与响应延迟表现。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-10T09:00:00-05:00",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a4",
+        "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+        "summary": "参议员沃伦拟任银行委员会主席，誓言对AI造成危害追究高管刑责问题。",
+        "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+        "why_it_matters": "立法者明确刑事追责信号将迫使企业加强AI系统安全合规与风险管控。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-11T08:00:00-05:00",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a5",
+        "title": "After outcry, Chamberlain decides it doesn’t own your data",
+        "summary": "Chamberlain因舆论反对撤销MyQ服务条款中训练AI的永久数据授权内容。",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+        "why_it_matters": "用户隐私反弹促使厂商调整数据政策，推动智能家居行业建立信任机制。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-11T04:07:13-05:00",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a6",
+        "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "summary": "英伟达CEO黄仁勋称将保留云系统所有权以打击芯片走私行为策略。",
+        "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+        "why_it_matters": "所有权保留策略可能改变区域云服务合作模式并增加供应链合规成本。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-10T16:28:16-05:00",
+        "confidence": "reported"
+      },
+      {
+        "article_id": "a7",
+        "title": "Cryptography for normies",
+        "summary": "联邦政府指AI发现互联网加密弱点，引发公众对网络安全焦虑情绪。",
+        "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+        "why_it_matters": "加密技术潜在漏洞若被证实将动摇数字基础设施安全基础并加速量子加密需求。",
+        "source_label": "The Verge",
+        "published_at": "2026-12-10T12:37:01-05:00",
+        "confidence": "reported"
+      }
+    ],
+    "discussion_topic": "你最关注哪条AI新闻？",
+    "provider": "ModelScope",
+    "model": "Qwen/Qwen3.5-35B-A3B",
+    "input_fingerprint": "b26b7fa117367730080ba451c2344a1d6105a8db81f7cfe2c59ce3787c8b5b93",
+    "prompt_fingerprint": "392b0f4b3ccf385ce048dbb8b26be130c7bcebd93533425c502b006114bf622c",
+    "attempts": [
+      {
+        "provider": "ModelScope",
+        "model": "Qwen/Qwen3.5-35B-A3B",
+        "status": "ok",
+        "error_kind": null
+      }
+    ],
+    "selection_policy": "source_balanced_v2",
+    "candidate_article_ids": [
+      "a1",
+      "a2",
+      "a3",
+      "a10",
+      "a11",
+      "a4",
+      "a5",
+      "a6",
+      "a7"
+    ],
+    "selection_diagnostics": {
+      "selection_policy": "source_balanced_v2",
+      "catalog_schema_version": 1,
+      "catalog_as_of": "2026-07-18",
+      "input_count": 11,
+      "qualified_count": 11,
+      "core_ai_input_count": 9,
+      "candidate_story_count": 11,
+      "selected_count": 9,
+      "unique_story_count": 9,
+      "duplicate_story_rejected_count": 0,
+      "story_clusters": [],
+      "source_counts": {
+        "aibase": 1,
+        "theverge": 8
+      },
+      "primary_entity_counts": {
+        "anthropic": 1,
+        "google": 3,
+        "nvidia": 1,
+        "openai": 1
+      },
+      "mentioned_entity_counts": {
+        "alibaba": 1,
+        "anthropic": 3,
+        "apple": 1,
+        "bytedance": 1,
+        "google": 4,
+        "moonshot": 1,
+        "nvidia": 2,
+        "openai": 2
+      },
+      "model_family_counts": {
+        "claude": 2,
+        "gemini": 4,
+        "gpt": 2,
+        "kimi": 1,
+        "qwen": 1
+      },
+      "topic_counts": {
+        "legal_policy": 3,
+        "model_release": 3,
+        "other_ai": 2,
+        "product_access": 1
+      },
+      "region_counts": {
+        "cn": 1,
+        "us": 6
+      },
+      "quota_relaxations": [
+        {
+          "article_id": "a10",
+          "constraints": [
+            "model_family",
+            "source_cap"
+          ]
+        },
+        {
+          "article_id": "a11",
+          "constraints": [
+            "model_family",
+            "primary_entity",
+            "source_cap"
+          ]
+        },
+        {
+          "article_id": "a2",
+          "constraints": [
+            "mentioned_entity",
+            "model_family",
+            "source_cap"
+          ]
+        }
+      ],
+      "selected_metadata": [
+        {
+          "article_id": "a1",
+          "relevance_level": 3,
+          "primary_entity": "google",
+          "mentioned_entities": [
+            "google",
+            "bytedance",
+            "moonshot",
+            "anthropic",
+            "openai",
+            "nvidia",
+            "alibaba"
+          ],
+          "model_families": [
+            "claude",
+            "gemini",
+            "gpt",
+            "kimi",
+            "qwen"
+          ],
+          "topic": "legal_policy",
+          "regions": [
+            "cn",
+            "us"
+          ]
+        },
+        {
+          "article_id": "a2",
+          "relevance_level": 3,
+          "primary_entity": "openai",
+          "mentioned_entities": [
+            "openai",
+            "anthropic",
+            "apple",
+            "google"
+          ],
+          "model_families": [
+            "claude",
+            "gemini",
+            "gpt"
+          ],
+          "topic": "model_release",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a3",
+          "relevance_level": 3,
+          "primary_entity": "anthropic",
+          "mentioned_entities": [
+            "anthropic"
+          ],
+          "model_families": [],
+          "topic": "legal_policy",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a10",
+          "relevance_level": 3,
+          "primary_entity": "google",
+          "mentioned_entities": [
+            "google"
+          ],
+          "model_families": [
+            "gemini"
+          ],
+          "topic": "product_access",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a11",
+          "relevance_level": 3,
+          "primary_entity": "google",
+          "mentioned_entities": [
+            "google"
+          ],
+          "model_families": [
+            "gemini"
+          ],
+          "topic": "other_ai",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a4",
+          "relevance_level": 2,
+          "primary_entity": "",
+          "mentioned_entities": [],
+          "model_families": [],
+          "topic": "other_ai",
+          "regions": []
+        },
+        {
+          "article_id": "a5",
+          "relevance_level": 2,
+          "primary_entity": "",
+          "mentioned_entities": [],
+          "model_families": [],
+          "topic": "model_release",
+          "regions": []
+        },
+        {
+          "article_id": "a6",
+          "relevance_level": 2,
+          "primary_entity": "nvidia",
+          "mentioned_entities": [
+            "nvidia"
+          ],
+          "model_families": [],
+          "topic": "legal_policy",
+          "regions": [
+            "us"
+          ]
+        },
+        {
+          "article_id": "a7",
+          "relevance_level": 2,
+          "primary_entity": "",
+          "mentioned_entities": [],
+          "model_families": [],
+          "topic": "model_release",
+          "regions": []
+        }
+      ]
+    },
+    "validation_passed": true,
+    "presentation": "fact_impact_v1"
+  },
+  "pipeline_diagnostics": {
+    "status": "degraded",
+    "failures": [
+      {
+        "stage": "enrichment.candidate_enrichment",
+        "code": "http_error",
+        "count": 30
+      },
+      {
+        "stage": "fetch.agihunt_trending",
+        "code": "agihunt_trending_invalid_dom",
+        "count": 1
+      }
+    ]
+  }
+}
